@@ -15,6 +15,16 @@ Supporting values (use sparingly):
 - **Stage / Haze**: `#1C1918` / `#2A2423` - Raised surfaces and their hover
 - **White**: `#FFFFFF` - Text on Stage Red, and the single brightest solid on a screen
 
+Light mode (same names, light values; dark stays the default):
+
+- **Ink**: `#ECE6DC` - Bone paper, the page ground
+- **Stage / Haze**: `#F6F2EC` / `#E2DACD` - Raised panels and hover
+- **Bone**: `#141212` - All text and hollow-heading strokes
+- **Ash**: `#5E5751` - Labels, metadata · **Rule**: `#877F77` - Hairlines, input borders
+- **Stage Red**: `#E21638` unchanged (White text) · **Hover / Signal**: `#B0102C` - deeper red for hover and small red text
+- **Success**: `#2A6E47`
+- The brightest solid uses Bone instead of White; nav bar and footer stay dark.
+
 ## Typography
 
 - **Headers**: Big Shoulders Display ExtraBold (800) - tall and tight; the largest heading is usually hollow (transparent fill, 1.5px Bone stroke); never below 2.5rem

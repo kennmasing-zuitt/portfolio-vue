@@ -230,6 +230,29 @@ The palette is near-black, bone and one red. There are no gradients between hues
 
 Photography is treated as **grayscale with real grain** by default. The hero image (one per page) can be **red duotone**: shadows go to ember, highlights to primary.
 
+### Light mode
+
+The same stage with the house lights up: the canvas's bone becomes the paper, its near-black becomes the ink, and the red stage light stays exactly as it is. Same token names, light values; the front matter holds the dark values, which stay the default. Every component text pair is at least 4.5:1; the lowest is **4.74:1** (bone text on the rule-coloured sold-out chip). The lowest non-text pair is **3.17:1** (input border on the page). Full list: [docs/design/contrast-report.md](docs/design/contrast-report.md).
+
+- **Ink (#ECE6DC), Bone paper:** the page ground. The names describe a role in both modes: `ink` is always the page ground.
+- **Stage (#F6F2EC), Pale paper:** cards and raised panels, one step lighter than the page.
+- **Haze (#E2DACD), Shadowed paper:** hover fills, one step darker. Text on it 13.5:1.
+- **Bone (#141212), Ink:** all text and the hollow-heading stroke. 15.0:1 on the page.
+- **Ash (#5E5751):** labels and metadata. 5.7:1 on the page, 5.1:1 on haze.
+- **Rule (#877F77):** hairlines, input borders and the sold-out chip. 3.2:1 on the page; text on it 4.7:1.
+- **Primary (#E21638):** unchanged, with White text (4.8:1). Its fill stands 3.8:1 against the page.
+- **Primary hover (#B0102C):** in light mode hover deepens instead of lightening. White text 7.1:1.
+- **Signal (#B0102C):** small red text, error borders and focus rings on paper. 5.7:1 on the page. (#FF3355 would be 3.0:1.)
+- **White (#FFFFFF):** unchanged; text on red only. In light mode the "brightest solid" (stat values, the active auth tab, headings set in `white`) uses Bone, the text colour, because white on paper would vanish.
+- **Ember (#78081A):** unchanged. The red stage light and its waveform look the same in both modes.
+- **Success (#2A6E47):** a deeper green for paper. 5.0:1.
+
+**Dark bands:** the nav bar and footer keep the dark values in light mode (pick 2A), so the page is framed by the dark room. In CSS they carry `.band-dark`, which re-applies the dark values to that subtree; in Figma their instances are set to the Dark mode.
+
+**Signature touches on paper:** hollow headings stroke in the text colour (1.5px, 15:1); the film grain becomes dark noise at about 4%; labels and mono data follow `ash`; the stage light, waveform and tempo marks stay red and white.
+
+**Switching:** dark is `:root`. Light is one block of values for two selectors: `:root[data-theme="light"]` (the visitor chose Light) and `:root:not([data-theme])` inside `@media (prefers-color-scheme: light)` (System on a light device); `data-theme="dark"` keeps Dark on a light device. Each block sets `color-scheme`. Values: `docs/design/amplified-hollow.css`. Figma: the `Color` collection has Dark and Light modes.
+
 ## Typography
 
 Four families, each with one job:
@@ -280,7 +303,7 @@ Everything is square-edged (`rounded.none`). The only exception is seat cells (`
 - **chip:** a small red label next to a section label ("TONIGHT", "NEW DATE"). Sold out uses `chip-sold-out`, never a grayed-out red.
 - **hero-light:** full-bleed red-duotone image, ember fallback, hollow `display-xl` title crossing its bottom edge, tempo marks top right.
 - **event-card:** grayscale image (it gains color or the red duotone on hover, 400ms), event name in `title-md`, date/venue in `event-meta` mono. No border, no radius, no shadow.
-- **stat-block:** small `label` over a white `stat` value, as in TODAY / TUE. JAN. 30. Used for date, doors and price-from on the home strip and event detail.
+- **stat-block:** small `label` over a white `stat` value (Bone in light mode), as in TODAY / TUE. JAN. 30. Used for date, doors and price-from on the home strip and event detail.
 - **seat-available / seat-selected:** haze squares; selected seats light primary red. Unavailable seats are a `rule`-colored outline only.
 - **ticket-summary:** a stage panel set entirely in mono, as if it were a printed ticket stub: line items, a 1px dashed divider, total in white `stat`.
 - **input:** ink fill, 1px `rule` border, mono text, uppercase Jura label above. Focus lifts the fill to stage and turns the border signal red.

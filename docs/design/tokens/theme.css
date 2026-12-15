@@ -33,6 +33,17 @@
   --text-label-lg: 1rem;
   --text-data: 0.8125rem;
   --text-button: 0.8125rem;
+  --leading-display-xl: 0.85;
+  --leading-display-lg: 0.88;
+  --leading-headline: 0.95;
+  --leading-stat: 1;
+  --leading-title-md: 1.25;
+  --leading-body-md: 1.6;
+  --leading-body-sm: 1.5;
+  --leading-label: 1.2;
+  --leading-label-lg: 1.2;
+  --leading-data: 1.4;
+  --leading-button: 1;
   --tracking-display-xl: -0.01em;
   --tracking-display-lg: -0.01em;
   --tracking-label: 0.32em;
