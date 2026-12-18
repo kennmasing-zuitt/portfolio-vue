@@ -9,10 +9,10 @@ afterEach(() => {
 
 describe("App shell", () => {
     it("renders main#main with the published section ids in order", () => {
-        const wrapper = mount(App);
-        expect(wrapper.find("main#main").exists()).toBe(true);
-        const ids = wrapper.findAll("section[id], footer[id]").map((el) => el.attributes("id"));
-        expect(ids).toEqual(["story", "work", "how-i-work", "toolbelt", "contact"]);
+        const wrapper = mount(App, { attachTo: document.body });
+        expect(document.querySelector("main#main")).not.toBeNull();
+        const ids = [...document.querySelectorAll("section[id], footer[id]")].map((el) => el.id);
+        expect(ids).toEqual(["top", "story", "work", "how-i-work", "toolbelt", "contact"]);
         wrapper.unmount();
     });
 

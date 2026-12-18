@@ -1,0 +1,260 @@
+{
+  "ok": true,
+  "flow": "layout",
+  "results": [
+    {
+      "width": 390,
+      "ok": true,
+      "steps": [
+        {
+          "check": "header shown at 390",
+          "ok": true,
+          "detail": "flex"
+        },
+        {
+          "check": "rail and top bar hidden at 390",
+          "ok": true,
+          "detail": "rail none, top bar none"
+        },
+        {
+          "check": "footer present",
+          "ok": true,
+          "detail": "flex"
+        },
+        {
+          "check": "five landmarks: header, aside, main, footer, dialog",
+          "ok": true,
+          "detail": "1,1,1,1,1"
+        },
+        {
+          "check": "three nav labels",
+          "ok": true,
+          "detail": "Mobile navigation | Primary navigation | Section navigation"
+        },
+        {
+          "check": "toggle labelled, collapsed, controls #mobile-menu",
+          "ok": true,
+          "detail": "[{\"label\":\"Open navigation menu\",\"expanded\":\"false\",\"controls\":\"mobile-menu\"},\"Close navigation menu\"]"
+        },
+        {
+          "check": "every #href has a target (7 distinct)",
+          "ok": true
+        },
+        {
+          "check": "target=_blank always has rel=noopener",
+          "ok": true
+        },
+        {
+          "check": "no horizontal overflow",
+          "ok": true,
+          "detail": "scrollWidth - innerWidth = 0"
+        },
+        {
+          "check": "href list (for diffing)",
+          "ok": true,
+          "detail": "#main #top #story #work #how-i-work #toolbelt #contact #contact cv.pdf https://github.com/kennmasing-zuitt https://www.linkedin.com/in/kennmasing mailto:kennethmasing@gmail.com #top #story #work #how-i-work #toolbelt #contact cv.pdf #top #story #work #how-i-work #toolbelt #contact #contact cv.pdf https://github.com/kennmasing-zuitt https://www.linkedin.com/in/kennmasing mailto:kennethmasing@gmail.com mailto:kennethmasing@gmail.com https://github.com/kennmasing-zuitt https://www.linkedin.com/in/kennmasing cv.pdf https://www.figma.com/design/vBz92oszjc6LmBYQ8lDVmv https://github.com/kennmasing-zuitt/portfolio-revamp"
+        },
+        {
+          "check": "dialog opens",
+          "ok": true,
+          "detail": "{\"open\":true,\"display\":\"block\",\"overflow\":0,\"scroll\":0}"
+        },
+        {
+          "check": "no horizontal overflow with dialog open",
+          "ok": true,
+          "detail": "{\"open\":true,\"display\":\"block\",\"overflow\":0,\"scroll\":0}"
+        }
+      ],
+      "files": [
+        ".verify/evidence/pvue-6/layout-390-390.png",
+        ".verify/evidence/pvue-6/layout-menu-open-390-390.png"
+      ]
+    },
+    {
+      "width": 1024,
+      "ok": true,
+      "steps": [
+        {
+          "check": "header hidden at 1024",
+          "ok": true,
+          "detail": "none"
+        },
+        {
+          "check": "rail and top bar shown at 1024",
+          "ok": true,
+          "detail": "rail block, top bar flex"
+        },
+        {
+          "check": "footer present",
+          "ok": true,
+          "detail": "flex"
+        },
+        {
+          "check": "five landmarks: header, aside, main, footer, dialog",
+          "ok": true,
+          "detail": "1,1,1,1,1"
+        },
+        {
+          "check": "three nav labels",
+          "ok": true,
+          "detail": "Mobile navigation | Primary navigation | Section navigation"
+        },
+        {
+          "check": "toggle labelled, collapsed, controls #mobile-menu",
+          "ok": true,
+          "detail": "[{\"label\":\"Open navigation menu\",\"expanded\":\"false\",\"controls\":\"mobile-menu\"},\"Close navigation menu\"]"
+        },
+        {
+          "check": "every #href has a target (7 distinct)",
+          "ok": true
+        },
+        {
+          "check": "target=_blank always has rel=noopener",
+          "ok": true
+        },
+        {
+          "check": "no horizontal overflow",
+          "ok": true,
+          "detail": "scrollWidth - innerWidth = 0"
+        },
+        {
+          "check": "rail sits left of main",
+          "ok": true,
+          "detail": "[{\"x\":0,\"y\":900,\"w\":280,\"h\":900},{\"x\":280,\"y\":900,\"w\":744,\"h\":900}]"
+        },
+        {
+          "check": "href list (for diffing)",
+          "ok": true,
+          "detail": "#main #top #story #work #how-i-work #toolbelt #contact #contact cv.pdf https://github.com/kennmasing-zuitt https://www.linkedin.com/in/kennmasing mailto:kennethmasing@gmail.com #top #story #work #how-i-work #toolbelt #contact cv.pdf #top #story #work #how-i-work #toolbelt #contact #contact cv.pdf https://github.com/kennmasing-zuitt https://www.linkedin.com/in/kennmasing mailto:kennethmasing@gmail.com mailto:kennethmasing@gmail.com https://github.com/kennmasing-zuitt https://www.linkedin.com/in/kennmasing cv.pdf https://www.figma.com/design/vBz92oszjc6LmBYQ8lDVmv https://github.com/kennmasing-zuitt/portfolio-revamp"
+        }
+      ],
+      "files": [
+        ".verify/evidence/pvue-6/layout-1024-1024.png"
+      ]
+    },
+    {
+      "width": 1280,
+      "ok": true,
+      "steps": [
+        {
+          "check": "header hidden at 1280",
+          "ok": true,
+          "detail": "none"
+        },
+        {
+          "check": "rail and top bar shown at 1280",
+          "ok": true,
+          "detail": "rail block, top bar flex"
+        },
+        {
+          "check": "footer present",
+          "ok": true,
+          "detail": "flex"
+        },
+        {
+          "check": "five landmarks: header, aside, main, footer, dialog",
+          "ok": true,
+          "detail": "1,1,1,1,1"
+        },
+        {
+          "check": "three nav labels",
+          "ok": true,
+          "detail": "Mobile navigation | Primary navigation | Section navigation"
+        },
+        {
+          "check": "toggle labelled, collapsed, controls #mobile-menu",
+          "ok": true,
+          "detail": "[{\"label\":\"Open navigation menu\",\"expanded\":\"false\",\"controls\":\"mobile-menu\"},\"Close navigation menu\"]"
+        },
+        {
+          "check": "every #href has a target (7 distinct)",
+          "ok": true
+        },
+        {
+          "check": "target=_blank always has rel=noopener",
+          "ok": true
+        },
+        {
+          "check": "no horizontal overflow",
+          "ok": true,
+          "detail": "scrollWidth - innerWidth = 0"
+        },
+        {
+          "check": "rail sits left of main",
+          "ok": true,
+          "detail": "[{\"x\":0,\"y\":900,\"w\":280,\"h\":900},{\"x\":280,\"y\":900,\"w\":1000,\"h\":900}]"
+        },
+        {
+          "check": "href list (for diffing)",
+          "ok": true,
+          "detail": "#main #top #story #work #how-i-work #toolbelt #contact #contact cv.pdf https://github.com/kennmasing-zuitt https://www.linkedin.com/in/kennmasing mailto:kennethmasing@gmail.com #top #story #work #how-i-work #toolbelt #contact cv.pdf #top #story #work #how-i-work #toolbelt #contact #contact cv.pdf https://github.com/kennmasing-zuitt https://www.linkedin.com/in/kennmasing mailto:kennethmasing@gmail.com mailto:kennethmasing@gmail.com https://github.com/kennmasing-zuitt https://www.linkedin.com/in/kennmasing cv.pdf https://www.figma.com/design/vBz92oszjc6LmBYQ8lDVmv https://github.com/kennmasing-zuitt/portfolio-revamp"
+        }
+      ],
+      "files": [
+        ".verify/evidence/pvue-6/layout-1280-1280.png"
+      ]
+    },
+    {
+      "width": 1600,
+      "ok": true,
+      "steps": [
+        {
+          "check": "header hidden at 1600",
+          "ok": true,
+          "detail": "none"
+        },
+        {
+          "check": "rail and top bar shown at 1600",
+          "ok": true,
+          "detail": "rail block, top bar flex"
+        },
+        {
+          "check": "footer present",
+          "ok": true,
+          "detail": "flex"
+        },
+        {
+          "check": "five landmarks: header, aside, main, footer, dialog",
+          "ok": true,
+          "detail": "1,1,1,1,1"
+        },
+        {
+          "check": "three nav labels",
+          "ok": true,
+          "detail": "Mobile navigation | Primary navigation | Section navigation"
+        },
+        {
+          "check": "toggle labelled, collapsed, controls #mobile-menu",
+          "ok": true,
+          "detail": "[{\"label\":\"Open navigation menu\",\"expanded\":\"false\",\"controls\":\"mobile-menu\"},\"Close navigation menu\"]"
+        },
+        {
+          "check": "every #href has a target (7 distinct)",
+          "ok": true
+        },
+        {
+          "check": "target=_blank always has rel=noopener",
+          "ok": true
+        },
+        {
+          "check": "no horizontal overflow",
+          "ok": true,
+          "detail": "scrollWidth - innerWidth = 0"
+        },
+        {
+          "check": "rail sits left of main",
+          "ok": true,
+          "detail": "[{\"x\":0,\"y\":900,\"w\":320,\"h\":900},{\"x\":320,\"y\":900,\"w\":1280,\"h\":900}]"
+        },
+        {
+          "check": "href list (for diffing)",
+          "ok": true,
+          "detail": "#main #top #story #work #how-i-work #toolbelt #contact #contact cv.pdf https://github.com/kennmasing-zuitt https://www.linkedin.com/in/kennmasing mailto:kennethmasing@gmail.com #top #story #work #how-i-work #toolbelt #contact cv.pdf #top #story #work #how-i-work #toolbelt #contact #contact cv.pdf https://github.com/kennmasing-zuitt https://www.linkedin.com/in/kennmasing mailto:kennethmasing@gmail.com mailto:kennethmasing@gmail.com https://github.com/kennmasing-zuitt https://www.linkedin.com/in/kennmasing cv.pdf https://www.figma.com/design/vBz92oszjc6LmBYQ8lDVmv https://github.com/kennmasing-zuitt/portfolio-revamp"
+        }
+      ],
+      "files": [
+        ".verify/evidence/pvue-6/layout-1600-1600.png"
+      ]
+    }
+  ]
+}
