@@ -1,0 +1,210 @@
+{
+  "ok": true,
+  "flow": "how-toolbelt",
+  "results": [
+    {
+      "width": 390,
+      "ok": true,
+      "steps": [
+        {
+          "check": "eleven steps, connector path, phases, stats, sr list",
+          "ok": true,
+          "detail": "{\"path\":\"M116 92 L194 262 L272 262 L350 92 L428 262 L506 262 L584 177 L662 177 L740 262 L818 262 L896 262\",\"sr\":[\"Message the AI in Slack\",\"AI opens the Jira ticket\",\"AI recaps the plan\",\"Human approval: I approve\",\"AI codes + tests\",\"Second model reviews\",\"Human approval: Merge on my approval\",\"Human approval: Deploy on my go\",\"Documentation\",\"AI handover\",\"Repeat\"]}"
+        },
+        {
+          "check": "section ids kept; nav links resolve to #how-i-work and #toolbelt",
+          "ok": true,
+          "detail": "{\"how\":\"how-i-work\",\"tb\":\"toolbelt\",\"hasHow\":3,\"hasTb\":3}"
+        },
+        {
+          "check": "at 390: mobile list shown, svg hidden",
+          "ok": true,
+          "detail": "{\"svg\":\"none\",\"list\":\"flex\",\"lanes\":\"flex\"}"
+        },
+        {
+          "check": "mobile: 14 rows inside the viewport, none overlapping, centre line spans the list",
+          "ok": true,
+          "detail": "{\"before\":{\"content\":\"\\\"\\\"\",\"position\":\"absolute\",\"top\":\"12px\",\"bottom\":\"30px\",\"left\":\"175px\",\"border\":\"2px\"},\"list\":{\"x\":20,\"y\":5786.8125,\"w\":350,\"h\":839.5625,\"r\":370,\"b\":6626.375},\"fonts\":{\"label\":\"12px\",\"phase\":\"12px\",\"sub\":\"14px\",\"mobileLabel\":\"11px\"}}"
+        },
+        {
+          "check": "24 tools in 4 groups with names and icons",
+          "ok": true,
+          "detail": "[[\"assets/icons/nextjs-icon.svg\",\"assets/icons/react.svg\",\"assets/icons/vue.svg\",\"assets/icons/typescript-icon.svg\",\"assets/icons/tailwindcss-icon.svg\",\"assets/icons/figma.svg\"],[\"assets/icons/nodejs-icon.svg\",\"assets/icons/express.svg\",\"assets/icons/graphql.svg\",\"assets/icons/ms-api.svg\",\"assets/icons/mongodb-icon.svg\",\"assets/icons/postgresql.svg\"],[\"assets/icons/digital-ocean.svg\",\"assets/icons/google-cloud.svg\",\"assets/icons/terraform-icon.svg\",\"assets/icons/docker-icon.svg\",\"assets/icons/nginx.svg\",\"assets/icons/github-actions.svg\"],[\"assets/icons/python.svg\",\"assets/icons/si-langgraph.svg\",\"assets/icons/claude-icon.svg\",\"assets/icons/openai-icon.svg\",\"assets/icons/slack-icon.svg\",\"assets/icons/jira.svg\"]]"
+        },
+        {
+          "check": "every icon 200 image/svg+xml and decoded",
+          "ok": true,
+          "detail": "[[\"assets/icons/nextjs-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/react.svg\",200,\"image/svg+xml\"],[\"assets/icons/vue.svg\",200,\"image/svg+xml\"],[\"assets/icons/typescript-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/tailwindcss-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/figma.svg\",200,\"image/svg+xml\"],[\"assets/icons/nodejs-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/express.svg\",200,\"image/svg+xml\"],[\"assets/icons/graphql.svg\",200,\"image/svg+xml\"],[\"assets/icons/ms-api.svg\",200,\"image/svg+xml\"],[\"assets/icons/mongodb-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/postgresql.svg\",200,\"image/svg+xml\"],[\"assets/icons/digital-ocean.svg\",200,\"image/svg+xml\"],[\"assets/icons/google-cloud.svg\",200,\"image/svg+xml\"],[\"assets/icons/terraform-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/docker-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/nginx.svg\",200,\"image/svg+xml\"],[\"assets/icons/github-actions.svg\",200,\"image/svg+xml\"],[\"assets/icons/python.svg\",200,\"image/svg+xml\"],[\"assets/icons/si-langgraph.svg\",200,\"image/svg+xml\"],[\"assets/icons/claude-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/openai-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/slack-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/jira.svg\",200,\"image/svg+xml\"]]"
+        },
+        {
+          "check": "tool tiles at 390: inside the viewport, names not clipped",
+          "ok": true,
+          "detail": "[{\"rows\":2,\"clipped\":[]},{\"rows\":2,\"clipped\":[]},{\"rows\":2,\"clipped\":[]},{\"rows\":2,\"clipped\":[]}]"
+        },
+        {
+          "check": "no horizontal overflow",
+          "ok": true,
+          "detail": "scrollWidth - innerWidth = 0"
+        }
+      ],
+      "files": [
+        ".verify/evidence/pvue-9/how-390.png",
+        ".verify/evidence/pvue-9/workflow-390.png",
+        ".verify/evidence/pvue-9/toolbelt-390.png"
+      ]
+    },
+    {
+      "width": 768,
+      "ok": true,
+      "steps": [
+        {
+          "check": "eleven steps, connector path, phases, stats, sr list",
+          "ok": true,
+          "detail": "{\"path\":\"M116 92 L194 262 L272 262 L350 92 L428 262 L506 262 L584 177 L662 177 L740 262 L818 262 L896 262\",\"sr\":[\"Message the AI in Slack\",\"AI opens the Jira ticket\",\"AI recaps the plan\",\"Human approval: I approve\",\"AI codes + tests\",\"Second model reviews\",\"Human approval: Merge on my approval\",\"Human approval: Deploy on my go\",\"Documentation\",\"AI handover\",\"Repeat\"]}"
+        },
+        {
+          "check": "section ids kept; nav links resolve to #how-i-work and #toolbelt",
+          "ok": true,
+          "detail": "{\"how\":\"how-i-work\",\"tb\":\"toolbelt\",\"hasHow\":3,\"hasTb\":3}"
+        },
+        {
+          "check": "at 768: svg shown, mobile list hidden",
+          "ok": true,
+          "detail": "{\"svg\":\"block\",\"list\":\"none\",\"lanes\":\"none\"}"
+        },
+        {
+          "check": "no step label overlaps another label or a node, no connector crosses a label",
+          "ok": true,
+          "detail": "{\"overlaps\":[],\"crossings\":[],\"fonts\":{\"label\":\"12px\",\"phase\":\"12px\",\"sub\":\"14px\",\"mobileLabel\":\"12px\"},\"scale\":0.7166432584269663}"
+        },
+        {
+          "check": "24 tools in 4 groups with names and icons",
+          "ok": true,
+          "detail": "[[\"assets/icons/nextjs-icon.svg\",\"assets/icons/react.svg\",\"assets/icons/vue.svg\",\"assets/icons/typescript-icon.svg\",\"assets/icons/tailwindcss-icon.svg\",\"assets/icons/figma.svg\"],[\"assets/icons/nodejs-icon.svg\",\"assets/icons/express.svg\",\"assets/icons/graphql.svg\",\"assets/icons/ms-api.svg\",\"assets/icons/mongodb-icon.svg\",\"assets/icons/postgresql.svg\"],[\"assets/icons/digital-ocean.svg\",\"assets/icons/google-cloud.svg\",\"assets/icons/terraform-icon.svg\",\"assets/icons/docker-icon.svg\",\"assets/icons/nginx.svg\",\"assets/icons/github-actions.svg\"],[\"assets/icons/python.svg\",\"assets/icons/si-langgraph.svg\",\"assets/icons/claude-icon.svg\",\"assets/icons/openai-icon.svg\",\"assets/icons/slack-icon.svg\",\"assets/icons/jira.svg\"]]"
+        },
+        {
+          "check": "every icon 200 image/svg+xml and decoded",
+          "ok": true,
+          "detail": "[[\"assets/icons/nextjs-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/react.svg\",200,\"image/svg+xml\"],[\"assets/icons/vue.svg\",200,\"image/svg+xml\"],[\"assets/icons/typescript-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/tailwindcss-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/figma.svg\",200,\"image/svg+xml\"],[\"assets/icons/nodejs-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/express.svg\",200,\"image/svg+xml\"],[\"assets/icons/graphql.svg\",200,\"image/svg+xml\"],[\"assets/icons/ms-api.svg\",200,\"image/svg+xml\"],[\"assets/icons/mongodb-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/postgresql.svg\",200,\"image/svg+xml\"],[\"assets/icons/digital-ocean.svg\",200,\"image/svg+xml\"],[\"assets/icons/google-cloud.svg\",200,\"image/svg+xml\"],[\"assets/icons/terraform-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/docker-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/nginx.svg\",200,\"image/svg+xml\"],[\"assets/icons/github-actions.svg\",200,\"image/svg+xml\"],[\"assets/icons/python.svg\",200,\"image/svg+xml\"],[\"assets/icons/si-langgraph.svg\",200,\"image/svg+xml\"],[\"assets/icons/claude-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/openai-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/slack-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/jira.svg\",200,\"image/svg+xml\"]]"
+        },
+        {
+          "check": "tool tiles at 768: inside the viewport, names not clipped",
+          "ok": true,
+          "detail": "[{\"rows\":1,\"clipped\":[]},{\"rows\":1,\"clipped\":[]},{\"rows\":1,\"clipped\":[]},{\"rows\":1,\"clipped\":[]}]"
+        },
+        {
+          "check": "no horizontal overflow",
+          "ok": true,
+          "detail": "scrollWidth - innerWidth = 0"
+        }
+      ],
+      "files": [
+        ".verify/evidence/pvue-9/how-768.png",
+        ".verify/evidence/pvue-9/workflow-768.png",
+        ".verify/evidence/pvue-9/toolbelt-768.png"
+      ]
+    },
+    {
+      "width": 1024,
+      "ok": true,
+      "steps": [
+        {
+          "check": "eleven steps, connector path, phases, stats, sr list",
+          "ok": true,
+          "detail": "{\"path\":\"M116 92 L194 262 L272 262 L350 92 L428 262 L506 262 L584 177 L662 177 L740 262 L818 262 L896 262\",\"sr\":[\"Message the AI in Slack\",\"AI opens the Jira ticket\",\"AI recaps the plan\",\"Human approval: I approve\",\"AI codes + tests\",\"Second model reviews\",\"Human approval: Merge on my approval\",\"Human approval: Deploy on my go\",\"Documentation\",\"AI handover\",\"Repeat\"]}"
+        },
+        {
+          "check": "section ids kept; nav links resolve to #how-i-work and #toolbelt",
+          "ok": true,
+          "detail": "{\"how\":\"how-i-work\",\"tb\":\"toolbelt\",\"hasHow\":3,\"hasTb\":3}"
+        },
+        {
+          "check": "at 1024: svg shown, mobile list hidden",
+          "ok": true,
+          "detail": "{\"svg\":\"block\",\"list\":\"none\",\"lanes\":\"none\"}"
+        },
+        {
+          "check": "no step label overlaps another label or a node, no connector crosses a label",
+          "ok": true,
+          "detail": "{\"overlaps\":[],\"crossings\":[],\"fonts\":{\"label\":\"16px\",\"phase\":\"16px\",\"sub\":\"16px\",\"mobileLabel\":\"12px\"},\"scale\":0.7083216292134832}"
+        },
+        {
+          "check": "24 tools in 4 groups with names and icons",
+          "ok": true,
+          "detail": "[[\"assets/icons/nextjs-icon.svg\",\"assets/icons/react.svg\",\"assets/icons/vue.svg\",\"assets/icons/typescript-icon.svg\",\"assets/icons/tailwindcss-icon.svg\",\"assets/icons/figma.svg\"],[\"assets/icons/nodejs-icon.svg\",\"assets/icons/express.svg\",\"assets/icons/graphql.svg\",\"assets/icons/ms-api.svg\",\"assets/icons/mongodb-icon.svg\",\"assets/icons/postgresql.svg\"],[\"assets/icons/digital-ocean.svg\",\"assets/icons/google-cloud.svg\",\"assets/icons/terraform-icon.svg\",\"assets/icons/docker-icon.svg\",\"assets/icons/nginx.svg\",\"assets/icons/github-actions.svg\"],[\"assets/icons/python.svg\",\"assets/icons/si-langgraph.svg\",\"assets/icons/claude-icon.svg\",\"assets/icons/openai-icon.svg\",\"assets/icons/slack-icon.svg\",\"assets/icons/jira.svg\"]]"
+        },
+        {
+          "check": "every icon 200 image/svg+xml and decoded",
+          "ok": true,
+          "detail": "[[\"assets/icons/nextjs-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/react.svg\",200,\"image/svg+xml\"],[\"assets/icons/vue.svg\",200,\"image/svg+xml\"],[\"assets/icons/typescript-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/tailwindcss-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/figma.svg\",200,\"image/svg+xml\"],[\"assets/icons/nodejs-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/express.svg\",200,\"image/svg+xml\"],[\"assets/icons/graphql.svg\",200,\"image/svg+xml\"],[\"assets/icons/ms-api.svg\",200,\"image/svg+xml\"],[\"assets/icons/mongodb-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/postgresql.svg\",200,\"image/svg+xml\"],[\"assets/icons/digital-ocean.svg\",200,\"image/svg+xml\"],[\"assets/icons/google-cloud.svg\",200,\"image/svg+xml\"],[\"assets/icons/terraform-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/docker-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/nginx.svg\",200,\"image/svg+xml\"],[\"assets/icons/github-actions.svg\",200,\"image/svg+xml\"],[\"assets/icons/python.svg\",200,\"image/svg+xml\"],[\"assets/icons/si-langgraph.svg\",200,\"image/svg+xml\"],[\"assets/icons/claude-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/openai-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/slack-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/jira.svg\",200,\"image/svg+xml\"]]"
+        },
+        {
+          "check": "tool tiles at 1024: inside the viewport, names not clipped",
+          "ok": true,
+          "detail": "[{\"rows\":2,\"clipped\":[]},{\"rows\":2,\"clipped\":[]},{\"rows\":2,\"clipped\":[]},{\"rows\":2,\"clipped\":[]}]"
+        },
+        {
+          "check": "no horizontal overflow",
+          "ok": true,
+          "detail": "scrollWidth - innerWidth = 0"
+        }
+      ],
+      "files": [
+        ".verify/evidence/pvue-9/how-1024.png",
+        ".verify/evidence/pvue-9/workflow-1024.png",
+        ".verify/evidence/pvue-9/toolbelt-1024.png"
+      ]
+    },
+    {
+      "width": 1440,
+      "ok": true,
+      "steps": [
+        {
+          "check": "eleven steps, connector path, phases, stats, sr list",
+          "ok": true,
+          "detail": "{\"path\":\"M116 92 L194 262 L272 262 L350 92 L428 262 L506 262 L584 177 L662 177 L740 262 L818 262 L896 262\",\"sr\":[\"Message the AI in Slack\",\"AI opens the Jira ticket\",\"AI recaps the plan\",\"Human approval: I approve\",\"AI codes + tests\",\"Second model reviews\",\"Human approval: Merge on my approval\",\"Human approval: Deploy on my go\",\"Documentation\",\"AI handover\",\"Repeat\"]}"
+        },
+        {
+          "check": "section ids kept; nav links resolve to #how-i-work and #toolbelt",
+          "ok": true,
+          "detail": "{\"how\":\"how-i-work\",\"tb\":\"toolbelt\",\"hasHow\":3,\"hasTb\":3}"
+        },
+        {
+          "check": "at 1440: svg shown, mobile list hidden",
+          "ok": true,
+          "detail": "{\"svg\":\"block\",\"list\":\"none\",\"lanes\":\"none\"}"
+        },
+        {
+          "check": "no step label overlaps another label or a node, no connector crosses a label",
+          "ok": true,
+          "detail": "{\"overlaps\":[],\"crossings\":[],\"fonts\":{\"label\":\"12px\",\"phase\":\"12px\",\"sub\":\"14px\",\"mobileLabel\":\"12px\"},\"scale\":1.1}"
+        },
+        {
+          "check": "24 tools in 4 groups with names and icons",
+          "ok": true,
+          "detail": "[[\"assets/icons/nextjs-icon.svg\",\"assets/icons/react.svg\",\"assets/icons/vue.svg\",\"assets/icons/typescript-icon.svg\",\"assets/icons/tailwindcss-icon.svg\",\"assets/icons/figma.svg\"],[\"assets/icons/nodejs-icon.svg\",\"assets/icons/express.svg\",\"assets/icons/graphql.svg\",\"assets/icons/ms-api.svg\",\"assets/icons/mongodb-icon.svg\",\"assets/icons/postgresql.svg\"],[\"assets/icons/digital-ocean.svg\",\"assets/icons/google-cloud.svg\",\"assets/icons/terraform-icon.svg\",\"assets/icons/docker-icon.svg\",\"assets/icons/nginx.svg\",\"assets/icons/github-actions.svg\"],[\"assets/icons/python.svg\",\"assets/icons/si-langgraph.svg\",\"assets/icons/claude-icon.svg\",\"assets/icons/openai-icon.svg\",\"assets/icons/slack-icon.svg\",\"assets/icons/jira.svg\"]]"
+        },
+        {
+          "check": "every icon 200 image/svg+xml and decoded",
+          "ok": true,
+          "detail": "[[\"assets/icons/nextjs-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/react.svg\",200,\"image/svg+xml\"],[\"assets/icons/vue.svg\",200,\"image/svg+xml\"],[\"assets/icons/typescript-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/tailwindcss-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/figma.svg\",200,\"image/svg+xml\"],[\"assets/icons/nodejs-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/express.svg\",200,\"image/svg+xml\"],[\"assets/icons/graphql.svg\",200,\"image/svg+xml\"],[\"assets/icons/ms-api.svg\",200,\"image/svg+xml\"],[\"assets/icons/mongodb-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/postgresql.svg\",200,\"image/svg+xml\"],[\"assets/icons/digital-ocean.svg\",200,\"image/svg+xml\"],[\"assets/icons/google-cloud.svg\",200,\"image/svg+xml\"],[\"assets/icons/terraform-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/docker-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/nginx.svg\",200,\"image/svg+xml\"],[\"assets/icons/github-actions.svg\",200,\"image/svg+xml\"],[\"assets/icons/python.svg\",200,\"image/svg+xml\"],[\"assets/icons/si-langgraph.svg\",200,\"image/svg+xml\"],[\"assets/icons/claude-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/openai-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/slack-icon.svg\",200,\"image/svg+xml\"],[\"assets/icons/jira.svg\",200,\"image/svg+xml\"]]"
+        },
+        {
+          "check": "tool tiles at 1440: inside the viewport, names not clipped, one row of six per group",
+          "ok": true,
+          "detail": "[{\"rows\":1,\"clipped\":[]},{\"rows\":1,\"clipped\":[]},{\"rows\":1,\"clipped\":[]},{\"rows\":1,\"clipped\":[]}]"
+        },
+        {
+          "check": "no horizontal overflow",
+          "ok": true,
+          "detail": "scrollWidth - innerWidth = 0"
+        }
+      ],
+      "files": [
+        ".verify/evidence/pvue-9/how-1440.png",
+        ".verify/evidence/pvue-9/workflow-1440.png",
+        ".verify/evidence/pvue-9/toolbelt-1440.png"
+      ]
+    }
+  ]
+}

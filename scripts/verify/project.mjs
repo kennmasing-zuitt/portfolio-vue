@@ -1037,6 +1037,316 @@ const flows = {
             return { steps, files };
         },
     },
+    "how-toolbelt": {
+        about: "How I work and Toolbelt (PVUE-9): eleven steps, connector, phases, stats, sr list, mobile list vs svg per width, label overlap, 24 tools and icons, anchors.",
+        async run(page, { shot, width }) {
+            await go(page, "/");
+            const steps = [];
+            const f = await page.run(`(async () => {
+                const all = (sel, root = document) => [...root.querySelectorAll(sel)];
+                const how = document.querySelector("#how-i-work");
+                const tb = document.querySelector("#toolbelt");
+                const svg = how.querySelector("svg.workflow-desktop");
+                const list = how.querySelector("ol.workflow-mobile");
+                const rect = (el) => {
+                    const r = el.getBoundingClientRect();
+                    return { x: r.x, y: r.y, w: r.width, h: r.height, r: r.right, b: r.bottom };
+                };
+                const hit = (a, b) => a.x < b.r && b.x < a.r && a.y < b.b && b.y < a.b;
+                const visible = (el) => getComputedStyle(el).display !== "none" && el.getClientRects().length > 0;
+                const labels = all("text.step-label", svg);
+                const labelBoxes = labels.map(rect);
+                const nodeBoxes = all("circle.node", svg).map(rect);
+                const overlaps = [];
+                labelBoxes.forEach((a, i) => {
+                    labelBoxes.forEach((b, j) => { if (j > i && visible(svg) && hit(a, b)) overlaps.push("label " + (i + 1) + "/" + (j + 1)); });
+                    nodeBoxes.forEach((n, j) => { if (visible(svg) && hit(a, n)) overlaps.push("label " + (i + 1) + "/node " + (j + 1)); });
+                });
+                // Connector segments (client coordinates through the svg's own matrix) against the label boxes.
+                const m = svg.getScreenCTM();
+                const pt = (x, y) => ({ x: m.a * x + m.e, y: m.d * y + m.f });
+                const nodes = all("circle.node", svg).map((c) => [+c.getAttribute("cx"), +c.getAttribute("cy")]);
+                const crossings = [];
+                for (let i = 0; i + 1 < nodes.length; i++) {
+                    for (let t = 0; t <= 1; t += 0.01) {
+                        const p = pt(nodes[i][0] + (nodes[i + 1][0] - nodes[i][0]) * t, nodes[i][1] + (nodes[i + 1][1] - nodes[i][1]) * t);
+                        labelBoxes.forEach((b, j) => {
+                            if (visible(svg) && p.x > b.x && p.x < b.r && p.y > b.y && p.y < b.b) crossings.push("segment " + (i + 1) + "-" + (i + 2) + " label " + (j + 1));
+                        });
+                    }
+                }
+                const mobile = all("li", list);
+                const mobileBoxes = mobile.map(rect);
+                const before = getComputedStyle(list, "::before");
+                const rows = (ul) => new Set(all(":scope > li", ul).map((li) => Math.round(li.getBoundingClientRect().top))).size;
+                const groups = all(".tool-group", tb);
+                const iconUrls = all("img", tb).map((i) => i.getAttribute("src"));
+                const heads = [];
+                for (const url of [...new Set(iconUrls)]) {
+                    const res = await fetch("/" + url, { cache: "no-store" });
+                    const body = await res.arrayBuffer();
+                    heads.push({ url, status: res.status, type: res.headers.get("content-type"), bytes: body.byteLength });
+                }
+                const decoded = [];
+                // The tiles are loading=lazy: read the published attributes first, then switch to eager so a tile
+                // below the fold loads and decode() can settle.
+                for (const img of all("img", tb)) {
+                    const attrs = [img.getAttribute("alt"), img.getAttribute("width"), img.getAttribute("height"), img.getAttribute("loading")];
+                    img.loading = "eager";
+                    await img.decode().catch(() => {});
+                    decoded.push({ src: img.getAttribute("src"), attrs, complete: img.complete, w: img.naturalWidth, h: img.naturalHeight });
+                }
+                const fontOf = (sel) => { const e = how.querySelector(sel); return e ? getComputedStyle(e).fontSize : null; };
+                return {
+                    stepsCount: all("circle.node", svg).length,
+                    path: all("path.workflow-path", svg).map((p) => p.getAttribute("d")),
+                    nums: all("text.node-number", svg).map((t) => t.textContent),
+                    labelText: labels.map((l) => all("tspan", l).map((t) => t.textContent).join(" ")),
+                    phases: all("text.phase", svg).map((t) => t.textContent),
+                    phaseSub: all("text.phase-sub", svg).map((t) => t.textContent),
+                    stats: all(".workflow-stats > p", how).map((p) => p.textContent),
+                    sr: all("ol.sr-only > li", how).map((l) => l.textContent),
+                    anchors: { how: how.id, tb: tb.id, hasHow: all('a[href="#how-i-work"]').length, hasTb: all('a[href="#toolbelt"]').length },
+                    svgDisplay: getComputedStyle(svg).display, svgVisible: visible(svg),
+                    listDisplay: getComputedStyle(list).display, listVisible: visible(list),
+                    srOnlyHidden: all("ol.sr-only", how).every((o) => o.getBoundingClientRect().width <= 1 && o.getBoundingClientRect().height <= 1),
+                    laneLabels: all(".workflow-lane-labels > span", how).map((s) => s.textContent),
+                    laneLabelsDisplay: getComputedStyle(how.querySelector(".workflow-lane-labels")).display,
+                    overlaps, crossings,
+                    fonts: { label: fontOf("text.step-label"), phase: fontOf("text.phase"), sub: fontOf("text.phase-sub"), mobileLabel: fontOf(".mobile-step .label") },
+                    svgBox: rect(svg), svgWidthScale: m.a,
+                    mobile: { count: mobile.length, boxes: mobileBoxes, listBox: rect(list),
+                        before: { content: before.content, position: before.position, top: before.top, bottom: before.bottom, left: before.left, border: before.borderLeftWidth } },
+                    viewport: innerWidth,
+                    tb: {
+                        groups: groups.map((g) => ({ h3: g.querySelector("h3").textContent, names: all("ul > li > span", g).map((s) => s.textContent),
+                            icons: all("ul > li img", g).map((i) => i.getAttribute("src")), rows: rows(g.querySelector("ul")),
+                            clipped: all("ul > li > span", g).filter((s) => s.scrollWidth > s.clientWidth + 1).map((s) => s.textContent),
+                            tilesInside: all("ul > li", g).every((li) => li.getBoundingClientRect().right <= innerWidth + 0.5 && li.getBoundingClientRect().left >= -0.5) })),
+                        heads, decoded, total: all("li", tb).length,
+                    },
+                    overflow: document.documentElement.scrollWidth - innerWidth,
+                };
+            })()`);
+
+            const GATES = [
+                "Message the AI in Slack",
+                "AI opens the Jira ticket",
+                "AI recaps the plan",
+                "Human approval: I approve",
+                "AI codes + tests",
+                "Second model reviews",
+                "Human approval: Merge on my approval",
+                "Human approval: Deploy on my go",
+                "Documentation",
+                "AI handover",
+                "Repeat",
+            ];
+            steps.push(
+                check(
+                    "eleven steps, connector path, phases, stats, sr list",
+                    f.stepsCount === 11 &&
+                        JSON.stringify(f.nums) ===
+                            JSON.stringify([
+                                "01",
+                                "02",
+                                "03",
+                                "04",
+                                "05",
+                                "06",
+                                "07",
+                                "08",
+                                "09",
+                                "10",
+                                "11",
+                            ]) &&
+                        JSON.stringify(f.labelText) ===
+                            JSON.stringify([
+                                "Message the AI in Slack",
+                                "AI opens the Jira ticket",
+                                "AI recaps the plan",
+                                "I approve",
+                                "AI codes + tests",
+                                "Second model reviews",
+                                "Merge on my approval",
+                                "Deploy on my go",
+                                "Documentation",
+                                "AI handover",
+                                "Repeat",
+                            ]) &&
+                        JSON.stringify(f.path) ===
+                            JSON.stringify([
+                                "M116 92 L194 262 L272 262 L350 92 L428 262 L506 262 L584 177 L662 177 L740 262 L818 262 L896 262",
+                                "M92 365v16m0 -8H372m0 -8v16",
+                                "M404 365v16m0 -8H606m0 -8v16",
+                                "M638 365v16m0 -8H918m0 -8v16",
+                            ]) &&
+                        JSON.stringify(f.phases) === JSON.stringify(["PLAN", "BUILD", "SHIP"]) &&
+                        JSON.stringify(f.phaseSub) ===
+                            JSON.stringify([
+                                "Scope before any code",
+                                "Code, then a second opinion",
+                                "Release and hand over",
+                            ]) &&
+                        JSON.stringify(f.stats) ===
+                            JSON.stringify(["98Ticketed PRs", "3Approval gates", "2AI models"]) &&
+                        JSON.stringify(f.sr) === JSON.stringify(GATES) &&
+                        f.srOnlyHidden,
+                    JSON.stringify({ path: f.path[0], sr: f.sr }),
+                ),
+                check(
+                    "section ids kept; nav links resolve to #how-i-work and #toolbelt",
+                    f.anchors.how === "how-i-work" &&
+                        f.anchors.tb === "toolbelt" &&
+                        f.anchors.hasHow > 0 &&
+                        f.anchors.hasTb > 0,
+                    JSON.stringify(f.anchors),
+                ),
+            );
+
+            // svg from 768 up, mobile list below (site.css, max-width 767px).
+            const wide = width >= 768;
+            steps.push(
+                check(
+                    `at ${width}: ${wide ? "svg shown, mobile list hidden" : "mobile list shown, svg hidden"}`,
+                    wide
+                        ? f.svgVisible && !f.listVisible && f.laneLabelsDisplay === "none"
+                        : !f.svgVisible &&
+                              f.listVisible &&
+                              f.listDisplay === "flex" &&
+                              f.laneLabelsDisplay === "flex",
+                    JSON.stringify({
+                        svg: f.svgDisplay,
+                        list: f.listDisplay,
+                        lanes: f.laneLabelsDisplay,
+                    }),
+                ),
+            );
+            if (wide) {
+                steps.push(
+                    check(
+                        "no step label overlaps another label or a node, no connector crosses a label",
+                        f.overlaps.length === 0 && f.crossings.length === 0,
+                        JSON.stringify({
+                            overlaps: f.overlaps,
+                            crossings: f.crossings.slice(0, 5),
+                            fonts: f.fonts,
+                            scale: f.svgWidthScale,
+                        }),
+                    ),
+                );
+            } else {
+                const boxes = f.mobile.boxes;
+                const rowsApart = boxes.every((b, i) => i === 0 || b.y >= boxes[i - 1].b - 0.5);
+                // The centre line is `.workflow-mobile:before` (top 12px, bottom 30px of the list box).
+                const lineTop = parseFloat(f.mobile.before.top);
+                const lineBottom = f.mobile.listBox.h - parseFloat(f.mobile.before.bottom);
+                steps.push(
+                    check(
+                        "mobile: 14 rows inside the viewport, none overlapping, centre line spans the list",
+                        f.mobile.count === 14 &&
+                            boxes.every((b) => b.x >= -0.5 && b.r <= f.viewport + 0.5) &&
+                            rowsApart &&
+                            f.mobile.before.content === '""' &&
+                            f.mobile.before.position === "absolute" &&
+                            f.mobile.before.border === "2px" &&
+                            lineTop <= boxes[0].y - f.mobile.listBox.y + boxes[0].h / 2 &&
+                            lineBottom >= boxes[boxes.length - 1].y - f.mobile.listBox.y &&
+                            JSON.stringify(f.laneLabels) === JSON.stringify(["ME", "AI"]),
+                        JSON.stringify({
+                            before: f.mobile.before,
+                            list: f.mobile.listBox,
+                            fonts: f.fonts,
+                        }),
+                    ),
+                );
+            }
+
+            const g = f.tb.groups;
+            steps.push(
+                check(
+                    "24 tools in 4 groups with names and icons",
+                    f.tb.total === 24 &&
+                        JSON.stringify(g.map((x) => x.h3)) ===
+                            JSON.stringify([
+                                "Frontend",
+                                "Backend & Data",
+                                "Cloud & DevOps",
+                                "AI & Automation",
+                            ]) &&
+                        JSON.stringify(g.map((x) => x.names)) ===
+                            JSON.stringify([
+                                ["Next.js", "React", "Vue.js", "TypeScript", "Tailwind", "Figma"],
+                                ["Node.js", "Express", "GraphQL", "REST", "MongoDB", "PostgreSQL"],
+                                [
+                                    "DigitalOcean",
+                                    "GCP",
+                                    "Terraform",
+                                    "Docker",
+                                    "Nginx",
+                                    "GitHub Actions",
+                                ],
+                                ["Python", "LangGraph", "Claude", "Codex", "Slack", "Jira"],
+                            ]) &&
+                        g.every(
+                            (x) =>
+                                x.icons.length === 6 &&
+                                x.icons.every((i) => i.startsWith("assets/icons/")),
+                        ),
+                    JSON.stringify(g.map((x) => x.icons)),
+                ),
+                check(
+                    "every icon 200 image/svg+xml and decoded",
+                    f.tb.heads.length === 24 &&
+                        f.tb.heads.every(
+                            (h) => h.status === 200 && h.type === "image/svg+xml" && h.bytes > 0,
+                        ) &&
+                        f.tb.decoded.length === 24 &&
+                        f.tb.decoded.every(
+                            (d) =>
+                                d.complete &&
+                                d.w > 0 &&
+                                d.h > 0 &&
+                                JSON.stringify(d.attrs) ===
+                                    JSON.stringify(["", "48", "48", "lazy"]),
+                        ),
+                    JSON.stringify(f.tb.heads.map((h) => [h.url, h.status, h.type])),
+                ),
+                check(
+                    `tool tiles at ${width}: inside the viewport, names not clipped${width >= 1440 ? ", one row of six per group" : ""}`,
+                    g.every(
+                        (x) =>
+                            x.clipped.length === 0 &&
+                            x.tilesInside &&
+                            (width < 1440 || x.rows === 1),
+                    ),
+                    JSON.stringify(g.map((x) => ({ rows: x.rows, clipped: x.clipped }))),
+                ),
+                check(
+                    "no horizontal overflow",
+                    f.overflow <= 0,
+                    `scrollWidth - innerWidth = ${f.overflow}`,
+                ),
+            );
+
+            const files = [];
+            // behavior "instant": the page's smooth scroll would otherwise leave the shot mid-scroll.
+            const bring = (sel, block) =>
+                page.run(
+                    `document.querySelector(${JSON.stringify(sel)}).scrollIntoView({ behavior: "instant", block: ${JSON.stringify(block)} })`,
+                );
+            await bring("#how-i-work", "start");
+            files.push(await shot("how"));
+            await bring(
+                wide ? "#how-i-work .workflow-desktop" : "#how-i-work .workflow-mobile",
+                "center",
+            );
+            files.push(await shot("workflow"));
+            await bring("#toolbelt", "start");
+            files.push(await shot("toolbelt"));
+            return { steps, files };
+        },
+    },
     "unknown-url": {
         about: "Opens /does-not-exist and /about#work: replaced with / (known hash kept), shell still shown.",
         async run(page, { shot }) {
@@ -1207,7 +1517,7 @@ export default {
     },
 
     help: [
-        "flow --list                        list flows (shell, anchors, assets, layout, hero-story, work, unknown-url)",
+        "flow --list                        list flows (shell, anchors, assets, layout, hero-story, work, how-toolbelt, unknown-url)",
         "flow <name> [--width 390,1440]     run a flow at each width; screenshots go to the evidence folder",
         "fit wide                           no horizontal overflow at 1440 and 1920, anchors present",
     ],
