@@ -1,7 +1,7 @@
 # Scroll and CTA wiring (PVUE-11)
 
 Wires the behavior of the live `site.js` lines 40-71 (`updateSection`, `docs/migration/behavior-checklist.md` sections 2
-and 3): the active rail link and the rail "Let's build" button. Dialog and media behavior stay with PVUE-12.
+and 3): the active rail link and the rail "Let's build" button. Dialog and media behavior are PVUE-12 (`dialog-media.md`).
 
 ## What was wired
 

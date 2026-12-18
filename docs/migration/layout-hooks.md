@@ -3,7 +3,7 @@
 Markup for the mobile header, mobile dialog, hero top bar, side rail and footer, copied verbatim from the live page
 (`site/index.html` lines 41-250 and 1238-1321 of `portfolio-revamp`). No CSS changed (`src/styles.test.js` still proves
 `site.css` and `tokens.css` equal live). The layout components hold no behavior of their own: the toggle does not open
-the dialog (PVUE-12). `aria-current` and the rail CTA state are driven from `App.vue` through the props below
+the dialog; `App.vue` wires it with `useMobileMenu` (PVUE-12, see `dialog-media.md`). `aria-current` and the rail CTA state are driven from `App.vue` through the props below
 (PVUE-11, see `scroll-cta.md`).
 
 ## DOM order
@@ -15,12 +15,12 @@ skip link, `header.mobile-header`, `dialog#mobile-menu`, `section#top.hero`, `di
 
 | Component | Hooks for later tickets |
 | --- | --- |
-| `MobileHeader.vue` | prop `expanded` (Boolean, default false) drives `aria-expanded`; emits `toggle` on click; exposes `toggleButton` (PVUE-12) |
-| `MobileMenu.vue` | exposes `dialog`, `closeButton`, and `links()` (function returning every anchor in the dialog, in DOM order); emits nothing (PVUE-12) |
+| `MobileHeader.vue` | prop `expanded` (Boolean, default false) drives `aria-expanded`; emits `toggle` on click; exposes `toggleButton`; `App.vue` passes `expanded` from `useMobileMenu` (PVUE-12) |
+| `MobileMenu.vue` | exposes `dialog`, `closeButton`, and `links()` (function returning every anchor in the dialog, in DOM order); emits nothing; `useMobileMenu` attaches the dialog behavior (PVUE-12) |
 | `SideRail.vue` | prop `current` (section id or null) sets `aria-current="true"` on that rail link only; prop `ctaHidden` sets `visibility:hidden` and `tabindex=-1` on "Let's build"; exposes `root`, `links` (rail section links), `cta` (PVUE-11) |
 | `SiteFooter.vue` | exposes `root` and `cta` (the "Email me" link, the element the rail CTA watches) (PVUE-11) |
 | `HeroSection.vue`, `TopBar.vue` | expose `root` |
-| `WorkSection.vue` | exposes `root` and `videos()` (every `<video>` in DOM order, 5); prop `posterOnly` (Boolean, default false) renders live's reduced-motion end state (no `autoplay`, `data-src` instead of `src`); `ProjectMedia.vue` exposes `video` (PVUE-8, for PVUE-11 and PVUE-12) |
+| `WorkSection.vue` | exposes `root` and `videos()` (every `<video>` in DOM order, 5); prop `posterOnly` (Boolean, default false) renders live's reduced-motion end state (no `autoplay`, `data-src` instead of `src`); `ProjectMedia.vue` exposes `video` (PVUE-8); `App.vue` passes `posterOnly` from `useReducedMotionVideos` and the hook reads `videos()` (PVUE-12) |
 
 Defaults reproduce the live pre-script state: no `aria-current`, CTA visible. `App.vue` now passes `current` and
 `ctaHidden` from `useSectionNav` (PVUE-11). `src/shell/siteLinks.js` is the one source
