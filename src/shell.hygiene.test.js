@@ -49,6 +49,14 @@ describe("shell hygiene", () => {
         }
     });
 
+    it("finds the section targets through template refs, not the document", () => {
+        for (const file of ["App.vue", join("composables", "useSectionNav.js")]) {
+            expect(read(join(root, "src", file)), file).not.toMatch(
+                /document\.(querySelector|getElementById)/,
+            );
+        }
+    });
+
     it("has the portfolio title, not the starter title", () => {
         const html = read(join(root, "index.html"));
         expect(html).not.toContain("vue-js-boilerplate");

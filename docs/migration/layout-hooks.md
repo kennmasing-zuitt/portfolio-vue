@@ -2,8 +2,9 @@
 
 Markup for the mobile header, mobile dialog, hero top bar, side rail and footer, copied verbatim from the live page
 (`site/index.html` lines 41-250 and 1238-1321 of `portfolio-revamp`). No CSS changed (`src/styles.test.js` still proves
-`site.css` and `tokens.css` equal live). No behavior: the toggle does not open the dialog, nothing sets `aria-current`,
-the rail CTA is never hidden.
+`site.css` and `tokens.css` equal live). The layout components hold no behavior of their own: the toggle does not open
+the dialog (PVUE-12). `aria-current` and the rail CTA state are driven from `App.vue` through the props below
+(PVUE-11, see `scroll-cta.md`).
 
 ## DOM order
 
@@ -21,7 +22,8 @@ skip link, `header.mobile-header`, `dialog#mobile-menu`, `section#top.hero`, `di
 | `HeroSection.vue`, `TopBar.vue` | expose `root` |
 | `WorkSection.vue` | exposes `root` and `videos()` (every `<video>` in DOM order, 5); prop `posterOnly` (Boolean, default false) renders live's reduced-motion end state (no `autoplay`, `data-src` instead of `src`); `ProjectMedia.vue` exposes `video` (PVUE-8, for PVUE-11 and PVUE-12) |
 
-Defaults reproduce the live pre-script state: no `aria-current`, CTA visible. `src/shell/siteLinks.js` is the one source
+Defaults reproduce the live pre-script state: no `aria-current`, CTA visible. `App.vue` now passes `current` and
+`ctaHidden` from `useSectionNav` (PVUE-11). `src/shell/siteLinks.js` is the one source
 for the five section links, the CV, email, GitHub, LinkedIn, Figma and source links, and the social icons, so the rail,
 dialog, top bar and footer cannot drift.
 
@@ -44,7 +46,7 @@ production build. Everything matches except two expected differences:
 - `.rail` height (live 4403 to 5530, local 900): live's rail stretches to the full page; the Story, Work, How I work and
   Toolbelt bodies arrived with PVUE-7 to PVUE-9 (this measurement was taken before them).
 - First rail link color (live `rgb(20, 48, 79)`, local `rgb(79, 100, 120)`): live's script marks the first link
-  `aria-current` on load. That is PVUE-11.
+  `aria-current` on load. Closed by PVUE-11 (`scroll-cta.md`): Story is current at mount.
 
 Rail stickiness, the footer position and the footer sprite at >= 1640px need real section heights; they are compared in
 PVUE-14.
