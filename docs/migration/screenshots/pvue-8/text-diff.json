@@ -1,0 +1,53 @@
+{
+  "sourceCommit": "632236db4d7e55368797aa28e3fbf147753674a8",
+  "sections": {
+    "#work": {
+      "widths": {
+        "390": {
+          "renderedTextSame": true,
+          "charactersSame": true,
+          "outlineSame": true,
+          "linksSame": true,
+          "mediaSame": true,
+          "linkCount": 13,
+          "renderedTextLength": 858,
+          "characters": 754,
+          "outlineLength": 300
+        },
+        "768": {
+          "renderedTextSame": true,
+          "charactersSame": true,
+          "outlineSame": true,
+          "linksSame": true,
+          "mediaSame": true,
+          "linkCount": 13,
+          "renderedTextLength": 904,
+          "characters": 754,
+          "outlineLength": 300
+        },
+        "1024": {
+          "renderedTextSame": true,
+          "charactersSame": true,
+          "outlineSame": true,
+          "linksSame": true,
+          "mediaSame": true,
+          "linkCount": 13,
+          "renderedTextLength": 904,
+          "characters": 754,
+          "outlineLength": 300
+        },
+        "1440": {
+          "renderedTextSame": true,
+          "charactersSame": true,
+          "outlineSame": true,
+          "linksSame": true,
+          "mediaSame": true,
+          "linkCount": 13,
+          "renderedTextLength": 904,
+          "characters": 754,
+          "outlineLength": 300
+        }
+      }
+    }
+  }
+}
