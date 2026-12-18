@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "flows": [
+    {
+      "name": "shell",
+      "about": "Home at /: portfolio title, main#main, five anchors in order, no starter text."
+    },
+    {
+      "name": "anchors",
+      "about": "Opens /#story, /#work, /#how-i-work, /#toolbelt, /#contact: hash kept, target exists."
+    },
+    {
+      "name": "unknown-url",
+      "about": "Opens /does-not-exist and /about#work: replaced with / (known hash kept), shell still shown."
+    }
+  ]
+}

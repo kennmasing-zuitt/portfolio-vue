@@ -1,0 +1,80 @@
+{
+  "ok": true,
+  "flow": "shell",
+  "results": [
+    {
+      "width": 390,
+      "ok": true,
+      "steps": [
+        {
+          "check": "path is /",
+          "ok": true,
+          "detail": "/"
+        },
+        {
+          "check": "title is the portfolio title",
+          "ok": true,
+          "detail": "Kenneth Masing: Full-Stack & AI Engineer"
+        },
+        {
+          "check": "main#main present",
+          "ok": true
+        },
+        {
+          "check": "anchors in order",
+          "ok": true,
+          "detail": "story,work,how-i-work,toolbelt,contact"
+        },
+        {
+          "check": "skip link targets #main",
+          "ok": true,
+          "detail": "#main"
+        },
+        {
+          "check": "no starter text",
+          "ok": true
+        }
+      ],
+      "files": [
+        ".verify/evidence/fix1/shell-390.png"
+      ]
+    },
+    {
+      "width": 1440,
+      "ok": true,
+      "steps": [
+        {
+          "check": "path is /",
+          "ok": true,
+          "detail": "/"
+        },
+        {
+          "check": "title is the portfolio title",
+          "ok": true,
+          "detail": "Kenneth Masing: Full-Stack & AI Engineer"
+        },
+        {
+          "check": "main#main present",
+          "ok": true
+        },
+        {
+          "check": "anchors in order",
+          "ok": true,
+          "detail": "story,work,how-i-work,toolbelt,contact"
+        },
+        {
+          "check": "skip link targets #main",
+          "ok": true,
+          "detail": "#main"
+        },
+        {
+          "check": "no starter text",
+          "ok": true
+        }
+      ],
+      "files": [
+        ".verify/evidence/fix1/shell-1440.png"
+      ]
+    }
+  ]
+}
