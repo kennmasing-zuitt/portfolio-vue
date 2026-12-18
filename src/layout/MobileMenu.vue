@@ -2,7 +2,7 @@
     import { ref } from "vue";
     import { CV_HREF, SECTION_LINKS, SOCIALS } from "../shell/siteLinks.js";
 
-    // Refs for PVUE-12 (dialog behavior). This component opens and closes nothing itself.
+    // Refs that `useMobileMenu` (App.vue) wires. This component opens and closes nothing itself.
     const dialog = ref(null);
     const closeButton = ref(null);
     // All anchors in the dialog, in DOM order (a function: they sit in a v-for and outside it).

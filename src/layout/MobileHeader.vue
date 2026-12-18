@@ -1,7 +1,7 @@
 <script setup>
     import { ref } from "vue";
 
-    // `expanded` is the state hook for PVUE-12 (dialog): it drives aria-expanded.
+    // `expanded` drives aria-expanded; `useMobileMenu` (App.vue) owns it. `toggleButton` is the trigger it wires.
     defineProps({ expanded: { type: Boolean, default: false } });
     defineEmits(["toggle"]);
 

@@ -24,11 +24,11 @@
     import { WORK } from "../content/projects.js";
 
     defineProps({
-        // Live's reduced-motion end state (poster only). PVUE-12 drives it from matchMedia.
+        // Live's reduced-motion end state (poster only). `useReducedMotionVideos` (App.vue) drives it from matchMedia.
         posterOnly: { type: Boolean, default: false },
     });
 
-    // Markup only: no listeners or observers. PVUE-11 reads `root`; PVUE-12 reads `videos()`.
+    // Markup only: no listeners or observers. `useSectionNav` reads `root`; `useReducedMotionVideos` reads `videos()`.
     const root = ref(null);
     const videos = () => [...(root.value?.querySelectorAll("video") ?? [])];
     defineExpose({ root, videos });

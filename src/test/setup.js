@@ -10,3 +10,12 @@ class InertIntersectionObserver {
 }
 
 globalThis.IntersectionObserver ??= InertIntersectionObserver;
+
+// jsdom has no matchMedia. Tests that mount App get an inert one (nothing matches, nothing changes);
+// tests that drive preferences install their own controllable stub.
+globalThis.matchMedia ??= (query) => ({
+    matches: false,
+    media: query,
+    addEventListener() {},
+    removeEventListener() {},
+});

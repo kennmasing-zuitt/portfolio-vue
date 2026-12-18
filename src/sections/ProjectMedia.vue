@@ -31,11 +31,11 @@
         // { type: "video", src, poster, width, height } or { type: "image", src, alt, width, height, loading }
         media: { type: Object, required: true },
         // Live's reduced-motion end state: no autoplay and the source holds data-src, so only the poster shows.
-        // PVUE-12 owns the matchMedia listener that flips this at runtime.
+        // `useReducedMotionVideos` owns the matchMedia listener that flips this at runtime.
         posterOnly: { type: Boolean, default: false },
     });
 
-    // Exposes the <video> (null for an image card) for PVUE-12.
+    // Exposes the <video> (null for an image card).
     const video = ref(null);
 
     // Vue sets `muted` as a DOM property, which leaves no attribute; live's markup has the attribute.

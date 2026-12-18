@@ -294,6 +294,54 @@ function expectedTop(data, id, padding) {
     return data.pageTops[id] - y;
 }
 
+// Describes the focused element: "button#id", or `a[href="..."]`.
+const MENU_STATE = `(() => {
+    const d = document.querySelector("#mobile-menu");
+    const a = document.activeElement;
+    const describe = (el) =>
+        el.tagName === "A"
+            ? 'a[href="' + el.getAttribute("href") + '"]'
+            : el.tagName.toLowerCase() + (el.id ? "#" + el.id : "");
+    return {
+        open: d.open,
+        expanded: document.querySelector("#menu-toggle").getAttribute("aria-expanded"),
+        menuOpen: document.body.classList.contains("menu-open"),
+        bodyOverflow: getComputedStyle(document.body).overflow,
+        active: describe(a),
+        inside: d.contains(a),
+        focusable: d.querySelectorAll("a[href], button").length,
+    };
+})()`;
+const menuState = (page) => page.run(MENU_STATE);
+
+// A real mouse click at the centre of the element (not element.click()).
+async function mouseClick(page, selector) {
+    const point = await page.run(`(() => {
+        const r = document.querySelector(${JSON.stringify(selector)}).getBoundingClientRect();
+        return { x: r.x + r.width / 2, y: r.y + r.height / 2 };
+    })()`);
+    for (const type of ["mouseMoved", "mousePressed", "mouseReleased"]) {
+        await page.send("Input.dispatchMouseEvent", {
+            type,
+            ...point,
+            button: type === "mouseMoved" ? "none" : "left",
+            clickCount: type === "mouseMoved" ? 0 : 1,
+        });
+    }
+    await sleep(150);
+}
+
+const KEYS = { Tab: ["Tab", 9], Escape: ["Escape", 27] };
+
+// A real key press through the browser's input pipeline (CDP Input.dispatchKeyEvent).
+async function pressKey(page, name, { shift = false } = {}) {
+    const [code, keyCode] = KEYS[name];
+    const base = { key: name, code, windowsVirtualKeyCode: keyCode, modifiers: shift ? 8 : 0 };
+    await page.send("Input.dispatchKeyEvent", { type: "rawKeyDown", ...base });
+    await page.send("Input.dispatchKeyEvent", { type: "keyUp", ...base });
+    await sleep(120);
+}
+
 // ---------- flows ----------
 
 const flows = {
@@ -1145,7 +1193,7 @@ const flows = {
             );
 
             // Reduced motion: the poster boxes stay, CSS turns animation off (the data-src
-            // script behaviour is PVUE-12).
+            // script behaviour is PVUE-12, flow dialog-media).
             await page.send("Emulation.setEmulatedMedia", {
                 features: [{ name: "prefers-reduced-motion", value: "reduce" }],
             });
@@ -1653,6 +1701,368 @@ const flows = {
             return { steps, files };
         },
     },
+    "dialog-media": {
+        about: "Mobile menu keyboard and reduced-motion media (PVUE-12): open/close, Escape, Tab wrap, scroll lock, resize to desktop, poster-only videos, runtime preference changes.",
+        async run(page, { shot, width }) {
+            const mobile = width < 1024;
+            const steps = [];
+            const files = [];
+            const REDUCE = [{ name: "prefers-reduced-motion", value: "reduce" }];
+            try {
+                await page.send("Emulation.setEmulatedMedia", { features: [] });
+                await go(page, "/");
+
+                if (!mobile) {
+                    const f = await page.run(`(() => ({
+                        toggle: document.querySelector("#menu-toggle").getClientRects().length,
+                        header: getComputedStyle(document.querySelector(".mobile-header")).display,
+                        dialogOpen: document.querySelector("#mobile-menu").open,
+                    }))()`);
+                    steps.push(
+                        check(
+                            "D13 desktop: mobile header and toggle not rendered, dialog closed",
+                            f.toggle === 0 && f.header === "none" && !f.dialogOpen,
+                            JSON.stringify(f),
+                        ),
+                    );
+                } else {
+                    const closed = await menuState(page);
+                    steps.push(
+                        check(
+                            "D1 closed: dialog closed, aria-expanded false, no menu-open",
+                            !closed.open && closed.expanded === "false" && !closed.menuOpen,
+                            JSON.stringify(closed),
+                        ),
+                    );
+
+                    // D2, D3, D4, D6: a real mouse click on the toggle.
+                    await mouseClick(page, "#menu-toggle");
+                    await page.until(
+                        `document.querySelector("#mobile-menu").open`,
+                        "the dialog to open",
+                    );
+                    const opened = await menuState(page);
+                    steps.push(
+                        check(
+                            "D2 click opens the modal dialog: open, aria-expanded true, menu-open",
+                            opened.open && opened.expanded === "true" && opened.menuOpen,
+                            JSON.stringify(opened),
+                        ),
+                        check(
+                            "D3 focus moves to #menu-close",
+                            opened.active === "button#menu-close",
+                            opened.active,
+                        ),
+                        check(
+                            "D4 background scroll locked: body overflow hidden while open",
+                            opened.bodyOverflow === "hidden",
+                            opened.bodyOverflow,
+                        ),
+                        check(
+                            "D6 eleven focusable items",
+                            opened.focusable === 11,
+                            String(opened.focusable),
+                        ),
+                    );
+                    files.push(await shot("dialog-open"));
+
+                    // D7: twelve real Tab presses from #menu-close; focus never leaves the dialog.
+                    const tabs = [];
+                    for (let i = 0; i < 12; i += 1) {
+                        await pressKey(page, "Tab");
+                        tabs.push(await menuState(page));
+                    }
+                    const seq = tabs.map((s) => s.active);
+                    const hrefs = seq.map((a) => a.replace(/^a\[href="(.*)"\]$/, "$1"));
+                    steps.push(
+                        check(
+                            "D7 Tab x12: five section links, CTA, cv.pdf, three externals, wraps to #menu-close, then the first link",
+                            JSON.stringify(hrefs.slice(0, 6)) ===
+                                JSON.stringify([
+                                    "#story",
+                                    "#work",
+                                    "#how-i-work",
+                                    "#toolbelt",
+                                    "#contact",
+                                    "#contact",
+                                ]) &&
+                                hrefs[6] === "cv.pdf" &&
+                                hrefs[9].startsWith("mailto:") &&
+                                hrefs[10] === "button#menu-close" &&
+                                hrefs[11] === "#story",
+                            seq.join(" | "),
+                        ),
+                        check(
+                            "D7 focus stayed inside #mobile-menu on all 12 presses",
+                            tabs.every((s) => s.inside),
+                            tabs.map((s) => s.inside).join(","),
+                        ),
+                    );
+
+                    // D8: Shift+Tab on the first item wraps to the last.
+                    await page.run(`document.querySelector("#menu-close").focus()`);
+                    await pressKey(page, "Tab", { shift: true });
+                    const back = await menuState(page);
+                    steps.push(
+                        check(
+                            "D8 Shift+Tab from #menu-close wraps to the last link (mailto)",
+                            back.active.startsWith('a[href="mailto:') && back.inside,
+                            back.active,
+                        ),
+                    );
+
+                    // D9, D12: real Escape.
+                    await pressKey(page, "Escape");
+                    await page.until(
+                        `!document.querySelector("#mobile-menu").open`,
+                        "Escape to close",
+                    );
+                    const esc = await menuState(page);
+                    steps.push(
+                        check(
+                            "D9 Escape closes: aria-expanded false, no menu-open, focus on the toggle",
+                            !esc.open &&
+                                esc.expanded === "false" &&
+                                !esc.menuOpen &&
+                                esc.active === "button#menu-toggle",
+                            JSON.stringify(esc),
+                        ),
+                        check(
+                            "D4 scroll unlocked after close",
+                            esc.bodyOverflow !== "hidden",
+                            esc.bodyOverflow,
+                        ),
+                    );
+                    files.push(await shot("dialog-after-escape"));
+
+                    // D10: close button, real click.
+                    await mouseClick(page, "#menu-toggle");
+                    await page.until(`document.querySelector("#mobile-menu").open`, "reopen");
+                    await mouseClick(page, "#menu-close");
+                    await page.until(
+                        `!document.querySelector("#mobile-menu").open`,
+                        "close button",
+                    );
+                    const closeBtn = await menuState(page);
+                    steps.push(
+                        check(
+                            "D10 close button: same end state as Escape",
+                            !closeBtn.open &&
+                                closeBtn.expanded === "false" &&
+                                !closeBtn.menuOpen &&
+                                closeBtn.active === "button#menu-toggle",
+                            JSON.stringify(closeBtn),
+                        ),
+                    );
+
+                    // D11: a link closes the dialog and navigates.
+                    await mouseClick(page, "#menu-toggle");
+                    await page.until(`document.querySelector("#mobile-menu").open`, "reopen");
+                    await mouseClick(page, '#mobile-menu nav a[href="#work"]');
+                    await page.until(
+                        `!document.querySelector("#mobile-menu").open`,
+                        "link to close",
+                    );
+                    await page.run(SCROLL_STABLE);
+                    const nav = await page.run(`(() => ({
+                        hash: location.hash,
+                        top: Math.round(document.querySelector("#work").getBoundingClientRect().top),
+                    }))()`);
+                    const link = await menuState(page);
+                    steps.push(
+                        check(
+                            "D11 link click closes the dialog, goes to #work, focus on the toggle",
+                            !link.open &&
+                                link.expanded === "false" &&
+                                !link.menuOpen &&
+                                link.active === "button#menu-toggle" &&
+                                nav.hash === "#work" &&
+                                Math.abs(nav.top - 84) <= 1,
+                            JSON.stringify({ ...link, ...nav }),
+                        ),
+                    );
+
+                    // D13: opening at 390 then widening to 1440 closes the dialog.
+                    await mouseClick(page, "#menu-toggle");
+                    await page.until(`document.querySelector("#mobile-menu").open`, "reopen");
+                    await page.setWidth(1440);
+                    await page.until(
+                        `!document.querySelector("#mobile-menu").open`,
+                        "desktop width to close",
+                    );
+                    const wide = await menuState(page);
+                    steps.push(
+                        check(
+                            "D13 resize 390 to 1440 closes the open dialog",
+                            !wide.open && wide.expanded === "false" && !wide.menuOpen,
+                            JSON.stringify(wide),
+                        ),
+                    );
+                    await page.setWidth(width);
+                    await go(page, "/");
+                }
+
+                // R1: motion allowed.
+                const attrs = `[...document.querySelectorAll("#work video")].map((v) => {
+                    const s = v.querySelector("source");
+                    return {
+                        autoplay: v.hasAttribute("autoplay"),
+                        muted: v.hasAttribute("muted"),
+                        loop: v.loop,
+                        inline: v.hasAttribute("playsinline"),
+                        poster: Boolean(v.getAttribute("poster")),
+                        src: s.getAttribute("src"),
+                        dataSrc: s.getAttribute("data-src"),
+                        networkState: v.networkState,
+                        readyState: v.readyState,
+                        paused: v.paused,
+                        top: v.getBoundingClientRect().top,
+                        bottom: v.getBoundingClientRect().bottom,
+                    };
+                })`;
+                const allowed = await page.run(attrs);
+                steps.push(
+                    check(
+                        "R1 motion allowed: 5 of 5 keep autoplay, muted, loop, playsinline, poster and source[src], no data-src",
+                        allowed.length === 5 &&
+                            allowed.every(
+                                (v) =>
+                                    v.autoplay &&
+                                    v.muted &&
+                                    v.loop &&
+                                    v.inline &&
+                                    v.poster &&
+                                    v.src &&
+                                    !v.dataSrc,
+                            ),
+                        JSON.stringify(
+                            allowed.map((v) => [v.autoplay, v.muted, v.loop, v.inline, v.src]),
+                        ),
+                    ),
+                );
+                await page.run(`document.querySelector("#work").scrollIntoView()`);
+                const inView = `(() => {
+                    const v = [...document.querySelectorAll("#work video")].find((el) => {
+                        const r = el.getBoundingClientRect();
+                        return r.top >= 0 && r.bottom <= innerHeight;
+                    }) ?? document.querySelector("#work video");
+                    return v;
+                })()`;
+                await page.until(`${inView}.paused === false`, "the in-view video to play");
+                steps.push(
+                    check(
+                        "R1 the in-view video is playing (offscreen ones stay paused in headless Chrome)",
+                        true,
+                    ),
+                );
+                files.push(await shot("motion-allowed-work"));
+
+                // R2, R3 at runtime: reduce without reload.
+                await page.send("Emulation.setEmulatedMedia", { features: REDUCE });
+                await page.until(
+                    `[...document.querySelectorAll("#work video")].every((v) => !v.hasAttribute("autoplay") && !v.querySelector("source").hasAttribute("src"))`,
+                    "runtime reduce to update the videos",
+                );
+                const runtimeReduced = await page.run(attrs);
+                steps.push(
+                    check(
+                        "R2/R3 reduce at runtime: 5 of 5 without autoplay and source[src], data-src set, paused, no media loaded",
+                        runtimeReduced.length === 5 &&
+                            runtimeReduced.every(
+                                (v) =>
+                                    !v.autoplay &&
+                                    v.src === null &&
+                                    /\.mp4$/.test(v.dataSrc ?? "") &&
+                                    v.paused &&
+                                    v.networkState === 3 &&
+                                    v.readyState === 0,
+                            ),
+                        JSON.stringify(
+                            runtimeReduced.map((v) => [
+                                v.autoplay,
+                                v.src,
+                                v.networkState,
+                                v.readyState,
+                                v.paused,
+                            ]),
+                        ),
+                    ),
+                );
+
+                // R6: allow again at runtime.
+                await page.send("Emulation.setEmulatedMedia", { features: [] });
+                await page.until(
+                    `[...document.querySelectorAll("#work video")].every((v) => v.hasAttribute("autoplay") && v.querySelector("source").hasAttribute("src"))`,
+                    "runtime allow to restore the videos",
+                );
+                await page.until(`${inView}.paused === false`, "the in-view video to play again");
+                const restored = await page.run(attrs);
+                steps.push(
+                    check(
+                        "R6 allow again at runtime: autoplay and source[src] restored on 5 of 5, in-view video playing",
+                        restored.length === 5 &&
+                            restored.every((v) => v.autoplay && v.src && !v.dataSrc),
+                        JSON.stringify(restored.map((v) => [v.autoplay, v.src, v.paused])),
+                    ),
+                );
+
+                // R2, R3 at load: reduce before the page loads; nothing may request an MP4.
+                await page.send("Emulation.setEmulatedMedia", { features: REDUCE });
+                // A real reload: a hash-only navigation would keep the document and its media state.
+                await page.send("Page.reload");
+                await sleep(300);
+                await settle(page);
+                await page.run(`document.querySelector("#work").scrollIntoView()`);
+                await sleep(1000);
+                const loaded = await page.run(`(() => ({
+                    videos: ${attrs},
+                    mp4: performance.getEntriesByType("resource").filter((e) => /\\.mp4/.test(e.name)).length,
+                    posters: [...document.querySelectorAll("#work .project-media")].map((m) => {
+                        const r = m.getBoundingClientRect();
+                        return getComputedStyle(m).display !== "none" && r.width > 0 && r.height > 0;
+                    }),
+                }))()`);
+                steps.push(
+                    check(
+                        "R2/R3 reduce at load: 5 of 5 no autoplay, no source[src], data-src set, networkState 3, readyState 0, paused",
+                        loaded.videos.length === 5 &&
+                            loaded.videos.every(
+                                (v) =>
+                                    !v.autoplay &&
+                                    v.poster &&
+                                    v.src === null &&
+                                    /\.mp4$/.test(v.dataSrc ?? "") &&
+                                    v.networkState === 3 &&
+                                    v.readyState === 0 &&
+                                    v.paused,
+                            ),
+                        JSON.stringify(
+                            loaded.videos.map((v) => [
+                                v.autoplay,
+                                v.src,
+                                v.networkState,
+                                v.readyState,
+                            ]),
+                        ),
+                    ),
+                    check(
+                        "R3 no .mp4 request in the resource timing list",
+                        loaded.mp4 === 0,
+                        String(loaded.mp4),
+                    ),
+                    check(
+                        "R4 poster boxes stay displayed",
+                        loaded.posters.length === 6 && loaded.posters.every(Boolean),
+                        loaded.posters.join(","),
+                    ),
+                );
+                files.push(await shot("reduced-motion-work"));
+            } finally {
+                await page.send("Emulation.setEmulatedMedia", { features: [] });
+            }
+            return { steps, files };
+        },
+    },
     "unknown-url": {
         about: "Opens /does-not-exist and /about#work: replaced with / (known hash kept), shell still shown.",
         async run(page, { shot }) {
@@ -1823,7 +2233,7 @@ export default {
     },
 
     help: [
-        "flow --list                        list flows (shell, anchors, assets, layout, hero-story, work, how-toolbelt, nav, unknown-url)",
+        "flow --list                        list flows (shell, anchors, assets, layout, hero-story, work, how-toolbelt, nav, dialog-media, unknown-url)",
         "flow <name> [--width 390,1440]     run a flow at each width; screenshots go to the evidence folder",
         "fit wide                           no horizontal overflow at 1440 and 1920, anchors present",
     ],

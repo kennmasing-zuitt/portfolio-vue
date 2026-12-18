@@ -1,6 +1,8 @@
 <script setup>
     import { ref } from "vue";
     import { useSectionNav } from "./composables/useSectionNav.js";
+    import { useMobileMenu } from "./composables/useMobileMenu.js";
+    import { useReducedMotionVideos } from "./composables/useReducedMotionVideos.js";
     import { useLocationGuard } from "./shell/useLocationGuard.js";
     import MobileHeader from "./layout/MobileHeader.vue";
     import MobileMenu from "./layout/MobileMenu.vue";
@@ -30,18 +32,28 @@
         ],
         footerCta: () => footer.value?.cta,
     });
+
+    // Mobile menu dialog and reduced-motion videos (PVUE-12), on the layout and media refs.
+    const header = ref(null);
+    const menu = ref(null);
+    const { expanded } = useMobileMenu({
+        toggle: () => header.value?.toggleButton,
+        dialog: () => menu.value?.dialog,
+        closeButton: () => menu.value?.closeButton,
+    });
+    const { posterOnly } = useReducedMotionVideos({ videos: () => work.value?.videos() ?? [] });
 </script>
 
 <template>
     <a class="skip-link" href="#main">Skip to content</a>
-    <MobileHeader />
-    <MobileMenu />
+    <MobileHeader ref="header" :expanded="expanded" />
+    <MobileMenu ref="menu" />
     <HeroSection />
     <div class="body-layout">
         <SideRail :current="current" :cta-hidden="ctaHidden" />
         <main id="main">
             <StorySection ref="story" />
-            <WorkSection ref="work" />
+            <WorkSection ref="work" :poster-only="posterOnly" />
             <HowIWorkSection ref="how" />
             <ToolbeltSection ref="toolbelt" />
         </main>
