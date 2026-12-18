@@ -26,9 +26,9 @@ dialog, top bar and footer cannot drift.
 
 ## Hero split
 
-`HeroSection.vue` holds the top bar and `h1#hero-heading` ("I drew / buildings.") only. PVUE-7 fills `.hero-body`
-(statement, licence line, second Resume link, title block). A different split means editing `HeroSection.vue` only.
-Until then `cv.pdf` appears 4 times (dialog, top bar, rail, footer); live has 5.
+`HeroSection.vue` is complete since PVUE-7: top bar, `h1#hero-heading`, statement, licence block with the second Resume
+link, and the title block (`HeroTitleBlock.vue`, data in `src/content/hero.js`). `cv.pdf` now appears 5 times (dialog, top
+bar, hero licence block, rail, footer), as on live. See `hero-story.md`.
 
 ## Evidence
 
