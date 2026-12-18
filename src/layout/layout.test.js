@@ -171,10 +171,14 @@ describe("shared layout controls", () => {
             "Figma design file (opens in a new tab)",
             "Portfolio source on GitHub (opens in a new tab)",
         ]);
-        for (const img of document.querySelectorAll("img")) {
+        // The Work section's images are covered by work.test.js (one has a published alt text).
+        const shellImages = [...document.querySelectorAll("img")].filter(
+            (i) => !i.closest("#work"),
+        );
+        for (const img of shellImages) {
             expect(img.getAttribute("alt"), img.getAttribute("src")).toBe("");
         }
-        const sizes = [...document.querySelectorAll("img")].map((i) => i.getAttribute("width"));
+        const sizes = shellImages.map((i) => i.getAttribute("width"));
         expect(sizes.filter((w) => w === "24")).toHaveLength(6);
         expect(sizes.filter((w) => w === "16")).toHaveLength(1);
         for (const grid of document.querySelectorAll(".blueprint-grid")) {

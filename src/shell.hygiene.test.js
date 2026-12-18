@@ -41,7 +41,10 @@ describe("shell hygiene", () => {
     });
 
     it("has no Hollow Hall branding in app files", () => {
+        // src/content/projects.js holds the published "Hollow Hall" Work card (PVUE-8).
+        const published = join(root, "src", "content", "projects.js");
         for (const file of [...files, join(root, "index.html"), join(root, "package.json")]) {
+            if (file === published) continue;
             expect(read(file), file).not.toMatch(/hollow hall/i);
         }
     });
