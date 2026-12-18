@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-18T17:17:08.544Z",
+  "date": "2026-12-18T17:25:19.709Z",
   "mailto": [
     "mailto:kennethmasing@gmail.com"
   ],
@@ -10,7 +10,7 @@
       "status": 200,
       "finalUrl": "https://github.com/kennmasing-zuitt",
       "linkedOnLive": true,
-      "date": "2026-12-18T17:17:08.700Z",
+      "date": "2026-12-18T17:25:20.717Z",
       "attempts": [
         {
           "method": "HEAD",
@@ -18,7 +18,7 @@
           "status": 200,
           "finalUrl": "https://github.com/kennmasing-zuitt",
           "server": "github.com",
-          "ms": 27
+          "ms": 625
         }
       ]
     },
@@ -28,15 +28,15 @@
       "status": 999,
       "finalUrl": "https://www.linkedin.com/in/kennmasing",
       "linkedOnLive": true,
-      "date": "2026-12-18T17:17:11.389Z",
+      "date": "2026-12-18T17:25:23.330Z",
       "attempts": [
         {
           "method": "HEAD",
           "ua": "node",
-          "status": 999,
+          "status": 405,
           "finalUrl": "https://www.linkedin.com/in/kennmasing",
           "server": "cloudflare",
-          "ms": 320
+          "ms": 220
         },
         {
           "method": "GET",
@@ -44,7 +44,7 @@
           "status": 999,
           "finalUrl": "https://www.linkedin.com/in/kennmasing",
           "server": "cloudflare",
-          "ms": 819
+          "ms": 749
         },
         {
           "method": "GET",
@@ -52,7 +52,7 @@
           "status": 999,
           "finalUrl": "https://www.linkedin.com/in/kennmasing",
           "server": "cloudflare",
-          "ms": 753
+          "ms": 703
         },
         {
           "method": "GET",
@@ -60,7 +60,7 @@
           "status": 999,
           "finalUrl": "https://www.linkedin.com/in/kennmasing",
           "server": "cloudflare",
-          "ms": 796
+          "ms": 940
         }
       ]
     },
@@ -70,7 +70,7 @@
       "status": 200,
       "finalUrl": "https://staging-hub.masings.com/",
       "linkedOnLive": true,
-      "date": "2026-12-18T17:17:11.428Z",
+      "date": "2026-12-18T17:25:23.378Z",
       "attempts": [
         {
           "method": "HEAD",
@@ -78,7 +78,7 @@
           "status": 200,
           "finalUrl": "https://staging-hub.masings.com/",
           "server": "nginx/1.30.7",
-          "ms": 39
+          "ms": 48
         }
       ]
     },
@@ -88,7 +88,7 @@
       "status": 405,
       "finalUrl": "https://www.figma.com/design/Slqy7eXUPG4SayBfH5s7z7",
       "linkedOnLive": true,
-      "date": "2026-12-18T17:17:11.496Z",
+      "date": "2026-12-18T17:25:23.448Z",
       "attempts": [
         {
           "method": "HEAD",
@@ -96,7 +96,7 @@
           "status": 405,
           "finalUrl": "https://www.figma.com/design/Slqy7eXUPG4SayBfH5s7z7",
           "server": "CloudFront",
-          "ms": 25
+          "ms": 26
         },
         {
           "method": "GET",
@@ -104,7 +104,7 @@
           "status": 405,
           "finalUrl": "https://www.figma.com/design/Slqy7eXUPG4SayBfH5s7z7",
           "server": "CloudFront",
-          "ms": 16
+          "ms": 17
         },
         {
           "method": "GET",
@@ -112,7 +112,7 @@
           "status": 405,
           "finalUrl": "https://www.figma.com/design/Slqy7eXUPG4SayBfH5s7z7",
           "server": "CloudFront",
-          "ms": 19
+          "ms": 18
         },
         {
           "method": "GET",
@@ -130,7 +130,7 @@
       "status": 200,
       "finalUrl": "https://hollowhall.masings.com/",
       "linkedOnLive": true,
-      "date": "2026-12-18T17:17:11.526Z",
+      "date": "2026-12-18T17:25:23.478Z",
       "attempts": [
         {
           "method": "HEAD",
@@ -148,7 +148,7 @@
       "status": 200,
       "finalUrl": "https://github.com/kennmasing-zuitt/hollow-hall-client",
       "linkedOnLive": true,
-      "date": "2026-12-18T17:17:11.549Z",
+      "date": "2026-12-18T17:25:24.510Z",
       "attempts": [
         {
           "method": "HEAD",
@@ -156,7 +156,7 @@
           "status": 200,
           "finalUrl": "https://github.com/kennmasing-zuitt/hollow-hall-client",
           "server": "github.com",
-          "ms": 22
+          "ms": 1032
         }
       ]
     },
@@ -166,7 +166,7 @@
       "status": 200,
       "finalUrl": "https://github.com/kennmasing-zuitt/event-booking-system-server",
       "linkedOnLive": true,
-      "date": "2026-12-18T17:17:11.575Z",
+      "date": "2026-12-18T17:25:25.396Z",
       "attempts": [
         {
           "method": "HEAD",
@@ -174,7 +174,7 @@
           "status": 200,
           "finalUrl": "https://github.com/kennmasing-zuitt/event-booking-system-server",
           "server": "github.com",
-          "ms": 26
+          "ms": 886
         }
       ]
     },
@@ -184,7 +184,7 @@
       "status": 200,
       "finalUrl": "https://kisetsuspa.masings.com/",
       "linkedOnLive": true,
-      "date": "2026-12-18T17:17:11.600Z",
+      "date": "2026-12-18T17:25:25.418Z",
       "attempts": [
         {
           "method": "HEAD",
@@ -192,7 +192,7 @@
           "status": 200,
           "finalUrl": "https://kisetsuspa.masings.com/",
           "server": "nginx/1.30.7",
-          "ms": 24
+          "ms": 22
         }
       ]
     },
@@ -202,7 +202,7 @@
       "status": 200,
       "finalUrl": "https://github.com/kennmasing-zuitt/kisetsuspa-web",
       "linkedOnLive": true,
-      "date": "2026-12-18T17:17:11.621Z",
+      "date": "2026-12-18T17:25:26.389Z",
       "attempts": [
         {
           "method": "HEAD",
@@ -210,7 +210,7 @@
           "status": 200,
           "finalUrl": "https://github.com/kennmasing-zuitt/kisetsuspa-web",
           "server": "github.com",
-          "ms": 21
+          "ms": 970
         }
       ]
     },
@@ -220,7 +220,7 @@
       "status": 405,
       "finalUrl": "https://www.figma.com/design/rdM885pLqrH995q4N2ArD2",
       "linkedOnLive": true,
-      "date": "2026-12-18T17:17:11.658Z",
+      "date": "2026-12-18T17:25:26.425Z",
       "attempts": [
         {
           "method": "HEAD",
@@ -228,7 +228,7 @@
           "status": 405,
           "finalUrl": "https://www.figma.com/design/rdM885pLqrH995q4N2ArD2",
           "server": "CloudFront",
-          "ms": 7
+          "ms": 6
         },
         {
           "method": "GET",
@@ -244,7 +244,7 @@
           "status": 405,
           "finalUrl": "https://www.figma.com/design/rdM885pLqrH995q4N2ArD2",
           "server": "CloudFront",
-          "ms": 16
+          "ms": 15
         },
         {
           "method": "GET",
@@ -252,7 +252,7 @@
           "status": 405,
           "finalUrl": "https://www.figma.com/design/rdM885pLqrH995q4N2ArD2",
           "server": "CloudFront",
-          "ms": 7
+          "ms": 8
         }
       ]
     },
@@ -262,7 +262,7 @@
       "status": 200,
       "finalUrl": "https://airline-booking-system.masings.com/",
       "linkedOnLive": true,
-      "date": "2026-12-18T17:17:11.680Z",
+      "date": "2026-12-18T17:25:26.458Z",
       "attempts": [
         {
           "method": "HEAD",
@@ -270,7 +270,7 @@
           "status": 200,
           "finalUrl": "https://airline-booking-system.masings.com/",
           "server": "nginx/1.30.7",
-          "ms": 22
+          "ms": 33
         }
       ]
     },
@@ -280,7 +280,7 @@
       "status": 200,
       "finalUrl": "https://github.com/kennmasing-zuitt/airline-booking-system",
       "linkedOnLive": true,
-      "date": "2026-12-18T17:17:11.702Z",
+      "date": "2026-12-18T17:25:27.492Z",
       "attempts": [
         {
           "method": "HEAD",
@@ -288,7 +288,7 @@
           "status": 200,
           "finalUrl": "https://github.com/kennmasing-zuitt/airline-booking-system",
           "server": "github.com",
-          "ms": 22
+          "ms": 1034
         }
       ]
     },
@@ -298,7 +298,7 @@
       "status": 200,
       "finalUrl": "https://altmobility.masings.com/",
       "linkedOnLive": true,
-      "date": "2026-12-18T17:17:11.725Z",
+      "date": "2026-12-18T17:25:27.529Z",
       "attempts": [
         {
           "method": "HEAD",
@@ -306,7 +306,7 @@
           "status": 200,
           "finalUrl": "https://altmobility.masings.com/",
           "server": "nginx/1.30.7",
-          "ms": 22
+          "ms": 37
         }
       ]
     },
@@ -316,7 +316,7 @@
       "status": 200,
       "finalUrl": "https://github.com/kennmasing-zuitt/b40-capstone1-revamp",
       "linkedOnLive": true,
-      "date": "2026-12-18T17:17:11.748Z",
+      "date": "2026-12-18T17:25:28.119Z",
       "attempts": [
         {
           "method": "HEAD",
@@ -324,7 +324,7 @@
           "status": 200,
           "finalUrl": "https://github.com/kennmasing-zuitt/b40-capstone1-revamp",
           "server": "github.com",
-          "ms": 23
+          "ms": 590
         }
       ]
     },
@@ -334,7 +334,7 @@
       "status": 405,
       "finalUrl": "https://www.figma.com/design/vBz92oszjc6LmBYQ8lDVmv",
       "linkedOnLive": true,
-      "date": "2026-12-18T17:17:11.784Z",
+      "date": "2026-12-18T17:25:28.162Z",
       "attempts": [
         {
           "method": "HEAD",
@@ -342,7 +342,7 @@
           "status": 405,
           "finalUrl": "https://www.figma.com/design/vBz92oszjc6LmBYQ8lDVmv",
           "server": "CloudFront",
-          "ms": 7
+          "ms": 8
         },
         {
           "method": "GET",
@@ -358,7 +358,7 @@
           "status": 405,
           "finalUrl": "https://www.figma.com/design/vBz92oszjc6LmBYQ8lDVmv",
           "server": "CloudFront",
-          "ms": 16
+          "ms": 23
         },
         {
           "method": "GET",
@@ -366,7 +366,7 @@
           "status": 405,
           "finalUrl": "https://www.figma.com/design/vBz92oszjc6LmBYQ8lDVmv",
           "server": "CloudFront",
-          "ms": 7
+          "ms": 6
         }
       ]
     },
@@ -376,7 +376,7 @@
       "status": 200,
       "finalUrl": "https://github.com/kennmasing-zuitt/portfolio-revamp",
       "linkedOnLive": true,
-      "date": "2026-12-18T17:17:11.808Z",
+      "date": "2026-12-18T17:25:28.755Z",
       "attempts": [
         {
           "method": "HEAD",
@@ -384,7 +384,7 @@
           "status": 200,
           "finalUrl": "https://github.com/kennmasing-zuitt/portfolio-revamp",
           "server": "github.com",
-          "ms": 24
+          "ms": 592
         }
       ]
     }

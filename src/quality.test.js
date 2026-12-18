@@ -400,6 +400,7 @@ describe("committed evidence (pvue-15)", () => {
             ).toBe(true);
             expect(a.focusShots.length, width).toBe(2);
             for (const shot of a.focusShots) {
+                expect(shot.inViewport, `${width} ${shot.label} in viewport`).toBe(true);
                 expect(existsSync(join(evidence, shot.file.split("/").pop())), shot.file).toBe(
                     true,
                 );

@@ -3,6 +3,79 @@
   "flow": "assets",
   "results": [
     {
+      "width": 390,
+      "ok": true,
+      "steps": [
+        {
+          "check": "--color-primary is #f2d378",
+          "ok": true,
+          "detail": "#f2d378"
+        },
+        {
+          "check": "--color-text is #14304f",
+          "ok": true,
+          "detail": "#14304f"
+        },
+        {
+          "check": "body background is rgb(233, 239, 245)",
+          "ok": true,
+          "detail": "rgb(233, 239, 245)"
+        },
+        {
+          "check": "body font starts with Instrument Sans",
+          "ok": true,
+          "detail": "\"Instrument Sans\", sans-serif"
+        },
+        {
+          "check": ".mode-deep background is #173b6c",
+          "ok": true,
+          "detail": "#173b6c"
+        },
+        {
+          "check": "font loaded: 400 Gloock",
+          "ok": true
+        },
+        {
+          "check": "font loaded: 400 Instrument Sans",
+          "ok": true
+        },
+        {
+          "check": "font loaded: 600 Instrument Sans",
+          "ok": true
+        },
+        {
+          "check": "font loaded: 700 Instrument Sans",
+          "ok": true
+        },
+        {
+          "check": "font loaded: 400 JetBrains Mono",
+          "ok": true
+        },
+        {
+          "check": "font loaded: 400 Silkscreen",
+          "ok": true
+        },
+        {
+          "check": "49 public files served with HTTP 200, own type and size",
+          "ok": true,
+          "detail": "49 files"
+        },
+        {
+          "check": "five posters decode (560 wide, 364 high, hiraya 307 high)",
+          "ok": true,
+          "detail": "{\"altmobility\":[560,364],\"hiraya\":[560,307],\"hollow-hall\":[560,364],\"kisetsu-spa\":[560,364],\"staging-hub\":[560,364]}"
+        },
+        {
+          "check": "request hosts are the preview origin and the Google font services",
+          "ok": true,
+          "detail": "fonts.googleapis.com, 127.0.0.1:34415"
+        }
+      ],
+      "files": [
+        ".verify/evidence/pvue-15/assets-390.png"
+      ]
+    },
+    {
       "width": 1440,
       "ok": true,
       "steps": [
@@ -68,7 +141,7 @@
         {
           "check": "request hosts are the preview origin and the Google font services",
           "ok": true,
-          "detail": "fonts.googleapis.com, 127.0.0.1:39427"
+          "detail": "fonts.googleapis.com, 127.0.0.1:34415, fonts.gstatic.com"
         }
       ],
       "files": [

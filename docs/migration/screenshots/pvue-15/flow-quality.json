@@ -157,14 +157,14 @@
           "detail": "[]"
         },
         {
-          "check": "focus on menu-button shows an outline (3px solid) and :focus-visible",
+          "check": "focus on menu-button shows an outline (3px solid) and :focus-visible, in the viewport",
           "ok": true,
-          "detail": "solid 3px rgb(127, 209, 192)"
+          "detail": "solid 3px rgb(127, 209, 192) inViewport=true"
         },
         {
-          "check": "focus on project-link shows an outline (3px solid) and :focus-visible",
+          "check": "focus on project-link shows an outline (3px solid) and :focus-visible, in the viewport",
           "ok": true,
-          "detail": "solid 3px rgb(46, 76, 70)"
+          "detail": "solid 3px rgb(46, 76, 70) inViewport=true"
         },
         {
           "check": "dialog is a native <dialog> opened with showModal (:modal), toggle has aria-label, aria-controls and aria-expanded",
@@ -232,7 +232,7 @@
         {
           "check": "request hosts: the preview origin and the Google font services only",
           "ok": true,
-          "detail": "127.0.0.1:39427, fonts.googleapis.com, fonts.gstatic.com"
+          "detail": "127.0.0.1:42157, fonts.googleapis.com, fonts.gstatic.com"
         },
         {
           "check": "font service requests succeeded",
@@ -1640,7 +1640,7 @@
               "outlineColor": "rgb(46, 76, 70)",
               "outlineOffset": "6px",
               "visible": true,
-              "inViewport": true,
+              "inViewport": false,
               "domIndex": 41,
               "body": false
             },
@@ -1828,7 +1828,7 @@
               "outlineColor": "rgb(46, 76, 70)",
               "outlineOffset": "6px",
               "visible": true,
-              "inViewport": false,
+              "inViewport": true,
               "domIndex": 33,
               "body": false
             }
@@ -2151,7 +2151,7 @@
                 "autoplay": true,
                 "paused": false,
                 "poster": "assets/media/staging-hub-poster.jpg",
-                "src": "http://127.0.0.1:39427/assets/media/staging-hub.mp4",
+                "src": "http://127.0.0.1:42157/assets/media/staging-hub.mp4",
                 "sourceAttr": true,
                 "readyState": 4
               },
@@ -2159,7 +2159,7 @@
                 "autoplay": true,
                 "paused": true,
                 "poster": "assets/media/hollow-hall-poster.jpg",
-                "src": "http://127.0.0.1:39427/assets/media/hollow-hall.mp4",
+                "src": "http://127.0.0.1:42157/assets/media/hollow-hall.mp4",
                 "sourceAttr": true,
                 "readyState": 4
               },
@@ -2167,7 +2167,7 @@
                 "autoplay": true,
                 "paused": true,
                 "poster": "assets/media/kisetsu-spa-poster.jpg",
-                "src": "http://127.0.0.1:39427/assets/media/kisetsu-spa.mp4",
+                "src": "http://127.0.0.1:42157/assets/media/kisetsu-spa.mp4",
                 "sourceAttr": true,
                 "readyState": 4
               },
@@ -2175,7 +2175,7 @@
                 "autoplay": true,
                 "paused": true,
                 "poster": "assets/media/hiraya-poster.jpg",
-                "src": "http://127.0.0.1:39427/assets/media/hiraya.mp4",
+                "src": "http://127.0.0.1:42157/assets/media/hiraya.mp4",
                 "sourceAttr": true,
                 "readyState": 4
               },
@@ -2183,7 +2183,7 @@
                 "autoplay": true,
                 "paused": true,
                 "poster": "assets/media/altmobility-poster.jpg",
-                "src": "http://127.0.0.1:39427/assets/media/altmobility.mp4",
+                "src": "http://127.0.0.1:42157/assets/media/altmobility.mp4",
                 "sourceAttr": true,
                 "readyState": 4
               }
@@ -2195,7 +2195,7 @@
           "requests": 767,
           "failedLocal": [],
           "hosts": [
-            "127.0.0.1:39427",
+            "127.0.0.1:42157",
             "fonts.googleapis.com",
             "fonts.gstatic.com"
           ],
@@ -2366,14 +2366,14 @@
           "detail": "[]"
         },
         {
-          "check": "focus on rail-link shows an outline (3px solid) and :focus-visible",
+          "check": "focus on rail-link shows an outline (3px solid) and :focus-visible, in the viewport",
           "ok": true,
-          "detail": "solid 3px rgb(46, 76, 70)"
+          "detail": "solid 3px rgb(46, 76, 70) inViewport=true"
         },
         {
-          "check": "focus on project-link shows an outline (3px solid) and :focus-visible",
+          "check": "focus on project-link shows an outline (3px solid) and :focus-visible, in the viewport",
           "ok": true,
-          "detail": "solid 3px rgb(46, 76, 70)"
+          "detail": "solid 3px rgb(46, 76, 70) inViewport=true"
         },
         {
           "check": "headings: one h1, no skipped level (25 visible headings)",
@@ -2421,7 +2421,7 @@
         {
           "check": "request hosts: the preview origin and the Google font services only",
           "ok": true,
-          "detail": "127.0.0.1:39427, fonts.googleapis.com, fonts.gstatic.com"
+          "detail": "127.0.0.1:42157, fonts.googleapis.com, fonts.gstatic.com"
         },
         {
           "check": "font service requests succeeded",
@@ -4258,7 +4258,7 @@
               "outlineColor": "rgb(46, 76, 70)",
               "outlineOffset": "6px",
               "visible": true,
-              "inViewport": false,
+              "inViewport": true,
               "domIndex": 24,
               "body": false
             },
@@ -4276,7 +4276,7 @@
               "outlineColor": "rgb(46, 76, 70)",
               "outlineOffset": "6px",
               "visible": true,
-              "inViewport": false,
+              "inViewport": true,
               "domIndex": 33,
               "body": false
             }
@@ -4528,7 +4528,7 @@
                 "autoplay": true,
                 "paused": false,
                 "poster": "assets/media/staging-hub-poster.jpg",
-                "src": "http://127.0.0.1:39427/assets/media/staging-hub.mp4",
+                "src": "http://127.0.0.1:42157/assets/media/staging-hub.mp4",
                 "sourceAttr": true,
                 "readyState": 4
               },
@@ -4536,7 +4536,7 @@
                 "autoplay": true,
                 "paused": true,
                 "poster": "assets/media/hollow-hall-poster.jpg",
-                "src": "http://127.0.0.1:39427/assets/media/hollow-hall.mp4",
+                "src": "http://127.0.0.1:42157/assets/media/hollow-hall.mp4",
                 "sourceAttr": true,
                 "readyState": 4
               },
@@ -4544,7 +4544,7 @@
                 "autoplay": true,
                 "paused": true,
                 "poster": "assets/media/kisetsu-spa-poster.jpg",
-                "src": "http://127.0.0.1:39427/assets/media/kisetsu-spa.mp4",
+                "src": "http://127.0.0.1:42157/assets/media/kisetsu-spa.mp4",
                 "sourceAttr": true,
                 "readyState": 4
               },
@@ -4552,7 +4552,7 @@
                 "autoplay": true,
                 "paused": true,
                 "poster": "assets/media/hiraya-poster.jpg",
-                "src": "http://127.0.0.1:39427/assets/media/hiraya.mp4",
+                "src": "http://127.0.0.1:42157/assets/media/hiraya.mp4",
                 "sourceAttr": true,
                 "readyState": 4
               },
@@ -4560,7 +4560,7 @@
                 "autoplay": true,
                 "paused": true,
                 "poster": "assets/media/altmobility-poster.jpg",
-                "src": "http://127.0.0.1:39427/assets/media/altmobility.mp4",
+                "src": "http://127.0.0.1:42157/assets/media/altmobility.mp4",
                 "sourceAttr": true,
                 "readyState": 4
               }
@@ -4572,7 +4572,7 @@
           "requests": 1005,
           "failedLocal": [],
           "hosts": [
-            "127.0.0.1:39427",
+            "127.0.0.1:42157",
             "fonts.googleapis.com",
             "fonts.gstatic.com"
           ],

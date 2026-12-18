@@ -3046,7 +3046,13 @@ const flows = {
                           ["project-link", '#work a[target="_blank"]'],
                       ];
                 for (const [label, selector] of targets) {
-                    await page.run(`document.querySelector(${JSON.stringify(selector)}).focus()`);
+                    // site.css sets scroll-behavior:smooth, so a plain focus() scrolls asynchronously and the
+                    // read and the shot can happen before it lands. Scroll instantly first, then focus without scrolling.
+                    await page.run(`(() => {
+                        const el = document.querySelector(${JSON.stringify(selector)});
+                        el.scrollIntoView({ block: "center", behavior: "instant" });
+                        el.focus({ preventScroll: true });
+                    })()`);
                     const stop = await page.run(FOCUS_STOP);
                     const visible = await page.run(
                         `document.activeElement.matches(":focus-visible")`,
@@ -3056,9 +3062,9 @@ const flows = {
                     a11y.focusShots.push({ label, selector, focusVisible: visible, file, ...stop });
                     steps.push(
                         check(
-                            `focus on ${label} shows an outline (${stop.outlineWidth} ${stop.outlineStyle}) and :focus-visible`,
-                            visible && hasOutline(stop),
-                            `${stop.outlineStyle} ${stop.outlineWidth} ${stop.outlineColor}`,
+                            `focus on ${label} shows an outline (${stop.outlineWidth} ${stop.outlineStyle}) and :focus-visible, in the viewport`,
+                            visible && hasOutline(stop) && stop.inViewport === true,
+                            `${stop.outlineStyle} ${stop.outlineWidth} ${stop.outlineColor} inViewport=${stop.inViewport}`,
                         ),
                     );
                 }
