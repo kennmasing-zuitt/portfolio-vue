@@ -1,0 +1,2370 @@
+{
+  "capturedUtc": "2026-12-18T11:13:18.763Z",
+  "url": "https://kenneth.masings.com/",
+  "browser": "HeadlessChrome/159.0.8154.6",
+  "node": "v22.23.5",
+  "page": {
+    "title": "Kenneth Masing: Full-Stack & AI Engineer",
+    "lang": "en",
+    "description": "Licensed architect turned full-stack and AI engineer. Business platforms, thoughtful interfaces and AI-agent workflows with human approval at every gate.",
+    "themeColor": "#173B6C",
+    "canonical": "https://kenneth.masings.com/",
+    "og": {
+      "og:type": "website",
+      "og:title": "Kenneth Masing: Full-Stack & AI Engineer",
+      "og:description": "I drew buildings. Now I build software. Explore business platforms, interfaces and human-led AI workflows.",
+      "og:url": "https://kenneth.masings.com/",
+      "og:image": "https://kenneth.masings.com/assets/media/og-image.jpg"
+    },
+    "twitterCard": "summary_large_image",
+    "icon": "favicon.svg",
+    "appleTouchIcon": "apple-touch-icon.png",
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:wght@400;600;700&family=JetBrains+Mono:wght@400&family=Silkscreen&display=swap",
+      "assets/css/tokens.css",
+      "assets/css/site.css"
+    ],
+    "scripts": [
+      "assets/js/site.js (defer)"
+    ],
+    "fontsLoaded": [
+      "Gloock 400 normal",
+      "Instrument Sans 400 normal",
+      "Instrument Sans 600 normal",
+      "Instrument Sans 700 normal",
+      "JetBrains Mono 400 normal",
+      "Silkscreen 400 normal"
+    ],
+    "fontsNotLoaded": [
+      "Gloock 400 unloaded",
+      "Gloock 400 unloaded",
+      "Instrument Sans 400 unloaded",
+      "Instrument Sans 600 unloaded",
+      "Instrument Sans 700 unloaded",
+      "JetBrains Mono 400 unloaded",
+      "JetBrains Mono 400 unloaded",
+      "JetBrains Mono 400 unloaded",
+      "JetBrains Mono 400 unloaded",
+      "JetBrains Mono 400 unloaded",
+      "Silkscreen 400 unloaded"
+    ]
+  },
+  "landmarks": {
+    "sectionsWithId": [
+      {
+        "tag": "section",
+        "id": "top",
+        "classes": "hero mode-deep blueprint",
+        "labelledby": "hero-heading",
+        "heading": "I drewbuildings."
+      },
+      {
+        "tag": "main",
+        "id": "main",
+        "classes": "",
+        "labelledby": null,
+        "heading": "Story"
+      },
+      {
+        "tag": "section",
+        "id": "story",
+        "classes": "section story",
+        "labelledby": "story-heading",
+        "heading": "Story"
+      },
+      {
+        "tag": "section",
+        "id": "work",
+        "classes": "section work",
+        "labelledby": "work-heading",
+        "heading": "Selected work"
+      },
+      {
+        "tag": "section",
+        "id": "how-i-work",
+        "classes": "how-i-work mode-mid blueprint",
+        "labelledby": "how-heading",
+        "heading": "AI does the legwork."
+      },
+      {
+        "tag": "section",
+        "id": "toolbelt",
+        "classes": "section toolbelt",
+        "labelledby": "toolbelt-heading",
+        "heading": "Toolbelt"
+      },
+      {
+        "tag": "footer",
+        "id": "contact",
+        "classes": "footer mode-deep blueprint",
+        "labelledby": "contact-heading",
+        "heading": "Let's build."
+      }
+    ],
+    "headings": [
+      "h1: I drewbuildings.",
+      "h2: Story",
+      "h3: BS Architecture, UST",
+      "h3: Licensed architect",
+      "h3: Zuitt bootcamp",
+      "h3: Theoria Medical",
+      "h3: Masing’s + Agentic Loop",
+      "h3: Theoria Medical",
+      "h4: Led",
+      "h4: Shipped",
+      "h4: Ran",
+      "h2: Selected work",
+      "h3: Masing's Business Platform",
+      "h3: Agentic Loop",
+      "h3: Hollow Hall",
+      "h3: Kisetsu Spa",
+      "h3: Hiraya",
+      "h3: AltMobility",
+      "h2: AI does the legwork.",
+      "h2: Toolbelt",
+      "h3: Frontend",
+      "h3: Backend & Data",
+      "h3: Cloud & DevOps",
+      "h3: AI & Automation",
+      "h2: Let's build."
+    ],
+    "navs": [
+      {
+        "label": "Mobile navigation",
+        "links": [
+          "#story | 01Story",
+          "#work | 02Work",
+          "#how-i-work | 03How I work",
+          "#toolbelt | 04Toolbelt",
+          "#contact | 05Contact"
+        ]
+      },
+      {
+        "label": "Primary navigation",
+        "links": [
+          "#story | Story",
+          "#work | Work",
+          "#how-i-work | How I work",
+          "#toolbelt | Toolbelt",
+          "#contact | Contact"
+        ]
+      },
+      {
+        "label": "Section navigation",
+        "links": [
+          "#story | 01Story",
+          "#work | 02Work",
+          "#how-i-work | 03How I work",
+          "#toolbelt | 04Toolbelt",
+          "#contact | 05Contact"
+        ]
+      }
+    ],
+    "skipLink": "#main"
+  },
+  "links": [
+    {
+      "href": "#main",
+      "text": "Skip to content",
+      "ariaLabel": null,
+      "target": null,
+      "rel": null,
+      "zone": "other"
+    },
+    {
+      "href": "#top",
+      "text": "Kenneth Masing",
+      "ariaLabel": null,
+      "target": null,
+      "rel": null,
+      "zone": "mobile-header"
+    },
+    {
+      "href": "#story",
+      "text": "01Story",
+      "ariaLabel": null,
+      "target": null,
+      "rel": null,
+      "zone": "mobile-dialog"
+    },
+    {
+      "href": "#work",
+      "text": "02Work",
+      "ariaLabel": null,
+      "target": null,
+      "rel": null,
+      "zone": "mobile-dialog"
+    },
+    {
+      "href": "#how-i-work",
+      "text": "03How I work",
+      "ariaLabel": null,
+      "target": null,
+      "rel": null,
+      "zone": "mobile-dialog"
+    },
+    {
+      "href": "#toolbelt",
+      "text": "04Toolbelt",
+      "ariaLabel": null,
+      "target": null,
+      "rel": null,
+      "zone": "mobile-dialog"
+    },
+    {
+      "href": "#contact",
+      "text": "05Contact",
+      "ariaLabel": null,
+      "target": null,
+      "rel": null,
+      "zone": "mobile-dialog"
+    },
+    {
+      "href": "#contact",
+      "text": "Let's build",
+      "ariaLabel": null,
+      "target": null,
+      "rel": null,
+      "zone": "mobile-dialog"
+    },
+    {
+      "href": "cv.pdf",
+      "text": "Download CV (PDF)",
+      "ariaLabel": null,
+      "target": "_blank",
+      "rel": "noopener",
+      "zone": "mobile-dialog"
+    },
+    {
+      "href": "https://github.com/kennmasing-zuitt",
+      "text": "GitHub",
+      "ariaLabel": null,
+      "target": "_blank",
+      "rel": "noopener",
+      "zone": "mobile-dialog"
+    },
+    {
+      "href": "https://www.linkedin.com/in/kennmasing",
+      "text": "LinkedIn",
+      "ariaLabel": null,
+      "target": "_blank",
+      "rel": "noopener",
+      "zone": "mobile-dialog"
+    },
+    {
+      "href": "mailto:kennethmasing@gmail.com",
+      "text": "Email",
+      "ariaLabel": null,
+      "target": null,
+      "rel": null,
+      "zone": "mobile-dialog"
+    },
+    {
+      "href": "#top",
+      "text": "Kenneth Masing",
+      "ariaLabel": null,
+      "target": null,
+      "rel": null,
+      "zone": "hero"
+    },
+    {
+      "href": "#story",
+      "text": "Story",
+      "ariaLabel": null,
+      "target": null,
+      "rel": null,
+      "zone": "hero"
+    },
+    {
+      "href": "#work",
+      "text": "Work",
+      "ariaLabel": null,
+      "target": null,
+      "rel": null,
+      "zone": "hero"
+    },
+    {
+      "href": "#how-i-work",
+      "text": "How I work",
+      "ariaLabel": null,
+      "target": null,
+      "rel": null,
+      "zone": "hero"
+    },
+    {
+      "href": "#toolbelt",
+      "text": "Toolbelt",
+      "ariaLabel": null,
+      "target": null,
+      "rel": null,
+      "zone": "hero"
+    },
+    {
+      "href": "#contact",
+      "text": "Contact",
+      "ariaLabel": null,
+      "target": null,
+      "rel": null,
+      "zone": "hero"
+    },
+    {
+      "href": "cv.pdf",
+      "text": "Resume",
+      "ariaLabel": null,
+      "target": "_blank",
+      "rel": "noopener",
+      "zone": "hero"
+    },
+    {
+      "href": "cv.pdf",
+      "text": "Resume",
+      "ariaLabel": null,
+      "target": "_blank",
+      "rel": "noopener",
+      "zone": "hero"
+    },
+    {
+      "href": "#top",
+      "text": "KennethMarvinMasing",
+      "ariaLabel": null,
+      "target": null,
+      "rel": null,
+      "zone": "rail"
+    },
+    {
+      "href": "#story",
+      "text": "01Story",
+      "ariaLabel": null,
+      "target": null,
+      "rel": null,
+      "zone": "rail"
+    },
+    {
+      "href": "#work",
+      "text": "02Work",
+      "ariaLabel": null,
+      "target": null,
+      "rel": null,
+      "zone": "rail"
+    },
+    {
+      "href": "#how-i-work",
+      "text": "03How I work",
+      "ariaLabel": null,
+      "target": null,
+      "rel": null,
+      "zone": "rail"
+    },
+    {
+      "href": "#toolbelt",
+      "text": "04Toolbelt",
+      "ariaLabel": null,
+      "target": null,
+      "rel": null,
+      "zone": "rail"
+    },
+    {
+      "href": "#contact",
+      "text": "05Contact",
+      "ariaLabel": null,
+      "target": null,
+      "rel": null,
+      "zone": "rail"
+    },
+    {
+      "href": "#contact",
+      "text": "Let's build",
+      "ariaLabel": null,
+      "target": null,
+      "rel": null,
+      "zone": "rail"
+    },
+    {
+      "href": "cv.pdf",
+      "text": "Download CV (PDF)",
+      "ariaLabel": null,
+      "target": "_blank",
+      "rel": "noopener",
+      "zone": "rail"
+    },
+    {
+      "href": "https://github.com/kennmasing-zuitt",
+      "text": "GitHub",
+      "ariaLabel": null,
+      "target": "_blank",
+      "rel": "noopener",
+      "zone": "rail"
+    },
+    {
+      "href": "https://www.linkedin.com/in/kennmasing",
+      "text": "LinkedIn",
+      "ariaLabel": null,
+      "target": "_blank",
+      "rel": "noopener",
+      "zone": "rail"
+    },
+    {
+      "href": "mailto:kennethmasing@gmail.com",
+      "text": "Email",
+      "ariaLabel": null,
+      "target": null,
+      "rel": null,
+      "zone": "rail"
+    },
+    {
+      "href": "https://staging-hub.masings.com/",
+      "text": "",
+      "ariaLabel": "Inspect demo (login on request): Masing's Business Platform",
+      "target": "_blank",
+      "rel": "noopener",
+      "zone": "main"
+    },
+    {
+      "href": "assets/media/agentic-loop-diagram-full.png",
+      "text": "",
+      "ariaLabel": "Full diagram: Agentic Loop",
+      "target": "_blank",
+      "rel": "noopener",
+      "zone": "main"
+    },
+    {
+      "href": "https://www.figma.com/design/Slqy7eXUPG4SayBfH5s7z7",
+      "text": "",
+      "ariaLabel": "Figma design: Hollow Hall",
+      "target": "_blank",
+      "rel": "noopener",
+      "zone": "main"
+    },
+    {
+      "href": "https://hollowhall.masings.com/",
+      "text": "",
+      "ariaLabel": "Inspect demo: Hollow Hall",
+      "target": "_blank",
+      "rel": "noopener",
+      "zone": "main"
+    },
+    {
+      "href": "https://github.com/kennmasing-zuitt/hollow-hall-client",
+      "text": "",
+      "ariaLabel": "Client source code: Hollow Hall",
+      "target": "_blank",
+      "rel": "noopener",
+      "zone": "main"
+    },
+    {
+      "href": "https://github.com/kennmasing-zuitt/event-booking-system-server",
+      "text": "",
+      "ariaLabel": "Server source code: Hollow Hall",
+      "target": "_blank",
+      "rel": "noopener",
+      "zone": "main"
+    },
+    {
+      "href": "https://kisetsuspa.masings.com/",
+      "text": "",
+      "ariaLabel": "Inspect demo: Kisetsu Spa",
+      "target": "_blank",
+      "rel": "noopener",
+      "zone": "main"
+    },
+    {
+      "href": "https://github.com/kennmasing-zuitt/kisetsuspa-web",
+      "text": "",
+      "ariaLabel": "Source code: Kisetsu Spa",
+      "target": "_blank",
+      "rel": "noopener",
+      "zone": "main"
+    },
+    {
+      "href": "https://www.figma.com/design/rdM885pLqrH995q4N2ArD2",
+      "text": "",
+      "ariaLabel": "Figma design: Hiraya",
+      "target": "_blank",
+      "rel": "noopener",
+      "zone": "main"
+    },
+    {
+      "href": "https://airline-booking-system.masings.com/",
+      "text": "",
+      "ariaLabel": "Inspect demo: Hiraya",
+      "target": "_blank",
+      "rel": "noopener",
+      "zone": "main"
+    },
+    {
+      "href": "https://github.com/kennmasing-zuitt/airline-booking-system",
+      "text": "",
+      "ariaLabel": "Source code: Hiraya",
+      "target": "_blank",
+      "rel": "noopener",
+      "zone": "main"
+    },
+    {
+      "href": "https://altmobility.masings.com/",
+      "text": "",
+      "ariaLabel": "Inspect demo: AltMobility",
+      "target": "_blank",
+      "rel": "noopener",
+      "zone": "main"
+    },
+    {
+      "href": "https://github.com/kennmasing-zuitt/b40-capstone1-revamp",
+      "text": "",
+      "ariaLabel": "Source code: AltMobility",
+      "target": "_blank",
+      "rel": "noopener",
+      "zone": "main"
+    },
+    {
+      "href": "mailto:kennethmasing@gmail.com",
+      "text": "Email me",
+      "ariaLabel": null,
+      "target": null,
+      "rel": null,
+      "zone": "footer"
+    },
+    {
+      "href": "https://github.com/kennmasing-zuitt",
+      "text": "GitHub",
+      "ariaLabel": null,
+      "target": "_blank",
+      "rel": "noopener",
+      "zone": "footer"
+    },
+    {
+      "href": "https://www.linkedin.com/in/kennmasing",
+      "text": "LinkedIn",
+      "ariaLabel": null,
+      "target": "_blank",
+      "rel": "noopener",
+      "zone": "footer"
+    },
+    {
+      "href": "cv.pdf",
+      "text": "CV (PDF)",
+      "ariaLabel": null,
+      "target": "_blank",
+      "rel": "noopener",
+      "zone": "footer"
+    },
+    {
+      "href": "https://www.figma.com/design/vBz92oszjc6LmBYQ8lDVmv",
+      "text": "FIGMA ↗",
+      "ariaLabel": "Figma design file (opens in a new tab)",
+      "target": "_blank",
+      "rel": "noopener",
+      "zone": "footer"
+    },
+    {
+      "href": "https://github.com/kennmasing-zuitt/portfolio-revamp",
+      "text": "GitHub ↗",
+      "ariaLabel": "Portfolio source on GitHub (opens in a new tab)",
+      "target": "_blank",
+      "rel": "noopener",
+      "zone": "footer"
+    }
+  ],
+  "cards": [
+    {
+      "order": 1,
+      "variant": "featured",
+      "group": null,
+      "meta": "_01   2026 – now",
+      "title": "Masing's Business Platform",
+      "description": "Staff app, GraphQL API and booking site, deployed per client with one command.",
+      "delivery": "6 DAYSPOS MVP to production",
+      "chips": [
+        "Next.js",
+        "GraphQL",
+        "Terraform"
+      ],
+      "status": "Live in 3 branches",
+      "links": [
+        {
+          "href": "https://staging-hub.masings.com/",
+          "ariaLabel": "Inspect demo (login on request): Masing's Business Platform",
+          "icon": "assets/icons/ms-open-in-new.svg"
+        }
+      ],
+      "media": {
+        "type": "video",
+        "poster": "assets/media/staging-hub-poster.jpg",
+        "src": "assets/media/staging-hub.mp4",
+        "width": "560",
+        "height": "364",
+        "attrs": [
+          "autoplay",
+          "muted",
+          "loop",
+          "playsinline"
+        ],
+        "preload": "metadata",
+        "ariaHidden": "true"
+      }
+    },
+    {
+      "order": 2,
+      "variant": "row:project-row two",
+      "group": "In progress",
+      "meta": "_02   2026",
+      "title": "Agentic Loop",
+      "description": "An AI software factory: Slack request in, reviewed pull request out, with a human approval at each gate. Private repo.",
+      "delivery": null,
+      "chips": [
+        "LangGraph",
+        "Claude API",
+        "Postgres"
+      ],
+      "status": "In progress",
+      "links": [
+        {
+          "href": "assets/media/agentic-loop-diagram-full.png",
+          "ariaLabel": "Full diagram: Agentic Loop",
+          "icon": "assets/icons/ms-open-in-new.svg"
+        }
+      ],
+      "media": {
+        "type": "image",
+        "src": "assets/media/agentic-loop-diagram.webp",
+        "alt": "Agentic Loop multi-agent architecture diagram",
+        "width": "1600",
+        "height": "1000",
+        "loading": "lazy"
+      }
+    },
+    {
+      "order": 3,
+      "variant": "row:project-row two",
+      "group": "In progress",
+      "meta": "_03   2026",
+      "title": "Hollow Hall",
+      "description": "Event booking app with events, VIP tickets, checkout and an admin area. Runs on demo data until the Express API ships.",
+      "delivery": null,
+      "chips": [
+        "Vue.js",
+        "Express",
+        "TypeScript"
+      ],
+      "status": "Build ongoing",
+      "links": [
+        {
+          "href": "https://www.figma.com/design/Slqy7eXUPG4SayBfH5s7z7",
+          "ariaLabel": "Figma design: Hollow Hall",
+          "icon": "assets/icons/figma.svg"
+        },
+        {
+          "href": "https://hollowhall.masings.com/",
+          "ariaLabel": "Inspect demo: Hollow Hall",
+          "icon": "assets/icons/ms-open-in-new.svg"
+        },
+        {
+          "href": "https://github.com/kennmasing-zuitt/hollow-hall-client",
+          "ariaLabel": "Client source code: Hollow Hall",
+          "icon": "assets/icons/ms-code.svg"
+        },
+        {
+          "href": "https://github.com/kennmasing-zuitt/event-booking-system-server",
+          "ariaLabel": "Server source code: Hollow Hall",
+          "icon": "assets/icons/ms-dns.svg"
+        }
+      ],
+      "media": {
+        "type": "video",
+        "poster": "assets/media/hollow-hall-poster.jpg",
+        "src": "assets/media/hollow-hall.mp4",
+        "width": "560",
+        "height": "364",
+        "attrs": [
+          "autoplay",
+          "muted",
+          "loop",
+          "playsinline"
+        ],
+        "preload": "metadata",
+        "ariaHidden": "true"
+      }
+    },
+    {
+      "order": 4,
+      "variant": "row:project-row three",
+      "group": "Client & early work",
+      "meta": "_04   2026",
+      "title": "Kisetsu Spa",
+      "description": "Client site built from the owner's Figma design.",
+      "delivery": null,
+      "chips": [
+        "HTML",
+        "CSS",
+        "Figma"
+      ],
+      "status": "Live",
+      "links": [
+        {
+          "href": "https://kisetsuspa.masings.com/",
+          "ariaLabel": "Inspect demo: Kisetsu Spa",
+          "icon": "assets/icons/ms-open-in-new.svg"
+        },
+        {
+          "href": "https://github.com/kennmasing-zuitt/kisetsuspa-web",
+          "ariaLabel": "Source code: Kisetsu Spa",
+          "icon": "assets/icons/ms-code.svg"
+        }
+      ],
+      "media": {
+        "type": "video",
+        "poster": "assets/media/kisetsu-spa-poster.jpg",
+        "src": "assets/media/kisetsu-spa.mp4",
+        "width": "560",
+        "height": "364",
+        "attrs": [
+          "autoplay",
+          "muted",
+          "loop",
+          "playsinline"
+        ],
+        "preload": "metadata",
+        "ariaHidden": "true"
+      }
+    },
+    {
+      "order": 5,
+      "variant": "row:project-row three",
+      "group": "Client & early work",
+      "meta": "_05   2026",
+      "title": "Hiraya",
+      "description": "Booking site for a made-up Philippine airline.",
+      "delivery": null,
+      "chips": [
+        "HTML",
+        "CSS",
+        "Bootstrap 5"
+      ],
+      "status": "Live",
+      "links": [
+        {
+          "href": "https://www.figma.com/design/rdM885pLqrH995q4N2ArD2",
+          "ariaLabel": "Figma design: Hiraya",
+          "icon": "assets/icons/figma.svg"
+        },
+        {
+          "href": "https://airline-booking-system.masings.com/",
+          "ariaLabel": "Inspect demo: Hiraya",
+          "icon": "assets/icons/ms-open-in-new.svg"
+        },
+        {
+          "href": "https://github.com/kennmasing-zuitt/airline-booking-system",
+          "ariaLabel": "Source code: Hiraya",
+          "icon": "assets/icons/ms-code.svg"
+        }
+      ],
+      "media": {
+        "type": "video",
+        "poster": "assets/media/hiraya-poster.jpg",
+        "src": "assets/media/hiraya.mp4",
+        "width": "560",
+        "height": "307",
+        "attrs": [
+          "autoplay",
+          "muted",
+          "loop",
+          "playsinline"
+        ],
+        "preload": "metadata",
+        "ariaHidden": "true"
+      }
+    },
+    {
+      "order": 6,
+      "variant": "row:project-row three",
+      "group": "Client & early work",
+      "meta": "_06   2019",
+      "title": "AltMobility",
+      "description": "Static site for a Filipino commuter advocacy group.",
+      "delivery": null,
+      "chips": [
+        "HTML",
+        "Sass",
+        "Bootstrap"
+      ],
+      "status": "Live",
+      "links": [
+        {
+          "href": "https://altmobility.masings.com/",
+          "ariaLabel": "Inspect demo: AltMobility",
+          "icon": "assets/icons/ms-open-in-new.svg"
+        },
+        {
+          "href": "https://github.com/kennmasing-zuitt/b40-capstone1-revamp",
+          "ariaLabel": "Source code: AltMobility",
+          "icon": "assets/icons/ms-code.svg"
+        }
+      ],
+      "media": {
+        "type": "video",
+        "poster": "assets/media/altmobility-poster.jpg",
+        "src": "assets/media/altmobility.mp4",
+        "width": "560",
+        "height": "364",
+        "attrs": [
+          "autoplay",
+          "muted",
+          "loop",
+          "playsinline"
+        ],
+        "preload": "metadata",
+        "ariaHidden": "true"
+      }
+    }
+  ],
+  "toolbelt": [
+    {
+      "group": "Frontend",
+      "tools": [
+        {
+          "name": "Next.js",
+          "icon": "assets/icons/nextjs-icon.svg",
+          "wordmark": false
+        },
+        {
+          "name": "React",
+          "icon": "assets/icons/react.svg",
+          "wordmark": false
+        },
+        {
+          "name": "Vue.js",
+          "icon": "assets/icons/vue.svg",
+          "wordmark": false
+        },
+        {
+          "name": "TypeScript",
+          "icon": "assets/icons/typescript-icon.svg",
+          "wordmark": false
+        },
+        {
+          "name": "Tailwind",
+          "icon": "assets/icons/tailwindcss-icon.svg",
+          "wordmark": false
+        },
+        {
+          "name": "Figma",
+          "icon": "assets/icons/figma.svg",
+          "wordmark": false
+        }
+      ]
+    },
+    {
+      "group": "Backend & Data",
+      "tools": [
+        {
+          "name": "Node.js",
+          "icon": "assets/icons/nodejs-icon.svg",
+          "wordmark": false
+        },
+        {
+          "name": "Express",
+          "icon": "assets/icons/express.svg",
+          "wordmark": true
+        },
+        {
+          "name": "GraphQL",
+          "icon": "assets/icons/graphql.svg",
+          "wordmark": false
+        },
+        {
+          "name": "REST",
+          "icon": "assets/icons/ms-api.svg",
+          "wordmark": false
+        },
+        {
+          "name": "MongoDB",
+          "icon": "assets/icons/mongodb-icon.svg",
+          "wordmark": false
+        },
+        {
+          "name": "PostgreSQL",
+          "icon": "assets/icons/postgresql.svg",
+          "wordmark": false
+        }
+      ]
+    },
+    {
+      "group": "Cloud & DevOps",
+      "tools": [
+        {
+          "name": "DigitalOcean",
+          "icon": "assets/icons/digital-ocean.svg",
+          "wordmark": false
+        },
+        {
+          "name": "GCP",
+          "icon": "assets/icons/google-cloud.svg",
+          "wordmark": false
+        },
+        {
+          "name": "Terraform",
+          "icon": "assets/icons/terraform-icon.svg",
+          "wordmark": false
+        },
+        {
+          "name": "Docker",
+          "icon": "assets/icons/docker-icon.svg",
+          "wordmark": false
+        },
+        {
+          "name": "Nginx",
+          "icon": "assets/icons/nginx.svg",
+          "wordmark": true
+        },
+        {
+          "name": "GitHub Actions",
+          "icon": "assets/icons/github-actions.svg",
+          "wordmark": false
+        }
+      ]
+    },
+    {
+      "group": "AI & Automation",
+      "tools": [
+        {
+          "name": "Python",
+          "icon": "assets/icons/python.svg",
+          "wordmark": false
+        },
+        {
+          "name": "LangGraph",
+          "icon": "assets/icons/si-langgraph.svg",
+          "wordmark": false
+        },
+        {
+          "name": "Claude",
+          "icon": "assets/icons/claude-icon.svg",
+          "wordmark": false
+        },
+        {
+          "name": "Codex",
+          "icon": "assets/icons/openai-icon.svg",
+          "wordmark": false
+        },
+        {
+          "name": "Slack",
+          "icon": "assets/icons/slack-icon.svg",
+          "wordmark": false
+        },
+        {
+          "name": "Jira",
+          "icon": "assets/icons/jira.svg",
+          "wordmark": false
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "sectionsWithId": 6,
+    "navSections": 5,
+    "projectCards": 6,
+    "videos": 5,
+    "anchors": 50,
+    "externalAnchors": 26,
+    "mailto": 3,
+    "images": 45,
+    "timelineItems": 5,
+    "workflowDesktopNodes": 11,
+    "workflowMobileSteps": 11,
+    "toolTiles": 24
+  },
+  "breakpoints": {
+    "390x844": {
+      "hiddenTopLevel": [
+        {
+          "in": "body",
+          "el": "dialog#mobile-menu.mobile-menu",
+          "reason": "display:none",
+          "text": "Kenneth Masing × Full-stack & AI engineer Licensed architect"
+        },
+        {
+          "in": "section#top.hero.mode-deep.blueprint",
+          "el": "div.hero-top",
+          "reason": "display:none",
+          "text": "Kenneth Masing StoryWorkHow I workToolbeltContact Resume"
+        },
+        {
+          "in": "div.hero-licence",
+          "el": "div.dimension",
+          "reason": "display:none",
+          "text": ""
+        },
+        {
+          "in": "div.body-layout",
+          "el": "aside.rail",
+          "reason": "display:none",
+          "text": "KennethMarvinMasing Full-stack & AI engineer Licensed archit"
+        },
+        {
+          "in": "div.section-top",
+          "el": "p.meta",
+          "reason": "display:none",
+          "text": "98 ticketed PRs shipped"
+        },
+        {
+          "in": "div.delivery",
+          "el": "span.label",
+          "reason": "display:none",
+          "text": "POS MVP to production"
+        },
+        {
+          "in": "div.section-top",
+          "el": "p.meta",
+          "reason": "display:none",
+          "text": "Sheet 03 / 05"
+        },
+        {
+          "in": "section#how-i-work.how-i-work.mode-mid.blueprint",
+          "el": "svg.workflow-desktop",
+          "reason": "display:none",
+          "text": "Two lanes: human decisions and AI legwork Eleven steps from "
+        },
+        {
+          "in": "span.step-copy",
+          "el": "span.label",
+          "reason": "display:none",
+          "text": "ME"
+        },
+        {
+          "in": "span.step-copy",
+          "el": "span.label",
+          "reason": "display:none",
+          "text": "AI"
+        },
+        {
+          "in": "span.step-copy",
+          "el": "span.label",
+          "reason": "display:none",
+          "text": "AI"
+        },
+        {
+          "in": "span.step-copy",
+          "el": "span.label",
+          "reason": "display:none",
+          "text": "ME"
+        },
+        {
+          "in": "span.step-copy",
+          "el": "span.label",
+          "reason": "display:none",
+          "text": "AI"
+        },
+        {
+          "in": "span.step-copy",
+          "el": "span.label",
+          "reason": "display:none",
+          "text": "AI"
+        },
+        {
+          "in": "span.step-copy",
+          "el": "span.label",
+          "reason": "display:none",
+          "text": "ME + AI"
+        },
+        {
+          "in": "span.step-copy",
+          "el": "span.label",
+          "reason": "display:none",
+          "text": "ME + AI"
+        },
+        {
+          "in": "span.step-copy",
+          "el": "span.label",
+          "reason": "display:none",
+          "text": "AI"
+        },
+        {
+          "in": "span.step-copy",
+          "el": "span.label",
+          "reason": "display:none",
+          "text": "AI"
+        },
+        {
+          "in": "span.step-copy",
+          "el": "span.label",
+          "reason": "display:none",
+          "text": "LOOP"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Masing's Business Platform",
+          "display": "flex",
+          "visibility": "visible",
+          "width": 350,
+          "height": 585,
+          "left": 20,
+          "top": 2027
+        },
+        {
+          "title": "Agentic Loop",
+          "display": "flex",
+          "visibility": "visible",
+          "width": 350,
+          "height": 521,
+          "left": 20,
+          "top": 2719
+        },
+        {
+          "title": "Hollow Hall",
+          "display": "flex",
+          "visibility": "visible",
+          "width": 350,
+          "height": 521,
+          "left": 20,
+          "top": 3264
+        },
+        {
+          "title": "Kisetsu Spa",
+          "display": "flex",
+          "visibility": "visible",
+          "width": 350,
+          "height": 479,
+          "left": 20,
+          "top": 3891
+        },
+        {
+          "title": "Hiraya",
+          "display": "flex",
+          "visibility": "visible",
+          "width": 350,
+          "height": 479,
+          "left": 20,
+          "top": 4394
+        },
+        {
+          "title": "AltMobility",
+          "display": "flex",
+          "visibility": "visible",
+          "width": 350,
+          "height": 479,
+          "left": 20,
+          "top": 4897
+        }
+      ],
+      "zones": {
+        "mobileHeader": {
+          "display": "flex",
+          "visibility": "visible"
+        },
+        "heroTopNav": {
+          "display": "flex",
+          "visibility": "visible"
+        },
+        "heroResume": {
+          "display": "inline-flex",
+          "visibility": "visible"
+        },
+        "rail": {
+          "display": "none",
+          "visibility": "visible"
+        },
+        "mobileMenuDialog": {
+          "display": "none",
+          "visibility": "visible"
+        },
+        "workflowDesktop": {
+          "display": "none",
+          "visibility": "visible"
+        },
+        "workflowMobile": {
+          "display": "flex",
+          "visibility": "visible"
+        },
+        "workflowLaneLabels": {
+          "display": "flex",
+          "visibility": "visible"
+        },
+        "srOnlySteps": {
+          "display": "block",
+          "visibility": "visible"
+        }
+      },
+      "horizontalOverflow": false
+    },
+    "768x1024": {
+      "hiddenTopLevel": [
+        {
+          "in": "body",
+          "el": "dialog#mobile-menu.mobile-menu",
+          "reason": "display:none",
+          "text": "Kenneth Masing × Full-stack & AI engineer Licensed architect"
+        },
+        {
+          "in": "section#top.hero.mode-deep.blueprint",
+          "el": "div.hero-top",
+          "reason": "display:none",
+          "text": "Kenneth Masing StoryWorkHow I workToolbeltContact Resume"
+        },
+        {
+          "in": "div.hero-licence",
+          "el": "a.primary.label",
+          "reason": "display:none",
+          "text": "Resume"
+        },
+        {
+          "in": "div.body-layout",
+          "el": "aside.rail",
+          "reason": "display:none",
+          "text": "KennethMarvinMasing Full-stack & AI engineer Licensed archit"
+        },
+        {
+          "in": "section#how-i-work.how-i-work.mode-mid.blueprint",
+          "el": "div.workflow-lane-labels.label",
+          "reason": "display:none",
+          "text": "MEAI"
+        },
+        {
+          "in": "section#how-i-work.how-i-work.mode-mid.blueprint",
+          "el": "ol.workflow-mobile",
+          "reason": "display:none",
+          "text": "Plan 01MEMessage the AI in Slack 02AIAI opens the Jira ticke"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Masing's Business Platform",
+          "display": "grid",
+          "visibility": "visible",
+          "width": 688,
+          "height": 492,
+          "left": 40,
+          "top": 1783
+        },
+        {
+          "title": "Agentic Loop",
+          "display": "flex",
+          "visibility": "visible",
+          "width": 332,
+          "height": 498,
+          "left": 40,
+          "top": 2381
+        },
+        {
+          "title": "Hollow Hall",
+          "display": "flex",
+          "visibility": "visible",
+          "width": 332,
+          "height": 498,
+          "left": 396,
+          "top": 2381
+        },
+        {
+          "title": "Kisetsu Spa",
+          "display": "flex",
+          "visibility": "visible",
+          "width": 213,
+          "height": 421,
+          "left": 40,
+          "top": 2985
+        },
+        {
+          "title": "Hiraya",
+          "display": "flex",
+          "visibility": "visible",
+          "width": 213,
+          "height": 421,
+          "left": 277,
+          "top": 2985
+        },
+        {
+          "title": "AltMobility",
+          "display": "flex",
+          "visibility": "visible",
+          "width": 213,
+          "height": 421,
+          "left": 515,
+          "top": 2985
+        }
+      ],
+      "zones": {
+        "mobileHeader": {
+          "display": "flex",
+          "visibility": "visible"
+        },
+        "heroTopNav": {
+          "display": "flex",
+          "visibility": "visible"
+        },
+        "heroResume": {
+          "display": "inline-flex",
+          "visibility": "visible"
+        },
+        "rail": {
+          "display": "none",
+          "visibility": "visible"
+        },
+        "mobileMenuDialog": {
+          "display": "none",
+          "visibility": "visible"
+        },
+        "workflowDesktop": {
+          "display": "block",
+          "visibility": "visible"
+        },
+        "workflowMobile": {
+          "display": "none",
+          "visibility": "visible"
+        },
+        "workflowLaneLabels": {
+          "display": "none",
+          "visibility": "visible"
+        },
+        "srOnlySteps": {
+          "display": "block",
+          "visibility": "visible"
+        }
+      },
+      "horizontalOverflow": false
+    },
+    "1023x800": {
+      "hiddenTopLevel": [
+        {
+          "in": "body",
+          "el": "dialog#mobile-menu.mobile-menu",
+          "reason": "display:none",
+          "text": "Kenneth Masing × Full-stack & AI engineer Licensed architect"
+        },
+        {
+          "in": "section#top.hero.mode-deep.blueprint",
+          "el": "div.hero-top",
+          "reason": "display:none",
+          "text": "Kenneth Masing StoryWorkHow I workToolbeltContact Resume"
+        },
+        {
+          "in": "div.hero-licence",
+          "el": "a.primary.label",
+          "reason": "display:none",
+          "text": "Resume"
+        },
+        {
+          "in": "div.body-layout",
+          "el": "aside.rail",
+          "reason": "display:none",
+          "text": "KennethMarvinMasing Full-stack & AI engineer Licensed archit"
+        },
+        {
+          "in": "section#how-i-work.how-i-work.mode-mid.blueprint",
+          "el": "div.workflow-lane-labels.label",
+          "reason": "display:none",
+          "text": "MEAI"
+        },
+        {
+          "in": "section#how-i-work.how-i-work.mode-mid.blueprint",
+          "el": "ol.workflow-mobile",
+          "reason": "display:none",
+          "text": "Plan 01MEMessage the AI in Slack 02AIAI opens the Jira ticke"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Masing's Business Platform",
+          "display": "grid",
+          "visibility": "visible",
+          "width": 943,
+          "height": 416,
+          "left": 40,
+          "top": 1721
+        },
+        {
+          "title": "Agentic Loop",
+          "display": "flex",
+          "visibility": "visible",
+          "width": 460,
+          "height": 560,
+          "left": 40,
+          "top": 2244
+        },
+        {
+          "title": "Hollow Hall",
+          "display": "flex",
+          "visibility": "visible",
+          "width": 460,
+          "height": 560,
+          "left": 524,
+          "top": 2244
+        },
+        {
+          "title": "Kisetsu Spa",
+          "display": "flex",
+          "visibility": "visible",
+          "width": 298,
+          "height": 447,
+          "left": 40,
+          "top": 2910
+        },
+        {
+          "title": "Hiraya",
+          "display": "flex",
+          "visibility": "visible",
+          "width": 298,
+          "height": 447,
+          "left": 362,
+          "top": 2910
+        },
+        {
+          "title": "AltMobility",
+          "display": "flex",
+          "visibility": "visible",
+          "width": 298,
+          "height": 447,
+          "left": 685,
+          "top": 2910
+        }
+      ],
+      "zones": {
+        "mobileHeader": {
+          "display": "flex",
+          "visibility": "visible"
+        },
+        "heroTopNav": {
+          "display": "flex",
+          "visibility": "visible"
+        },
+        "heroResume": {
+          "display": "inline-flex",
+          "visibility": "visible"
+        },
+        "rail": {
+          "display": "none",
+          "visibility": "visible"
+        },
+        "mobileMenuDialog": {
+          "display": "none",
+          "visibility": "visible"
+        },
+        "workflowDesktop": {
+          "display": "block",
+          "visibility": "visible"
+        },
+        "workflowMobile": {
+          "display": "none",
+          "visibility": "visible"
+        },
+        "workflowLaneLabels": {
+          "display": "none",
+          "visibility": "visible"
+        },
+        "srOnlySteps": {
+          "display": "block",
+          "visibility": "visible"
+        }
+      },
+      "horizontalOverflow": false
+    },
+    "1024x800": {
+      "hiddenTopLevel": [
+        {
+          "in": "body",
+          "el": "header.mobile-header.mode-deep",
+          "reason": "display:none",
+          "text": "Kenneth Masing ☰"
+        },
+        {
+          "in": "body",
+          "el": "dialog#mobile-menu.mobile-menu",
+          "reason": "display:none",
+          "text": "Kenneth Masing × Full-stack & AI engineer Licensed architect"
+        },
+        {
+          "in": "div.hero-licence",
+          "el": "a.primary.label",
+          "reason": "display:none",
+          "text": "Resume"
+        },
+        {
+          "in": "section#how-i-work.how-i-work.mode-mid.blueprint",
+          "el": "div.workflow-lane-labels.label",
+          "reason": "display:none",
+          "text": "MEAI"
+        },
+        {
+          "in": "section#how-i-work.how-i-work.mode-mid.blueprint",
+          "el": "ol.workflow-mobile",
+          "reason": "display:none",
+          "text": "Plan 01MEMessage the AI in Slack 02AIAI opens the Jira ticke"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Masing's Business Platform",
+          "display": "grid",
+          "visibility": "visible",
+          "width": 680,
+          "height": 376,
+          "left": 312,
+          "top": 1770
+        },
+        {
+          "title": "Agentic Loop",
+          "display": "flex",
+          "visibility": "visible",
+          "width": 328,
+          "height": 485,
+          "left": 312,
+          "top": 2252
+        },
+        {
+          "title": "Hollow Hall",
+          "display": "flex",
+          "visibility": "visible",
+          "width": 328,
+          "height": 485,
+          "left": 664,
+          "top": 2252
+        },
+        {
+          "title": "Kisetsu Spa",
+          "display": "flex",
+          "visibility": "visible",
+          "width": 330,
+          "height": 440,
+          "left": 312,
+          "top": 2843
+        },
+        {
+          "title": "Hiraya",
+          "display": "flex",
+          "visibility": "visible",
+          "width": 330,
+          "height": 440,
+          "left": 662,
+          "top": 2843
+        },
+        {
+          "title": "AltMobility",
+          "display": "flex",
+          "visibility": "visible",
+          "width": 330,
+          "height": 461,
+          "left": 312,
+          "top": 3303
+        }
+      ],
+      "zones": {
+        "mobileHeader": {
+          "display": "none",
+          "visibility": "visible"
+        },
+        "heroTopNav": {
+          "display": "flex",
+          "visibility": "visible"
+        },
+        "heroResume": {
+          "display": "flex",
+          "visibility": "visible"
+        },
+        "rail": {
+          "display": "block",
+          "visibility": "visible"
+        },
+        "mobileMenuDialog": {
+          "display": "none",
+          "visibility": "visible"
+        },
+        "workflowDesktop": {
+          "display": "block",
+          "visibility": "visible"
+        },
+        "workflowMobile": {
+          "display": "none",
+          "visibility": "visible"
+        },
+        "workflowLaneLabels": {
+          "display": "none",
+          "visibility": "visible"
+        },
+        "srOnlySteps": {
+          "display": "block",
+          "visibility": "visible"
+        }
+      },
+      "horizontalOverflow": false
+    },
+    "1440x900": {
+      "hiddenTopLevel": [
+        {
+          "in": "body",
+          "el": "header.mobile-header.mode-deep",
+          "reason": "display:none",
+          "text": "Kenneth Masing ☰"
+        },
+        {
+          "in": "body",
+          "el": "dialog#mobile-menu.mobile-menu",
+          "reason": "display:none",
+          "text": "Kenneth Masing × Full-stack & AI engineer Licensed architect"
+        },
+        {
+          "in": "div.hero-licence",
+          "el": "a.primary.label",
+          "reason": "display:none",
+          "text": "Resume"
+        },
+        {
+          "in": "section#how-i-work.how-i-work.mode-mid.blueprint",
+          "el": "div.workflow-lane-labels.label",
+          "reason": "display:none",
+          "text": "MEAI"
+        },
+        {
+          "in": "section#how-i-work.how-i-work.mode-mid.blueprint",
+          "el": "ol.workflow-mobile",
+          "reason": "display:none",
+          "text": "Plan 01MEMessage the AI in Slack 02AIAI opens the Jira ticke"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Masing's Business Platform",
+          "display": "grid",
+          "visibility": "visible",
+          "width": 960,
+          "height": 416,
+          "left": 400,
+          "top": 1771
+        },
+        {
+          "title": "Agentic Loop",
+          "display": "flex",
+          "visibility": "visible",
+          "width": 468,
+          "height": 565,
+          "left": 400,
+          "top": 2293
+        },
+        {
+          "title": "Hollow Hall",
+          "display": "flex",
+          "visibility": "visible",
+          "width": 468,
+          "height": 565,
+          "left": 892,
+          "top": 2293
+        },
+        {
+          "title": "Kisetsu Spa",
+          "display": "flex",
+          "visibility": "visible",
+          "width": 304,
+          "height": 450,
+          "left": 400,
+          "top": 2965
+        },
+        {
+          "title": "Hiraya",
+          "display": "flex",
+          "visibility": "visible",
+          "width": 304,
+          "height": 450,
+          "left": 728,
+          "top": 2965
+        },
+        {
+          "title": "AltMobility",
+          "display": "flex",
+          "visibility": "visible",
+          "width": 304,
+          "height": 450,
+          "left": 1056,
+          "top": 2965
+        }
+      ],
+      "zones": {
+        "mobileHeader": {
+          "display": "none",
+          "visibility": "visible"
+        },
+        "heroTopNav": {
+          "display": "flex",
+          "visibility": "visible"
+        },
+        "heroResume": {
+          "display": "flex",
+          "visibility": "visible"
+        },
+        "rail": {
+          "display": "block",
+          "visibility": "visible"
+        },
+        "mobileMenuDialog": {
+          "display": "none",
+          "visibility": "visible"
+        },
+        "workflowDesktop": {
+          "display": "block",
+          "visibility": "visible"
+        },
+        "workflowMobile": {
+          "display": "none",
+          "visibility": "visible"
+        },
+        "workflowLaneLabels": {
+          "display": "none",
+          "visibility": "visible"
+        },
+        "srOnlySteps": {
+          "display": "block",
+          "visibility": "visible"
+        }
+      },
+      "horizontalOverflow": false
+    }
+  },
+  "scrollHighlight": {
+    "viewport": "1440x900",
+    "lineAt": "35% of innerHeight = 315px",
+    "steps": [
+      {
+        "at": "top (scrollY 0)",
+        "scrollY": 0,
+        "ariaCurrent": [
+          "#story=true"
+        ],
+        "railCtaVisibility": "visible",
+        "railCtaInlineVisibility": "",
+        "railCtaTabIndex": 0,
+        "footerButtonInViewport": false,
+        "sectionTopsInViewport": {
+          "story": 900,
+          "work": 1722,
+          "how-i-work": 3536,
+          "toolbelt": 4436,
+          "contact": 5398
+        }
+      },
+      {
+        "at": "#story top at 100px",
+        "scrollY": 800,
+        "ariaCurrent": [
+          "#story=true"
+        ],
+        "railCtaVisibility": "visible",
+        "railCtaInlineVisibility": "",
+        "railCtaTabIndex": 0,
+        "footerButtonInViewport": false,
+        "sectionTopsInViewport": {
+          "story": 100,
+          "work": 922,
+          "how-i-work": 2736,
+          "toolbelt": 3636,
+          "contact": 4598
+        }
+      },
+      {
+        "at": "#work top at 100px",
+        "scrollY": 1622,
+        "ariaCurrent": [
+          "#work=true"
+        ],
+        "railCtaVisibility": "visible",
+        "railCtaInlineVisibility": "",
+        "railCtaTabIndex": 0,
+        "footerButtonInViewport": false,
+        "sectionTopsInViewport": {
+          "story": -722,
+          "work": 100,
+          "how-i-work": 1914,
+          "toolbelt": 2814,
+          "contact": 3776
+        }
+      },
+      {
+        "at": "#how-i-work top at 100px",
+        "scrollY": 3436,
+        "ariaCurrent": [
+          "#how-i-work=true"
+        ],
+        "railCtaVisibility": "visible",
+        "railCtaInlineVisibility": "",
+        "railCtaTabIndex": 0,
+        "footerButtonInViewport": false,
+        "sectionTopsInViewport": {
+          "story": -2536,
+          "work": -1714,
+          "how-i-work": 100,
+          "toolbelt": 1000,
+          "contact": 1962
+        }
+      },
+      {
+        "at": "#toolbelt top at 100px",
+        "scrollY": 4336,
+        "ariaCurrent": [
+          "#toolbelt=true"
+        ],
+        "railCtaVisibility": "visible",
+        "railCtaInlineVisibility": "",
+        "railCtaTabIndex": 0,
+        "footerButtonInViewport": false,
+        "sectionTopsInViewport": {
+          "story": -3436,
+          "work": -2614,
+          "how-i-work": -800,
+          "toolbelt": 100,
+          "contact": 1062
+        }
+      },
+      {
+        "at": "#contact top at 100px",
+        "scrollY": 5058,
+        "ariaCurrent": [
+          "#toolbelt=true"
+        ],
+        "railCtaVisibility": "hidden",
+        "railCtaInlineVisibility": "hidden",
+        "railCtaTabIndex": -1,
+        "footerButtonInViewport": true,
+        "sectionTopsInViewport": {
+          "story": -4158,
+          "work": -3336,
+          "how-i-work": -1522,
+          "toolbelt": -622,
+          "contact": 340
+        }
+      },
+      {
+        "at": "#work top 6px ABOVE the 35% line",
+        "scrollY": 1413,
+        "ariaCurrent": [
+          "#work=true"
+        ],
+        "railCtaVisibility": "visible",
+        "railCtaInlineVisibility": "",
+        "railCtaTabIndex": 0,
+        "footerButtonInViewport": false,
+        "sectionTopsInViewport": {
+          "story": -513,
+          "work": 309,
+          "how-i-work": 2123,
+          "toolbelt": 3023,
+          "contact": 3985
+        }
+      },
+      {
+        "at": "#work top 6px BELOW the 35% line",
+        "scrollY": 1401,
+        "ariaCurrent": [
+          "#story=true"
+        ],
+        "railCtaVisibility": "visible",
+        "railCtaInlineVisibility": "",
+        "railCtaTabIndex": 0,
+        "footerButtonInViewport": false,
+        "sectionTopsInViewport": {
+          "story": -501,
+          "work": 321,
+          "how-i-work": 2135,
+          "toolbelt": 3035,
+          "contact": 3997
+        }
+      }
+    ]
+  },
+  "footerCta": {
+    "viewport": "1440x900",
+    "bottom": {
+      "scrollY": 5058,
+      "ariaCurrent": [
+        "#toolbelt=true"
+      ],
+      "railCtaVisibility": "hidden",
+      "railCtaInlineVisibility": "hidden",
+      "railCtaTabIndex": -1,
+      "footerButtonInViewport": true,
+      "sectionTopsInViewport": {
+        "story": -4158,
+        "work": -3336,
+        "how-i-work": -1522,
+        "toolbelt": -622,
+        "contact": 340
+      }
+    },
+    "sweep": [
+      {
+        "scrollY": 4158,
+        "railCtaVisibility": "visible",
+        "railCtaTabIndex": 0,
+        "footerButtonInViewport": false
+      },
+      {
+        "scrollY": 4258,
+        "railCtaVisibility": "visible",
+        "railCtaTabIndex": 0,
+        "footerButtonInViewport": false
+      },
+      {
+        "scrollY": 4358,
+        "railCtaVisibility": "visible",
+        "railCtaTabIndex": 0,
+        "footerButtonInViewport": false
+      },
+      {
+        "scrollY": 4458,
+        "railCtaVisibility": "visible",
+        "railCtaTabIndex": 0,
+        "footerButtonInViewport": false
+      },
+      {
+        "scrollY": 4558,
+        "railCtaVisibility": "visible",
+        "railCtaTabIndex": 0,
+        "footerButtonInViewport": false
+      },
+      {
+        "scrollY": 4658,
+        "railCtaVisibility": "visible",
+        "railCtaTabIndex": 0,
+        "footerButtonInViewport": false
+      },
+      {
+        "scrollY": 4758,
+        "railCtaVisibility": "visible",
+        "railCtaTabIndex": 0,
+        "footerButtonInViewport": false
+      },
+      {
+        "scrollY": 4858,
+        "railCtaVisibility": "visible",
+        "railCtaTabIndex": 0,
+        "footerButtonInViewport": false
+      },
+      {
+        "scrollY": 4958,
+        "railCtaVisibility": "hidden",
+        "railCtaTabIndex": -1,
+        "footerButtonInViewport": true
+      },
+      {
+        "scrollY": 5058,
+        "railCtaVisibility": "hidden",
+        "railCtaTabIndex": -1,
+        "footerButtonInViewport": true
+      }
+    ]
+  },
+  "hashNavigation": {
+    "#story": {
+      "hash": "#story",
+      "targetTop": 0,
+      "scrollY": 900
+    },
+    "#work": {
+      "hash": "#work",
+      "targetTop": 0,
+      "scrollY": 1722
+    },
+    "#how-i-work": {
+      "hash": "#how-i-work",
+      "targetTop": 1,
+      "scrollY": 3535
+    },
+    "#toolbelt": {
+      "hash": "#toolbelt",
+      "targetTop": 1,
+      "scrollY": 4435
+    },
+    "#contact": {
+      "hash": "#contact",
+      "targetTop": 341,
+      "scrollY": 5057
+    }
+  },
+  "skipLink": {
+    "focused": "skip-link #main",
+    "text": "Skip to content",
+    "top": 8,
+    "left": 8,
+    "width": 153,
+    "height": 50,
+    "position": "fixed",
+    "afterEnter": {
+      "hash": "#main",
+      "activeElement": "BODY#"
+    }
+  },
+  "mobileDialog": {
+    "viewport": "390x844 (mobile emulation)",
+    "before": {
+      "dialogOpen": false,
+      "ariaExpanded": "false",
+      "bodyMenuOpen": false,
+      "activeElement": "body",
+      "scrollY": 0
+    },
+    "focusable": [
+      "#menu-close",
+      "#story",
+      "#work",
+      "#how-i-work",
+      "#toolbelt",
+      "#contact",
+      "#contact",
+      "cv.pdf",
+      "https://github.com/kennmasing-zuitt",
+      "https://www.linkedin.com/in/kennmasing",
+      "mailto:kennethmasing@gmail.com"
+    ],
+    "afterOpen": {
+      "dialogOpen": true,
+      "ariaExpanded": "true",
+      "bodyMenuOpen": true,
+      "activeElement": "button#menu-close",
+      "scrollY": 0
+    },
+    "tabSequence": [
+      "a[href=#story]",
+      "a[href=#work]",
+      "a[href=#how-i-work]",
+      "a[href=#toolbelt]",
+      "a[href=#contact]",
+      "a[href=#contact]",
+      "a[href=cv.pdf]",
+      "a[href=https://github.com/kennmasing-zuitt]",
+      "a[href=https://www.linkedin.com/in/kennmasing]",
+      "a[href=mailto:kennethmasing@gmail.com]",
+      "button#menu-close",
+      "a[href=#story]"
+    ],
+    "afterShiftTabFromFirst": "a[href=mailto:kennethmasing@gmail.com]",
+    "afterEscape": {
+      "dialogOpen": false,
+      "ariaExpanded": "false",
+      "bodyMenuOpen": false,
+      "activeElement": "button#menu-toggle",
+      "scrollY": 0
+    },
+    "afterCloseButton": {
+      "dialogOpen": false,
+      "ariaExpanded": "false",
+      "bodyMenuOpen": false,
+      "activeElement": "button#menu-toggle",
+      "scrollY": 0
+    },
+    "afterLinkClick": {
+      "dialogOpen": false,
+      "ariaExpanded": "false",
+      "bodyMenuOpen": false,
+      "activeElement": "button#menu-toggle",
+      "scrollY": 1905,
+      "hash": "#work",
+      "workTop": 84
+    },
+    "beforeResize": {
+      "dialogOpen": true,
+      "ariaExpanded": "true",
+      "bodyMenuOpen": true,
+      "activeElement": "button#menu-close",
+      "scrollY": 0
+    },
+    "afterResizeTo1440": {
+      "dialogOpen": false,
+      "ariaExpanded": "false",
+      "bodyMenuOpen": false,
+      "activeElement": "body",
+      "scrollY": 0
+    }
+  },
+  "reducedMotion": {
+    "viewport": "390x844 (mobile emulation)",
+    "motionAllowed": [
+      {
+        "poster": "staging-hub-poster.jpg",
+        "autoplayAttr": true,
+        "sourceSrc": "assets/media/staging-hub.mp4",
+        "sourceDataSrc": null,
+        "paused": true,
+        "readyState": 4,
+        "networkState": 1,
+        "currentSrc": "staging-hub.mp4",
+        "error": null
+      },
+      {
+        "poster": "hollow-hall-poster.jpg",
+        "autoplayAttr": true,
+        "sourceSrc": "assets/media/hollow-hall.mp4",
+        "sourceDataSrc": null,
+        "paused": true,
+        "readyState": 4,
+        "networkState": 1,
+        "currentSrc": "hollow-hall.mp4",
+        "error": null
+      },
+      {
+        "poster": "kisetsu-spa-poster.jpg",
+        "autoplayAttr": true,
+        "sourceSrc": "assets/media/kisetsu-spa.mp4",
+        "sourceDataSrc": null,
+        "paused": true,
+        "readyState": 4,
+        "networkState": 1,
+        "currentSrc": "kisetsu-spa.mp4",
+        "error": null
+      },
+      {
+        "poster": "hiraya-poster.jpg",
+        "autoplayAttr": true,
+        "sourceSrc": "assets/media/hiraya.mp4",
+        "sourceDataSrc": null,
+        "paused": true,
+        "readyState": 4,
+        "networkState": 1,
+        "currentSrc": "hiraya.mp4",
+        "error": null
+      },
+      {
+        "poster": "altmobility-poster.jpg",
+        "autoplayAttr": true,
+        "sourceSrc": "assets/media/altmobility.mp4",
+        "sourceDataSrc": null,
+        "paused": true,
+        "readyState": 4,
+        "networkState": 1,
+        "currentSrc": "altmobility.mp4",
+        "error": null
+      }
+    ],
+    "motionAllowedPlaying": [
+      {
+        "poster": "staging-hub-poster.jpg",
+        "paused": false,
+        "currentTime": 0.81
+      },
+      {
+        "poster": "hollow-hall-poster.jpg",
+        "paused": true,
+        "currentTime": 0
+      },
+      {
+        "poster": "kisetsu-spa-poster.jpg",
+        "paused": true,
+        "currentTime": 0
+      },
+      {
+        "poster": "hiraya-poster.jpg",
+        "paused": true,
+        "currentTime": 0
+      },
+      {
+        "poster": "altmobility-poster.jpg",
+        "paused": true,
+        "currentTime": 0
+      }
+    ],
+    "cssBlock": "site.css @media (prefers-reduced-motion: reduce) { scroll-behavior: auto ... }",
+    "reduce": [
+      {
+        "poster": "staging-hub-poster.jpg",
+        "autoplayAttr": false,
+        "sourceSrc": null,
+        "sourceDataSrc": "assets/media/staging-hub.mp4",
+        "paused": true,
+        "readyState": 0,
+        "networkState": 3,
+        "currentSrc": "",
+        "error": null
+      },
+      {
+        "poster": "hollow-hall-poster.jpg",
+        "autoplayAttr": false,
+        "sourceSrc": null,
+        "sourceDataSrc": "assets/media/hollow-hall.mp4",
+        "paused": true,
+        "readyState": 0,
+        "networkState": 3,
+        "currentSrc": "",
+        "error": null
+      },
+      {
+        "poster": "kisetsu-spa-poster.jpg",
+        "autoplayAttr": false,
+        "sourceSrc": null,
+        "sourceDataSrc": "assets/media/kisetsu-spa.mp4",
+        "paused": true,
+        "readyState": 0,
+        "networkState": 3,
+        "currentSrc": "",
+        "error": null
+      },
+      {
+        "poster": "hiraya-poster.jpg",
+        "autoplayAttr": false,
+        "sourceSrc": null,
+        "sourceDataSrc": "assets/media/hiraya.mp4",
+        "paused": true,
+        "readyState": 0,
+        "networkState": 3,
+        "currentSrc": "",
+        "error": null
+      },
+      {
+        "poster": "altmobility-poster.jpg",
+        "autoplayAttr": false,
+        "sourceSrc": null,
+        "sourceDataSrc": "assets/media/altmobility.mp4",
+        "paused": true,
+        "readyState": 0,
+        "networkState": 3,
+        "currentSrc": "",
+        "error": null
+      }
+    ],
+    "scrollBehavior": "auto",
+    "posterVisible": [
+      {
+        "poster": "staging-hub-poster.jpg",
+        "width": 310,
+        "height": 200,
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "poster": "hollow-hall-poster.jpg",
+        "width": 310,
+        "height": 200,
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "poster": "kisetsu-spa-poster.jpg",
+        "width": 310,
+        "height": 200,
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "poster": "hiraya-poster.jpg",
+        "width": 310,
+        "height": 200,
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "poster": "altmobility-poster.jpg",
+        "width": 310,
+        "height": 200,
+        "display": "block",
+        "visibility": "visible"
+      }
+    ],
+    "animatedElements": 0,
+    "restoredAfterChange": [
+      {
+        "poster": "staging-hub-poster.jpg",
+        "autoplayAttr": true,
+        "sourceSrc": "assets/media/staging-hub.mp4",
+        "sourceDataSrc": "assets/media/staging-hub.mp4",
+        "paused": false,
+        "readyState": 4,
+        "networkState": 1,
+        "currentSrc": "staging-hub.mp4",
+        "error": null
+      },
+      {
+        "poster": "hollow-hall-poster.jpg",
+        "autoplayAttr": true,
+        "sourceSrc": "assets/media/hollow-hall.mp4",
+        "sourceDataSrc": "assets/media/hollow-hall.mp4",
+        "paused": false,
+        "readyState": 4,
+        "networkState": 1,
+        "currentSrc": "hollow-hall.mp4",
+        "error": null
+      },
+      {
+        "poster": "kisetsu-spa-poster.jpg",
+        "autoplayAttr": true,
+        "sourceSrc": "assets/media/kisetsu-spa.mp4",
+        "sourceDataSrc": "assets/media/kisetsu-spa.mp4",
+        "paused": false,
+        "readyState": 4,
+        "networkState": 1,
+        "currentSrc": "kisetsu-spa.mp4",
+        "error": null
+      },
+      {
+        "poster": "hiraya-poster.jpg",
+        "autoplayAttr": true,
+        "sourceSrc": "assets/media/hiraya.mp4",
+        "sourceDataSrc": "assets/media/hiraya.mp4",
+        "paused": false,
+        "readyState": 4,
+        "networkState": 1,
+        "currentSrc": "hiraya.mp4",
+        "error": null
+      },
+      {
+        "poster": "altmobility-poster.jpg",
+        "autoplayAttr": true,
+        "sourceSrc": "assets/media/altmobility.mp4",
+        "sourceDataSrc": "assets/media/altmobility.mp4",
+        "paused": false,
+        "readyState": 4,
+        "networkState": 1,
+        "currentSrc": "altmobility.mp4",
+        "error": null
+      }
+    ]
+  },
+  "normalMotionDesktopVideos": [
+    {
+      "poster": "staging-hub-poster.jpg",
+      "autoplayAttr": true,
+      "sourceSrc": "assets/media/staging-hub.mp4",
+      "sourceDataSrc": null,
+      "paused": true,
+      "readyState": 4,
+      "networkState": 1,
+      "currentSrc": "staging-hub.mp4",
+      "error": null
+    },
+    {
+      "poster": "hollow-hall-poster.jpg",
+      "autoplayAttr": true,
+      "sourceSrc": "assets/media/hollow-hall.mp4",
+      "sourceDataSrc": null,
+      "paused": true,
+      "readyState": 4,
+      "networkState": 1,
+      "currentSrc": "hollow-hall.mp4",
+      "error": null
+    },
+    {
+      "poster": "kisetsu-spa-poster.jpg",
+      "autoplayAttr": true,
+      "sourceSrc": "assets/media/kisetsu-spa.mp4",
+      "sourceDataSrc": null,
+      "paused": true,
+      "readyState": 4,
+      "networkState": 1,
+      "currentSrc": "kisetsu-spa.mp4",
+      "error": null
+    },
+    {
+      "poster": "hiraya-poster.jpg",
+      "autoplayAttr": true,
+      "sourceSrc": "assets/media/hiraya.mp4",
+      "sourceDataSrc": null,
+      "paused": true,
+      "readyState": 4,
+      "networkState": 1,
+      "currentSrc": "hiraya.mp4",
+      "error": null
+    },
+    {
+      "poster": "altmobility-poster.jpg",
+      "autoplayAttr": true,
+      "sourceSrc": "assets/media/altmobility.mp4",
+      "sourceDataSrc": null,
+      "paused": true,
+      "readyState": 4,
+      "networkState": 1,
+      "currentSrc": "altmobility.mp4",
+      "error": null
+    }
+  ]
+}

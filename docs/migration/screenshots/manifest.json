@@ -1,0 +1,38 @@
+[
+  {
+    "file": "desktop-1440x900-full.png",
+    "bytes": 1059152,
+    "sha256": "b0f14bacada1759ef4b8fe8350e7ed992f5f62b94a8acb8325851366f14ca1a5",
+    "capturedUtc": "2026-12-18T11:13:30.784Z"
+  },
+  {
+    "file": "desktop-1440x900-rail-work.png",
+    "bytes": 273409,
+    "sha256": "5978d1d793e8d39dbb500df96c695f082af7b37470fe2c2b8d465cc153f2012e",
+    "capturedUtc": "2026-12-18T11:13:31.574Z"
+  },
+  {
+    "file": "desktop-1440x900-footer-cta.png",
+    "bytes": 125834,
+    "sha256": "03bce482980475035b7bf6966e27c8c2646006f129ad8c04775a82e3aaf6df36",
+    "capturedUtc": "2026-12-18T11:13:32.825Z"
+  },
+  {
+    "file": "mobile-390x844-full.png",
+    "bytes": 800463,
+    "sha256": "bfd16ea7631e824ba23adab3f7961cb321283128f5e5297a3bd02604b76134d4",
+    "capturedUtc": "2026-12-18T11:13:53.278Z"
+  },
+  {
+    "file": "mobile-390x844-menu-open.png",
+    "bytes": 33155,
+    "sha256": "e1bfe2f670fbab17abfdb2fecf34d871462c60fe7919f6882da99598fce9129f",
+    "capturedUtc": "2026-12-18T11:13:53.810Z"
+  },
+  {
+    "file": "mobile-390x844-reduced-motion-work.png",
+    "bytes": 90911,
+    "sha256": "3cdb077c50cd198d2096ba5c939ffa65ad3bfbe9d9ee472f1bb0d36137adccf4",
+    "capturedUtc": "2026-12-18T11:14:03.696Z"
+  }
+]

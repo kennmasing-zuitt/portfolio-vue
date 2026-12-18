@@ -1,0 +1,558 @@
+{
+  "capturedUtc": "2026-12-18T11:14:22.473Z",
+  "live": "https://kenneth.masings.com",
+  "source": {
+    "remote": "https://github.com/kennmasing-zuitt/portfolio-revamp.git",
+    "branch": "main",
+    "head": "632236db4d7e55368797aa28e3fbf147753674a8",
+    "originMain": "632236db4d7e55368797aa28e3fbf147753674a8",
+    "commitDate": "2026-12-04T11:44:01+08:00",
+    "subject": "Merge pull request #16 from kennmasing-zuitt/fix/cv-hollow-hall",
+    "porcelain": ""
+  },
+  "fileCount": 54,
+  "matching": 54,
+  "differing": [],
+  "files": [
+    {
+      "path": "CNAME",
+      "url": "https://kenneth.masings.com/CNAME",
+      "http": 200,
+      "liveBytes": 20,
+      "sourceBytes": 20,
+      "liveSha256": "dacf202d3af3afcb05bd7108465223f1c6c255c10c6b7e25df13fb027e38bd77",
+      "sourceSha256": "dacf202d3af3afcb05bd7108465223f1c6c255c10c6b7e25df13fb027e38bd77",
+      "match": true
+    },
+    {
+      "path": "apple-touch-icon.png",
+      "url": "https://kenneth.masings.com/apple-touch-icon.png",
+      "http": 200,
+      "liveBytes": 2557,
+      "sourceBytes": 2557,
+      "liveSha256": "f9e9e034cf63ad3fb919d428329600203b9139c9716b2c030bb751d09c8bf0e8",
+      "sourceSha256": "f9e9e034cf63ad3fb919d428329600203b9139c9716b2c030bb751d09c8bf0e8",
+      "match": true
+    },
+    {
+      "path": "assets/css/site.css",
+      "url": "https://kenneth.masings.com/assets/css/site.css",
+      "http": 200,
+      "liveBytes": 41940,
+      "sourceBytes": 41940,
+      "liveSha256": "99e9476bbd0f856c67ee88a1c19d798de07a833899e6de837e73a04ac6350238",
+      "sourceSha256": "99e9476bbd0f856c67ee88a1c19d798de07a833899e6de837e73a04ac6350238",
+      "match": true
+    },
+    {
+      "path": "assets/css/tokens.css",
+      "url": "https://kenneth.masings.com/assets/css/tokens.css",
+      "http": 200,
+      "liveBytes": 2956,
+      "sourceBytes": 2956,
+      "liveSha256": "3b8ba21007481d5c8f85161c27d363a69f6ef845fbaebc7b2442137bf42fcbc7",
+      "sourceSha256": "3b8ba21007481d5c8f85161c27d363a69f6ef845fbaebc7b2442137bf42fcbc7",
+      "match": true
+    },
+    {
+      "path": "assets/icons/claude-icon.svg",
+      "url": "https://kenneth.masings.com/assets/icons/claude-icon.svg",
+      "http": 200,
+      "liveBytes": 2031,
+      "sourceBytes": 2031,
+      "liveSha256": "1c5ccdefc3928a0c771b2a2c8a2ba4399fbd36a8d578d66d5da365a4801cd0aa",
+      "sourceSha256": "1c5ccdefc3928a0c771b2a2c8a2ba4399fbd36a8d578d66d5da365a4801cd0aa",
+      "match": true
+    },
+    {
+      "path": "assets/icons/digital-ocean.svg",
+      "url": "https://kenneth.masings.com/assets/icons/digital-ocean.svg",
+      "http": 200,
+      "liveBytes": 636,
+      "sourceBytes": 636,
+      "liveSha256": "a87cf29628a84928965e3dd2403f4b4cc6c07013d344e9df45a0dde87f468162",
+      "sourceSha256": "a87cf29628a84928965e3dd2403f4b4cc6c07013d344e9df45a0dde87f468162",
+      "match": true
+    },
+    {
+      "path": "assets/icons/docker-icon.svg",
+      "url": "https://kenneth.masings.com/assets/icons/docker-icon.svg",
+      "http": 200,
+      "liveBytes": 797,
+      "sourceBytes": 797,
+      "liveSha256": "d90e0e6bb208ee674fa76ccc46aa7d24b0fc5b3535d32eb227975e68e694a1d5",
+      "sourceSha256": "d90e0e6bb208ee674fa76ccc46aa7d24b0fc5b3535d32eb227975e68e694a1d5",
+      "match": true
+    },
+    {
+      "path": "assets/icons/express.svg",
+      "url": "https://kenneth.masings.com/assets/icons/express.svg",
+      "http": 200,
+      "liveBytes": 3624,
+      "sourceBytes": 3624,
+      "liveSha256": "935f6f4c7997fbc3028bd26b9c8a6f4a8f343f3bf711fd6368eb63838befed32",
+      "sourceSha256": "935f6f4c7997fbc3028bd26b9c8a6f4a8f343f3bf711fd6368eb63838befed32",
+      "match": true
+    },
+    {
+      "path": "assets/icons/figma.svg",
+      "url": "https://kenneth.masings.com/assets/icons/figma.svg",
+      "http": 200,
+      "liveBytes": 580,
+      "sourceBytes": 580,
+      "liveSha256": "6876f8b8564ceed4a6d70ff1a2537cafdb1d90ed133486504c0804e110bfcdda",
+      "sourceSha256": "6876f8b8564ceed4a6d70ff1a2537cafdb1d90ed133486504c0804e110bfcdda",
+      "match": true
+    },
+    {
+      "path": "assets/icons/github-actions.svg",
+      "url": "https://kenneth.masings.com/assets/icons/github-actions.svg",
+      "http": 200,
+      "liveBytes": 3087,
+      "sourceBytes": 3087,
+      "liveSha256": "8e3f23f6590d483e54fcf2b49e71cae7649f817fc61d6309edd135abc327f1de",
+      "sourceSha256": "8e3f23f6590d483e54fcf2b49e71cae7649f817fc61d6309edd135abc327f1de",
+      "match": true
+    },
+    {
+      "path": "assets/icons/google-cloud.svg",
+      "url": "https://kenneth.masings.com/assets/icons/google-cloud.svg",
+      "http": 200,
+      "liveBytes": 1069,
+      "sourceBytes": 1069,
+      "liveSha256": "df2447dbd87c8ee1169b5a9a25c617cc4f0949c7eba9e7da7c6a2711162485e4",
+      "sourceSha256": "df2447dbd87c8ee1169b5a9a25c617cc4f0949c7eba9e7da7c6a2711162485e4",
+      "match": true
+    },
+    {
+      "path": "assets/icons/graphql.svg",
+      "url": "https://kenneth.masings.com/assets/icons/graphql.svg",
+      "http": 200,
+      "liveBytes": 1651,
+      "sourceBytes": 1651,
+      "liveSha256": "69052c21c846ac30d9f9ccc5a3329c43fb750c950eb767f881f0e4f36fed9982",
+      "sourceSha256": "69052c21c846ac30d9f9ccc5a3329c43fb750c950eb767f881f0e4f36fed9982",
+      "match": true
+    },
+    {
+      "path": "assets/icons/jira.svg",
+      "url": "https://kenneth.masings.com/assets/icons/jira.svg",
+      "http": 200,
+      "liveBytes": 1017,
+      "sourceBytes": 1017,
+      "liveSha256": "144537bd8fc190c19a65d5d9cfbb1b21db066aeb57b0347724aa71e022c79ce1",
+      "sourceSha256": "144537bd8fc190c19a65d5d9cfbb1b21db066aeb57b0347724aa71e022c79ce1",
+      "match": true
+    },
+    {
+      "path": "assets/icons/lucide-mail.svg",
+      "url": "https://kenneth.masings.com/assets/icons/lucide-mail.svg",
+      "http": 200,
+      "liveBytes": 292,
+      "sourceBytes": 292,
+      "liveSha256": "8e17ab332ba908f841360b420b72d02fb606c0c0e9cc8b3943b76d9e56db0346",
+      "sourceSha256": "8e17ab332ba908f841360b420b72d02fb606c0c0e9cc8b3943b76d9e56db0346",
+      "match": true
+    },
+    {
+      "path": "assets/icons/mongodb-icon.svg",
+      "url": "https://kenneth.masings.com/assets/icons/mongodb-icon.svg",
+      "http": 200,
+      "liveBytes": 569,
+      "sourceBytes": 569,
+      "liveSha256": "01f1b126625419da8606f6e86c62cbd3f253e30c81b2e1d68a5c2f7412096763",
+      "sourceSha256": "01f1b126625419da8606f6e86c62cbd3f253e30c81b2e1d68a5c2f7412096763",
+      "match": true
+    },
+    {
+      "path": "assets/icons/ms-api.svg",
+      "url": "https://kenneth.masings.com/assets/icons/ms-api.svg",
+      "http": 200,
+      "liveBytes": 349,
+      "sourceBytes": 349,
+      "liveSha256": "0e96833cca7062b4f59f765686b692e080ece5caedd5188b0533dd36fa6becdc",
+      "sourceSha256": "0e96833cca7062b4f59f765686b692e080ece5caedd5188b0533dd36fa6becdc",
+      "match": true
+    },
+    {
+      "path": "assets/icons/ms-code.svg",
+      "url": "https://kenneth.masings.com/assets/icons/ms-code.svg",
+      "http": 200,
+      "liveBytes": 207,
+      "sourceBytes": 207,
+      "liveSha256": "1a404e17e626794c367e92f2ac120ad061c562275e309b60d1a44052babbe2f6",
+      "sourceSha256": "1a404e17e626794c367e92f2ac120ad061c562275e309b60d1a44052babbe2f6",
+      "match": true
+    },
+    {
+      "path": "assets/icons/ms-dns.svg",
+      "url": "https://kenneth.masings.com/assets/icons/ms-dns.svg",
+      "http": 200,
+      "liveBytes": 487,
+      "sourceBytes": 487,
+      "liveSha256": "b33fdbf7ead925b3431342508b7f2f9c5c516d8a94b16bbfb7d5d9c6b9b9ac36",
+      "sourceSha256": "b33fdbf7ead925b3431342508b7f2f9c5c516d8a94b16bbfb7d5d9c6b9b9ac36",
+      "match": true
+    },
+    {
+      "path": "assets/icons/ms-open-in-new.svg",
+      "url": "https://kenneth.masings.com/assets/icons/ms-open-in-new.svg",
+      "http": 200,
+      "liveBytes": 255,
+      "sourceBytes": 255,
+      "liveSha256": "b3bb33757e1603f6fa037f0dd35822ef479fc21b4bc04603873de3eb25e5cd04",
+      "sourceSha256": "b3bb33757e1603f6fa037f0dd35822ef479fc21b4bc04603873de3eb25e5cd04",
+      "match": true
+    },
+    {
+      "path": "assets/icons/nextjs-icon.svg",
+      "url": "https://kenneth.masings.com/assets/icons/nextjs-icon.svg",
+      "http": 200,
+      "liveBytes": 879,
+      "sourceBytes": 879,
+      "liveSha256": "98a4a0734c3fe076cb8ce096b776909db1cc9a6f81fda86af8bc1d899b6aae2d",
+      "sourceSha256": "98a4a0734c3fe076cb8ce096b776909db1cc9a6f81fda86af8bc1d899b6aae2d",
+      "match": true
+    },
+    {
+      "path": "assets/icons/nginx.svg",
+      "url": "https://kenneth.masings.com/assets/icons/nginx.svg",
+      "http": 200,
+      "liveBytes": 814,
+      "sourceBytes": 814,
+      "liveSha256": "edee937372ed8f86194ee2854364f3025eccd8722f3b49d00b7af7691f9f8185",
+      "sourceSha256": "edee937372ed8f86194ee2854364f3025eccd8722f3b49d00b7af7691f9f8185",
+      "match": true
+    },
+    {
+      "path": "assets/icons/nodejs-icon.svg",
+      "url": "https://kenneth.masings.com/assets/icons/nodejs-icon.svg",
+      "http": 200,
+      "liveBytes": 1577,
+      "sourceBytes": 1577,
+      "liveSha256": "2e8c966794c8d3a03cc23e8611488f3c8a7df4b24be0e01cf1ebf15decdbefea",
+      "sourceSha256": "2e8c966794c8d3a03cc23e8611488f3c8a7df4b24be0e01cf1ebf15decdbefea",
+      "match": true
+    },
+    {
+      "path": "assets/icons/openai-icon.svg",
+      "url": "https://kenneth.masings.com/assets/icons/openai-icon.svg",
+      "http": 200,
+      "liveBytes": 1589,
+      "sourceBytes": 1589,
+      "liveSha256": "8e55feee1a12e93250d0f5886dffc99cce840410614ce4196006599a12425977",
+      "sourceSha256": "8e55feee1a12e93250d0f5886dffc99cce840410614ce4196006599a12425977",
+      "match": true
+    },
+    {
+      "path": "assets/icons/postgresql.svg",
+      "url": "https://kenneth.masings.com/assets/icons/postgresql.svg",
+      "http": 200,
+      "liveBytes": 6739,
+      "sourceBytes": 6739,
+      "liveSha256": "61a08d8fc5517fa506a707fe5976c9465e5e798a6cf2a203cfeb72b834df12cb",
+      "sourceSha256": "61a08d8fc5517fa506a707fe5976c9465e5e798a6cf2a203cfeb72b834df12cb",
+      "match": true
+    },
+    {
+      "path": "assets/icons/python.svg",
+      "url": "https://kenneth.masings.com/assets/icons/python.svg",
+      "http": 200,
+      "liveBytes": 1316,
+      "sourceBytes": 1316,
+      "liveSha256": "11e3d0ab130fb16a443b353a2873603ab3b5d369a3b583534a23b75bc0fcff65",
+      "sourceSha256": "11e3d0ab130fb16a443b353a2873603ab3b5d369a3b583534a23b75bc0fcff65",
+      "match": true
+    },
+    {
+      "path": "assets/icons/react.svg",
+      "url": "https://kenneth.masings.com/assets/icons/react.svg",
+      "http": 200,
+      "liveBytes": 3695,
+      "sourceBytes": 3695,
+      "liveSha256": "f76f0d5f4ac4492db6e8c35f70a6b7d158ffe75bb34f8b1c2eb1a6fc80b4eee0",
+      "sourceSha256": "f76f0d5f4ac4492db6e8c35f70a6b7d158ffe75bb34f8b1c2eb1a6fc80b4eee0",
+      "match": true
+    },
+    {
+      "path": "assets/icons/si-github.svg",
+      "url": "https://kenneth.masings.com/assets/icons/si-github.svg",
+      "http": 200,
+      "liveBytes": 839,
+      "sourceBytes": 839,
+      "liveSha256": "0d6fb273bf5a6b1509030e6f7e6ac6455886699df846fb0164ec113e279d506d",
+      "sourceSha256": "0d6fb273bf5a6b1509030e6f7e6ac6455886699df846fb0164ec113e279d506d",
+      "match": true
+    },
+    {
+      "path": "assets/icons/si-langgraph.svg",
+      "url": "https://kenneth.masings.com/assets/icons/si-langgraph.svg",
+      "http": 200,
+      "liveBytes": 220,
+      "sourceBytes": 220,
+      "liveSha256": "0e0478096828113f4a2c8325803bf7b85dee4c374c81f75e193cd25409317791",
+      "sourceSha256": "0e0478096828113f4a2c8325803bf7b85dee4c374c81f75e193cd25409317791",
+      "match": true
+    },
+    {
+      "path": "assets/icons/si-linkedin.svg",
+      "url": "https://kenneth.masings.com/assets/icons/si-linkedin.svg",
+      "http": 200,
+      "liveBytes": 541,
+      "sourceBytes": 541,
+      "liveSha256": "80babb27157e6457ef2d07d149d5df104a05a35347339578fc444eb4373d1b7c",
+      "sourceSha256": "80babb27157e6457ef2d07d149d5df104a05a35347339578fc444eb4373d1b7c",
+      "match": true
+    },
+    {
+      "path": "assets/icons/slack-icon.svg",
+      "url": "https://kenneth.masings.com/assets/icons/slack-icon.svg",
+      "http": 200,
+      "liveBytes": 1252,
+      "sourceBytes": 1252,
+      "liveSha256": "322a8feca7856681bd81e278a471ab1d1646a0286083012d94ca10509a3e3705",
+      "sourceSha256": "322a8feca7856681bd81e278a471ab1d1646a0286083012d94ca10509a3e3705",
+      "match": true
+    },
+    {
+      "path": "assets/icons/tailwindcss-icon.svg",
+      "url": "https://kenneth.masings.com/assets/icons/tailwindcss-icon.svg",
+      "http": 200,
+      "liveBytes": 778,
+      "sourceBytes": 778,
+      "liveSha256": "e50a88461be0b8acb5d3613adf86515c84a52ca3efecc47c7a238e2dc3c7c269",
+      "sourceSha256": "e50a88461be0b8acb5d3613adf86515c84a52ca3efecc47c7a238e2dc3c7c269",
+      "match": true
+    },
+    {
+      "path": "assets/icons/terraform-icon.svg",
+      "url": "https://kenneth.masings.com/assets/icons/terraform-icon.svg",
+      "http": 200,
+      "liveBytes": 334,
+      "sourceBytes": 334,
+      "liveSha256": "09c2562f6ff860c56863aebc4a9e48c5e083e5c6dfbf40a3a5f4a066b9997560",
+      "sourceSha256": "09c2562f6ff860c56863aebc4a9e48c5e083e5c6dfbf40a3a5f4a066b9997560",
+      "match": true
+    },
+    {
+      "path": "assets/icons/typescript-icon.svg",
+      "url": "https://kenneth.masings.com/assets/icons/typescript-icon.svg",
+      "http": 200,
+      "liveBytes": 1143,
+      "sourceBytes": 1143,
+      "liveSha256": "b5809eb8a22edf54de44d67bdb6ddfb6cd4430d2bbe5d9b9f05678a43857b68e",
+      "sourceSha256": "b5809eb8a22edf54de44d67bdb6ddfb6cd4430d2bbe5d9b9f05678a43857b68e",
+      "match": true
+    },
+    {
+      "path": "assets/icons/vitest.svg",
+      "url": "https://kenneth.masings.com/assets/icons/vitest.svg",
+      "http": 200,
+      "liveBytes": 1112,
+      "sourceBytes": 1112,
+      "liveSha256": "7473ea4ce3783376054c66cb72bdaed0bfacbc8713a1dbcde67708da0d127485",
+      "sourceSha256": "7473ea4ce3783376054c66cb72bdaed0bfacbc8713a1dbcde67708da0d127485",
+      "match": true
+    },
+    {
+      "path": "assets/icons/vue.svg",
+      "url": "https://kenneth.masings.com/assets/icons/vue.svg",
+      "http": 200,
+      "liveBytes": 326,
+      "sourceBytes": 326,
+      "liveSha256": "8e8238eb23b0ddcab29175838f0bc21a67237708ed896ff70eadcc0ee6b72268",
+      "sourceSha256": "8e8238eb23b0ddcab29175838f0bc21a67237708ed896ff70eadcc0ee6b72268",
+      "match": true
+    },
+    {
+      "path": "assets/js/site.js",
+      "url": "https://kenneth.masings.com/assets/js/site.js",
+      "http": 200,
+      "liveBytes": 3683,
+      "sourceBytes": 3683,
+      "liveSha256": "4b1023dd4a2aa042d5c21c7437cdef066abf7c974e5773436d18a15206dffd3c",
+      "sourceSha256": "4b1023dd4a2aa042d5c21c7437cdef066abf7c974e5773436d18a15206dffd3c",
+      "match": true
+    },
+    {
+      "path": "assets/media/agentic-loop-diagram-full.png",
+      "url": "https://kenneth.masings.com/assets/media/agentic-loop-diagram-full.png",
+      "http": 200,
+      "liveBytes": 224852,
+      "sourceBytes": 224852,
+      "liveSha256": "99ed1a8656d7cc85c42d24dc707f9b1baa6880e0ef6c77a349b0d41a726c1200",
+      "sourceSha256": "99ed1a8656d7cc85c42d24dc707f9b1baa6880e0ef6c77a349b0d41a726c1200",
+      "match": true
+    },
+    {
+      "path": "assets/media/agentic-loop-diagram.webp",
+      "url": "https://kenneth.masings.com/assets/media/agentic-loop-diagram.webp",
+      "http": 200,
+      "liveBytes": 67328,
+      "sourceBytes": 67328,
+      "liveSha256": "d8407cab6dd0ce36aea8bbc4913a8c50516f7a6efe1e9185df5823b81e1833d6",
+      "sourceSha256": "d8407cab6dd0ce36aea8bbc4913a8c50516f7a6efe1e9185df5823b81e1833d6",
+      "match": true
+    },
+    {
+      "path": "assets/media/altmobility-poster.jpg",
+      "url": "https://kenneth.masings.com/assets/media/altmobility-poster.jpg",
+      "http": 200,
+      "liveBytes": 40630,
+      "sourceBytes": 40630,
+      "liveSha256": "0bd104ee669a578addf6850c6254bc4360e7fc55612b461341c58c1afa1d324d",
+      "sourceSha256": "0bd104ee669a578addf6850c6254bc4360e7fc55612b461341c58c1afa1d324d",
+      "match": true
+    },
+    {
+      "path": "assets/media/altmobility.mp4",
+      "url": "https://kenneth.masings.com/assets/media/altmobility.mp4",
+      "http": 200,
+      "liveBytes": 194324,
+      "sourceBytes": 194324,
+      "liveSha256": "388505b7a338ab6e1dd89fd2ef2689fbc4e6c1690d57ee59c39b58267fb7f29b",
+      "sourceSha256": "388505b7a338ab6e1dd89fd2ef2689fbc4e6c1690d57ee59c39b58267fb7f29b",
+      "match": true
+    },
+    {
+      "path": "assets/media/hiraya-poster.jpg",
+      "url": "https://kenneth.masings.com/assets/media/hiraya-poster.jpg",
+      "http": 200,
+      "liveBytes": 38006,
+      "sourceBytes": 38006,
+      "liveSha256": "4890d1fe2ab38aec9841ecce81928e3e7af70ca61a6d84bb0be9f58531cfe9ed",
+      "sourceSha256": "4890d1fe2ab38aec9841ecce81928e3e7af70ca61a6d84bb0be9f58531cfe9ed",
+      "match": true
+    },
+    {
+      "path": "assets/media/hiraya.mp4",
+      "url": "https://kenneth.masings.com/assets/media/hiraya.mp4",
+      "http": 200,
+      "liveBytes": 168200,
+      "sourceBytes": 168200,
+      "liveSha256": "619e4f0e873041b7aa15099d04c990bc4f5365fb34ff3e1f14afae58a9922ace",
+      "sourceSha256": "619e4f0e873041b7aa15099d04c990bc4f5365fb34ff3e1f14afae58a9922ace",
+      "match": true
+    },
+    {
+      "path": "assets/media/hollow-hall-poster.jpg",
+      "url": "https://kenneth.masings.com/assets/media/hollow-hall-poster.jpg",
+      "http": 200,
+      "liveBytes": 42129,
+      "sourceBytes": 42129,
+      "liveSha256": "ad866b6275502b60f47c452465dc736f1eb8ac25422ad2a261424e59748229ab",
+      "sourceSha256": "ad866b6275502b60f47c452465dc736f1eb8ac25422ad2a261424e59748229ab",
+      "match": true
+    },
+    {
+      "path": "assets/media/hollow-hall.mp4",
+      "url": "https://kenneth.masings.com/assets/media/hollow-hall.mp4",
+      "http": 200,
+      "liveBytes": 355619,
+      "sourceBytes": 355619,
+      "liveSha256": "e4a2b91f662f16e7e3b5eb1481708345b66e3478fd8fcc115acad6022e3a847d",
+      "sourceSha256": "e4a2b91f662f16e7e3b5eb1481708345b66e3478fd8fcc115acad6022e3a847d",
+      "match": true
+    },
+    {
+      "path": "assets/media/kenneth-chibi-lying.png",
+      "url": "https://kenneth.masings.com/assets/media/kenneth-chibi-lying.png",
+      "http": 200,
+      "liveBytes": 2984,
+      "sourceBytes": 2984,
+      "liveSha256": "525832672d8cf7ccb74951625229fba55b617a68d67b81330fbcaa864af5954a",
+      "sourceSha256": "525832672d8cf7ccb74951625229fba55b617a68d67b81330fbcaa864af5954a",
+      "match": true
+    },
+    {
+      "path": "assets/media/kenneth-chibi.png",
+      "url": "https://kenneth.masings.com/assets/media/kenneth-chibi.png",
+      "http": 200,
+      "liveBytes": 3687,
+      "sourceBytes": 3687,
+      "liveSha256": "869e45cb22049baa1f631f697df4325ed2c5dcb35820be05bf853d467923ca7d",
+      "sourceSha256": "869e45cb22049baa1f631f697df4325ed2c5dcb35820be05bf853d467923ca7d",
+      "match": true
+    },
+    {
+      "path": "assets/media/kisetsu-spa-poster.jpg",
+      "url": "https://kenneth.masings.com/assets/media/kisetsu-spa-poster.jpg",
+      "http": 200,
+      "liveBytes": 73916,
+      "sourceBytes": 73916,
+      "liveSha256": "0f3e4f1dab5c04141465b20dbeb3a51719220159323ef6fe50b51e07f592ee42",
+      "sourceSha256": "0f3e4f1dab5c04141465b20dbeb3a51719220159323ef6fe50b51e07f592ee42",
+      "match": true
+    },
+    {
+      "path": "assets/media/kisetsu-spa.mp4",
+      "url": "https://kenneth.masings.com/assets/media/kisetsu-spa.mp4",
+      "http": 200,
+      "liveBytes": 130279,
+      "sourceBytes": 130279,
+      "liveSha256": "1d2afebead4de939c14edd86716c95398e1f8a676513ad7debee2f5f3847647b",
+      "sourceSha256": "1d2afebead4de939c14edd86716c95398e1f8a676513ad7debee2f5f3847647b",
+      "match": true
+    },
+    {
+      "path": "assets/media/og-image.jpg",
+      "url": "https://kenneth.masings.com/assets/media/og-image.jpg",
+      "http": 200,
+      "liveBytes": 152265,
+      "sourceBytes": 152265,
+      "liveSha256": "d55cba271a2e859b5caebd914a6142bc29e6f5b46e0535b757ec3980d8395196",
+      "sourceSha256": "d55cba271a2e859b5caebd914a6142bc29e6f5b46e0535b757ec3980d8395196",
+      "match": true
+    },
+    {
+      "path": "assets/media/staging-hub-poster.jpg",
+      "url": "https://kenneth.masings.com/assets/media/staging-hub-poster.jpg",
+      "http": 200,
+      "liveBytes": 44291,
+      "sourceBytes": 44291,
+      "liveSha256": "34a5fb891ec2014a86149136f4223b6ce0c5aaaa83faea80bcecf9df7ef0a80a",
+      "sourceSha256": "34a5fb891ec2014a86149136f4223b6ce0c5aaaa83faea80bcecf9df7ef0a80a",
+      "match": true
+    },
+    {
+      "path": "assets/media/staging-hub.mp4",
+      "url": "https://kenneth.masings.com/assets/media/staging-hub.mp4",
+      "http": 200,
+      "liveBytes": 127267,
+      "sourceBytes": 127267,
+      "liveSha256": "28c6103663103158d95f27a1fb14c61004a72e0247653ca6ba966391b54b7456",
+      "sourceSha256": "28c6103663103158d95f27a1fb14c61004a72e0247653ca6ba966391b54b7456",
+      "match": true
+    },
+    {
+      "path": "cv.pdf",
+      "url": "https://kenneth.masings.com/cv.pdf",
+      "http": 200,
+      "liveBytes": 10266,
+      "sourceBytes": 10266,
+      "liveSha256": "ac8a593bc5082b3628fbcb045e6fa2a57e85d125a5dfbbcfd435dbdf8d98adf3",
+      "sourceSha256": "ac8a593bc5082b3628fbcb045e6fa2a57e85d125a5dfbbcfd435dbdf8d98adf3",
+      "match": true
+    },
+    {
+      "path": "favicon.svg",
+      "url": "https://kenneth.masings.com/favicon.svg",
+      "http": 200,
+      "liveBytes": 318,
+      "sourceBytes": 318,
+      "liveSha256": "1957902acc3405baaced0912b64f74f95fee25bb4123c9d7b8f0e292671b1c49",
+      "sourceSha256": "1957902acc3405baaced0912b64f74f95fee25bb4123c9d7b8f0e292671b1c49",
+      "match": true
+    },
+    {
+      "path": "index.html",
+      "url": "https://kenneth.masings.com/",
+      "http": 200,
+      "liveBytes": 48404,
+      "sourceBytes": 48404,
+      "liveSha256": "417de070a1d10d507def59663e6402261577a4401f20f11e72a0cbb7da2757a2",
+      "sourceSha256": "417de070a1d10d507def59663e6402261577a4401f20f11e72a0cbb7da2757a2",
+      "match": true
+    }
+  ]
+}
