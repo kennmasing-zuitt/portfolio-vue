@@ -342,6 +342,185 @@ async function pressKey(page, name, { shift = false } = {}) {
     await sleep(120);
 }
 
+// ---------- visual parity (PVUE-14) ----------
+
+// Page side of the parity checks: plain data about the current viewport, no verdicts. The verdicts are the pure
+// helpers below, so they can be tested on fixtures and the same code judges the build and the live site.
+export const PARITY_COLLECT = `(() => {
+    const vw = innerWidth;
+    const vh = innerHeight;
+    const shown = (el) => {
+        const s = getComputedStyle(el);
+        const r = el.getBoundingClientRect();
+        return s.display !== "none" && s.visibility !== "hidden" && parseFloat(s.opacity) > 0 &&
+            r.width > 1 && r.height > 1 && !el.closest("[inert]");
+    };
+    const name = (el) => {
+        const cls = typeof el.className === "string" ? el.className.trim().split(/\\s+/).filter(Boolean).slice(0, 2) : [];
+        return el.tagName.toLowerCase() + (el.id ? "#" + el.id : "") + cls.map((c) => "." + c).join("");
+    };
+    const dialog = document.querySelector("dialog[open]");
+    const scope = dialog ?? document;
+    const text = [...scope.querySelectorAll("*")].filter((el) => {
+        if (!(el instanceof HTMLElement) || el === document.body || el === document.documentElement) return false;
+        if (!el.textContent.trim()) return false;
+        const s = getComputedStyle(el);
+        return (s.overflowX !== "visible" || s.overflowY !== "visible" || s.textOverflow === "ellipsis") && shown(el);
+    }).map((el) => {
+        const s = getComputedStyle(el);
+        const r = el.getBoundingClientRect();
+        return {
+            sel: name(el), text: el.textContent.trim().slice(0, 40),
+            overflowX: s.overflowX, overflowY: s.overflowY, textOverflow: s.textOverflow,
+            scrollWidth: el.scrollWidth, clientWidth: el.clientWidth,
+            scrollHeight: el.scrollHeight, clientHeight: el.clientHeight,
+            width: Math.round(r.width), height: Math.round(r.height),
+        };
+    });
+    const nodes = [...scope.querySelectorAll('a[href], button, input, select, textarea, summary, [tabindex]:not([tabindex="-1"])')]
+        .filter((el) => {
+            if (!shown(el)) return false;
+            const r = el.getBoundingClientRect();
+            return r.bottom > 0 && r.top < vh && r.right > 0 && r.left < vw;
+        });
+    const controls = nodes.map((el, id) => {
+        const r = el.getBoundingClientRect();
+        return {
+            id, sel: name(el) + (el.getAttribute("href") ? '[href="' + el.getAttribute("href") + '"]' : ""),
+            x: Math.round(r.x * 10) / 10, y: Math.round(r.y * 10) / 10,
+            w: Math.round(r.width * 10) / 10, h: Math.round(r.height * 10) / 10,
+            ancestors: nodes.flatMap((o, i) => (i !== id && o.contains(el) ? [i] : [])),
+        };
+    });
+    return { vw, vh, scrollY: Math.round(scrollY), overflow: document.documentElement.scrollWidth - vw, text, controls };
+})()`;
+
+// Text that is cut off: a box that hides its overflow while its content is wider or taller than the box.
+export function findClippedText(items) {
+    const hides = (v) => v === "hidden" || v === "clip";
+    const found = [];
+    for (const i of items) {
+        const x = hides(i.overflowX) && i.scrollWidth > i.clientWidth + 1;
+        const y = hides(i.overflowY) && i.scrollHeight > i.clientHeight + 1;
+        if (x || y) {
+            found.push({
+                sel: i.sel,
+                text: i.text,
+                reason: [
+                    x && `content ${i.scrollWidth}px wide in a ${i.clientWidth}px box`,
+                    y && `content ${i.scrollHeight}px tall in a ${i.clientHeight}px box`,
+                ]
+                    .filter(Boolean)
+                    .join("; "),
+            });
+        }
+    }
+    return found;
+}
+
+// Controls whose boxes intersect by more than `min` px both ways. A control inside another one (ancestor and
+// descendant, listed in `ancestors` by id) is not an overlap.
+export function findOverlaps(controls, { min = 2 } = {}) {
+    const found = [];
+    for (let i = 0; i < controls.length; i++) {
+        for (let j = i + 1; j < controls.length; j++) {
+            const a = controls[i];
+            const b = controls[j];
+            if (a.ancestors?.includes(b.id) || b.ancestors?.includes(a.id)) continue;
+            const w = Math.min(a.x + a.w, b.x + b.w) - Math.max(a.x, b.x);
+            const h = Math.min(a.y + a.h, b.y + b.h) - Math.max(a.y, b.y);
+            if (w > min && h > min) {
+                found.push({ a: a.sel, b: b.sel, width: Math.round(w), height: Math.round(h) });
+            }
+        }
+    }
+    return found;
+}
+
+// Short desktop viewports: all under the 850px-high rule in site.css.
+export const SHORT_VIEWPORTS = { 1024: 600, 1280: 700, 1600: 720 };
+// Mobile menu open: portrait, a short portrait and landscape.
+export const MENU_VIEWPORTS = [
+    [390, 844],
+    [390, 500],
+    [844, 390],
+];
+
+// Scrolls without smooth behaviour and waits two frames, so sticky and observed state has settled.
+const jump = (page, y) =>
+    page.run(`(async () => {
+        scrollTo({ top: ${y}, behavior: "instant" });
+        await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+        await new Promise((r) => setTimeout(r, 120));
+        return Math.round(scrollY);
+    })()`);
+
+const PAGE_TOPS = `(() => {
+    const tops = { top: 0 };
+    for (const id of ${JSON.stringify(ANCHORS)}) tops[id] = Math.round(document.getElementById(id).getBoundingClientRect().top + scrollY);
+    tops.bottom = document.documentElement.scrollHeight - innerHeight;
+    return tops;
+})()`;
+
+// Collects the facts at the top of every section and the page bottom of the current viewport.
+// `sweep` returns one row per scroll position; `merge` folds them into one verdict.
+export async function sweepParity(page) {
+    const tops = await page.run(PAGE_TOPS);
+    const rows = [];
+    for (const [at, y] of Object.entries(tops)) {
+        await jump(page, y);
+        const data = await page.run(PARITY_COLLECT);
+        rows.push({
+            at,
+            scrollY: data.scrollY,
+            overflow: data.overflow,
+            clipped: findClippedText(data.text),
+            overlaps: findOverlaps(data.controls),
+            controls: data.controls.length,
+        });
+    }
+    await jump(page, 0);
+    return rows;
+}
+
+const unique = (rows, pick) =>
+    [...new Set(rows.flatMap(pick).map((o) => JSON.stringify(o)))].map((s) => JSON.parse(s));
+
+// Mobile menu open at one viewport size: fits, scrolls to every link, body locked, close reachable.
+export async function measureMenuOpen(page) {
+    await page.run(`document.querySelector("#menu-toggle").click()`);
+    await page.until(`document.querySelector("#mobile-menu").open`, "the dialog to open");
+    await sleep(150);
+    const data = await page.run(PARITY_COLLECT);
+    const facts = await page.run(`(async () => {
+        const d = document.querySelector("#mobile-menu");
+        const dr = d.getBoundingClientRect();
+        const close = document.querySelector("#menu-close").getBoundingClientRect();
+        const links = [];
+        for (const a of d.querySelectorAll("a[href]")) {
+            a.scrollIntoView({ block: "nearest" });
+            await new Promise((r) => requestAnimationFrame(r));
+            const r = a.getBoundingClientRect();
+            const inside = r.top >= dr.top - 1 && r.bottom <= dr.bottom + 1 && r.left >= -1 && r.right <= innerWidth + 1;
+            links.push({ href: a.getAttribute("href"), inside });
+        }
+        d.scrollTop = 0;
+        return {
+            dialog: { x: dr.x, y: dr.y, w: dr.width, h: dr.height },
+            scrollHeight: d.scrollHeight, clientHeight: d.clientHeight, overflowY: getComputedStyle(d).overflowY,
+            bodyOverflow: getComputedStyle(document.body).overflow,
+            closeInView: close.top >= 0 && close.bottom <= innerHeight && close.left >= 0 && close.right <= innerWidth,
+            links,
+        };
+    })()`);
+    return {
+        ...facts,
+        overflow: data.overflow,
+        clipped: findClippedText(data.text),
+        overlaps: findOverlaps(data.controls),
+    };
+}
+
 // ---------- flows ----------
 
 const flows = {
@@ -2063,6 +2242,131 @@ const flows = {
             return { steps, files };
         },
     },
+    parity: {
+        about: "Visual parity (PVUE-14): no overflow, clipped text or overlapping controls at every section top and the page bottom; short desktop viewports (1024x600, 1280x700, 1600x720); mobile menu open (390x844, 390x500, 844x390).",
+        async run(page, { shot, width }) {
+            const steps = [];
+            const files = [];
+            const notes = [];
+            const short = (list) =>
+                JSON.stringify(list.slice(0, 4)) +
+                (list.length > 4 ? ` +${list.length - 4} more` : "");
+            const judge = (label, rows) => {
+                const clipped = unique(rows, (r) => r.clipped);
+                const overlaps = unique(rows, (r) => r.overlaps.map((o) => ({ at: r.at, ...o })));
+                steps.push(
+                    check(
+                        `${label}: no horizontal overflow at ${rows.length} scroll positions`,
+                        rows.every((r) => r.overflow <= 0),
+                        rows.map((r) => r.overflow).join(","),
+                    ),
+                    check(`${label}: no clipped text`, clipped.length === 0, short(clipped)),
+                    check(
+                        `${label}: no overlapping controls`,
+                        overlaps.length === 0,
+                        short(overlaps),
+                    ),
+                );
+            };
+            await go(page, "/");
+            judge(`P1 ${width}x${await page.run("innerHeight")}`, await sweepParity(page));
+            files.push(await shot("parity"));
+
+            const h = SHORT_VIEWPORTS[width];
+            if (h) {
+                await page.setWidth(width, h);
+                await go(page, "/");
+                const rows = await sweepParity(page);
+                judge(`P2 short ${width}x${h}`, rows);
+                // The rail is sticky and does not scroll: with the story at the top of the viewport, how far its
+                // lowest control is from the viewport bottom. A finding is reported in `notes`, not failed, because
+                // the live site has the same rail (docs/migration/visual-parity.md compares the two).
+                await jump(
+                    page,
+                    await page.run(
+                        `Math.round(document.getElementById("story").getBoundingClientRect().top + scrollY)`,
+                    ),
+                );
+                const rail = await page.run(`(() => {
+                    const items = [...document.querySelectorAll(".rail a, .rail button")].filter((el) => {
+                        const s = getComputedStyle(el);
+                        return s.visibility !== "hidden" && el.getBoundingClientRect().width > 1;
+                    });
+                    return { lowest: Math.round(Math.max(...items.map((el) => el.getBoundingClientRect().bottom))), vh: innerHeight };
+                })()`);
+                notes.push({
+                    view: `${width}x${h}`,
+                    rail: "lowest rail control bottom vs viewport height, story at top",
+                    lowest: rail.lowest,
+                    viewport: rail.vh,
+                    fits: rail.lowest <= rail.vh,
+                });
+                await jump(page, 0);
+                files.push(await shot(`parity-short-top-h${h}`));
+                await jump(
+                    page,
+                    await page.run("document.documentElement.scrollHeight - innerHeight"),
+                );
+                files.push(await shot(`parity-short-bottom-h${h}`));
+                await page.setWidth(width);
+            }
+
+            if (width < 1024) {
+                for (const [w, vh] of MENU_VIEWPORTS) {
+                    await page.setWidth(w, vh);
+                    await go(page, "/");
+                    const m = await measureMenuOpen(page);
+                    const label = `P3 menu open ${w}x${vh}`;
+                    const scrolls = m.scrollHeight > m.clientHeight;
+                    steps.push(
+                        check(
+                            `${label}: no horizontal overflow`,
+                            m.overflow <= 0,
+                            String(m.overflow),
+                        ),
+                        check(
+                            `${label}: dialog fills the viewport`,
+                            Math.abs(m.dialog.h - vh) <= 1 && Math.abs(m.dialog.w - w) <= 1,
+                            JSON.stringify(m.dialog),
+                        ),
+                        check(
+                            `${label}: content fits, or the dialog scrolls (${m.scrollHeight}/${m.clientHeight}, overflow-y ${m.overflowY})`,
+                            !scrolls || m.overflowY === "auto" || m.overflowY === "scroll",
+                        ),
+                        check(
+                            `${label}: every link reachable inside the dialog`,
+                            m.links.length > 0 && m.links.every((l) => l.inside),
+                            JSON.stringify(m.links.filter((l) => !l.inside)),
+                        ),
+                        check(
+                            `${label}: body scroll locked`,
+                            m.bodyOverflow === "hidden",
+                            m.bodyOverflow,
+                        ),
+                        check(`${label}: close button inside the viewport`, m.closeInView),
+                        check(
+                            `${label}: no clipped text`,
+                            m.clipped.length === 0,
+                            short(m.clipped),
+                        ),
+                        check(
+                            `${label}: no overlapping controls`,
+                            m.overlaps.length === 0,
+                            short(m.overlaps),
+                        ),
+                    );
+                    files.push(await shot(`parity-menu-open-${w}x${vh}`));
+                    await page.run(`document.querySelector("#menu-close").click()`);
+                    await page.until(
+                        `!document.querySelector("#mobile-menu").open`,
+                        "the dialog to close",
+                    );
+                }
+                await page.setWidth(width);
+            }
+            return { steps, files, notes };
+        },
+    },
     "unknown-url": {
         about: "Opens /does-not-exist and /about#work: replaced with / (known hash kept), shell still shown.",
         async run(page, { shot }) {
@@ -2233,7 +2537,7 @@ export default {
     },
 
     help: [
-        "flow --list                        list flows (shell, anchors, assets, layout, hero-story, work, how-toolbelt, nav, dialog-media, unknown-url)",
+        "flow --list                        list flows (shell, anchors, assets, layout, hero-story, work, how-toolbelt, nav, dialog-media, parity, unknown-url)",
         "flow <name> [--width 390,1440]     run a flow at each width; screenshots go to the evidence folder",
         "fit wide                           no horizontal overflow at 1440 and 1920, anchors present",
     ],
