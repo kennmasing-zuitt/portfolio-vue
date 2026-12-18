@@ -42,7 +42,7 @@ compared by eye with `screenshots/mobile-390x844-menu-open.png`: same content an
 production build. Everything matches except two expected differences:
 
 - `.rail` height (live 4403 to 5530, local 900): live's rail stretches to the full page; the Story, Work, How I work and
-  Toolbelt bodies arrive with PVUE-7 to PVUE-9.
+  Toolbelt bodies arrived with PVUE-7 to PVUE-9 (this measurement was taken before them).
 - First rail link color (live `rgb(20, 48, 79)`, local `rgb(79, 100, 120)`): live's script marks the first link
   `aria-current` on load. That is PVUE-11.
 

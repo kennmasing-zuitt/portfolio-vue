@@ -1,0 +1,101 @@
+{
+  "sourceCommit": "632236db4d7e55368797aa28e3fbf147753674a8",
+  "sections": {
+    "#how-i-work": {
+      "widths": {
+        "390": {
+          "renderedTextSame": true,
+          "charactersSame": true,
+          "outlineSame": true,
+          "linksSame": true,
+          "mediaSame": true,
+          "linkCount": 0,
+          "renderedTextLength": 568,
+          "characters": 859,
+          "outlineLength": 419
+        },
+        "768": {
+          "renderedTextSame": true,
+          "charactersSame": true,
+          "outlineSame": true,
+          "linksSame": true,
+          "mediaSame": true,
+          "linkCount": 0,
+          "renderedTextLength": 654,
+          "characters": 859,
+          "outlineLength": 419
+        },
+        "1024": {
+          "renderedTextSame": true,
+          "charactersSame": true,
+          "outlineSame": true,
+          "linksSame": true,
+          "mediaSame": true,
+          "linkCount": 0,
+          "renderedTextLength": 654,
+          "characters": 859,
+          "outlineLength": 419
+        },
+        "1440": {
+          "renderedTextSame": true,
+          "charactersSame": true,
+          "outlineSame": true,
+          "linksSame": true,
+          "mediaSame": true,
+          "linkCount": 0,
+          "renderedTextLength": 654,
+          "characters": 859,
+          "outlineLength": 419
+        }
+      }
+    },
+    "#toolbelt": {
+      "widths": {
+        "390": {
+          "renderedTextSame": true,
+          "charactersSame": true,
+          "outlineSame": true,
+          "linksSame": true,
+          "mediaSame": true,
+          "linkCount": 0,
+          "renderedTextLength": 254,
+          "characters": 219,
+          "outlineLength": 252
+        },
+        "768": {
+          "renderedTextSame": true,
+          "charactersSame": true,
+          "outlineSame": true,
+          "linksSame": true,
+          "mediaSame": true,
+          "linkCount": 0,
+          "renderedTextLength": 254,
+          "characters": 219,
+          "outlineLength": 252
+        },
+        "1024": {
+          "renderedTextSame": true,
+          "charactersSame": true,
+          "outlineSame": true,
+          "linksSame": true,
+          "mediaSame": true,
+          "linkCount": 0,
+          "renderedTextLength": 254,
+          "characters": 219,
+          "outlineLength": 252
+        },
+        "1440": {
+          "renderedTextSame": true,
+          "charactersSame": true,
+          "outlineSame": true,
+          "linksSame": true,
+          "mediaSame": true,
+          "linkCount": 0,
+          "renderedTextLength": 254,
+          "characters": 219,
+          "outlineLength": 252
+        }
+      }
+    }
+  }
+}
