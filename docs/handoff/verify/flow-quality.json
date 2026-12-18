@@ -1,0 +1,4592 @@
+{
+  "ok": true,
+  "flow": "quality",
+  "results": [
+    {
+      "width": 390,
+      "ok": true,
+      "steps": [
+        {
+          "check": "lang is \"en\"",
+          "ok": true,
+          "detail": "en"
+        },
+        {
+          "check": "title is \"Kenneth Masing: Full-Stack & AI Engineer\"",
+          "ok": true,
+          "detail": "Kenneth Masing: Full-Stack & AI Engineer"
+        },
+        {
+          "check": "description is \"Licensed architect turned full-stack and AI engineer. Business platforms, thoughtful interfaces and AI-agent workflows with human approval at every gate.\"",
+          "ok": true,
+          "detail": "Licensed architect turned full-stack and AI engineer. Business platforms, thoughtful interfaces and AI-agent workflows with human approval at every gate."
+        },
+        {
+          "check": "canonical is \"https://kenneth.masings.com/\"",
+          "ok": true,
+          "detail": "https://kenneth.masings.com/"
+        },
+        {
+          "check": "ogType is \"website\"",
+          "ok": true,
+          "detail": "website"
+        },
+        {
+          "check": "ogTitle is \"Kenneth Masing: Full-Stack & AI Engineer\"",
+          "ok": true,
+          "detail": "Kenneth Masing: Full-Stack & AI Engineer"
+        },
+        {
+          "check": "ogDescription is \"I drew buildings. Now I build software. Explore business platforms, interfaces and human-led AI workflows.\"",
+          "ok": true,
+          "detail": "I drew buildings. Now I build software. Explore business platforms, interfaces and human-led AI workflows."
+        },
+        {
+          "check": "ogUrl is \"https://kenneth.masings.com/\"",
+          "ok": true,
+          "detail": "https://kenneth.masings.com/"
+        },
+        {
+          "check": "ogImage is \"https://kenneth.masings.com/assets/media/og-image.jpg\"",
+          "ok": true,
+          "detail": "https://kenneth.masings.com/assets/media/og-image.jpg"
+        },
+        {
+          "check": "twitterCard is \"summary_large_image\"",
+          "ok": true,
+          "detail": "summary_large_image"
+        },
+        {
+          "check": "themeColor is \"#173B6C\"",
+          "ok": true,
+          "detail": "#173B6C"
+        },
+        {
+          "check": "icon is \"/favicon.svg\"",
+          "ok": true,
+          "detail": "/favicon.svg"
+        },
+        {
+          "check": "appleTouchIcon is \"/apple-touch-icon.png\"",
+          "ok": true,
+          "detail": "/apple-touch-icon.png"
+        },
+        {
+          "check": "every absolute URL in <head> is on kenneth.masings.com or the Google font services",
+          "ok": true,
+          "detail": "6 URLs"
+        },
+        {
+          "check": "canonical, og:url and og:image stay on https://kenneth.masings.com/",
+          "ok": true
+        },
+        {
+          "check": "og-image.jpg is 1200x630",
+          "ok": true,
+          "detail": "1200x630"
+        },
+        {
+          "check": "link[rel=icon] is /favicon.svg, image/svg+xml",
+          "ok": true,
+          "detail": "/favicon.svg image/svg+xml"
+        },
+        {
+          "check": "50 anchors match the live table (zone, href, target, rel, aria-label)",
+          "ok": true
+        },
+        {
+          "check": "20 external anchors open in a new tab with rel noopener",
+          "ok": true
+        },
+        {
+          "check": "every anchor has an accessible name",
+          "ok": true
+        },
+        {
+          "check": "7 in-page targets exist (main, top, story, work, how-i-work, toolbelt, contact)",
+          "ok": true
+        },
+        {
+          "check": "5 section-link clicks (mobile-dialog) keep the hash on /",
+          "ok": true,
+          "detail": "[]"
+        },
+        {
+          "check": "cv.pdf: 200, application/pdf, bytes and sha256 equal public/cv.pdf",
+          "ok": true,
+          "detail": "200 application/pdf 10266 bytes"
+        },
+        {
+          "check": "/favicon.svg is 200 image/svg+xml and /apple-touch-icon.png is 200 image/png",
+          "ok": true,
+          "detail": "image/svg+xml, image/png"
+        },
+        {
+          "check": "45 images: HTTP 200, image type, decoded when rendered",
+          "ok": true,
+          "detail": "[]"
+        },
+        {
+          "check": "5 videos: MP4 and poster HTTP 200, poster decoded",
+          "ok": true,
+          "detail": "[]"
+        },
+        {
+          "check": "first Tab stop is the skip link to #main",
+          "ok": true,
+          "detail": "a #main"
+        },
+        {
+          "check": "23 Tab stops reach every one of the 23 visible links and buttons, none on a hidden element",
+          "ok": true,
+          "detail": "[]"
+        },
+        {
+          "check": "23 Tab stops: each has a visible outline (style not none, width > 0)",
+          "ok": true,
+          "detail": "[]"
+        },
+        {
+          "check": "23 Tab stops: each has an accessible name",
+          "ok": true,
+          "detail": "[]"
+        },
+        {
+          "check": "Tab order follows DOM order",
+          "ok": true,
+          "detail": "[]"
+        },
+        {
+          "check": "focus on menu-button shows an outline (3px solid) and :focus-visible, in the viewport",
+          "ok": true,
+          "detail": "solid 3px rgb(127, 209, 192) inViewport=true"
+        },
+        {
+          "check": "focus on project-link shows an outline (3px solid) and :focus-visible, in the viewport",
+          "ok": true,
+          "detail": "solid 3px rgb(46, 76, 70) inViewport=true"
+        },
+        {
+          "check": "dialog is a native <dialog> opened with showModal (:modal), toggle has aria-label, aria-controls and aria-expanded",
+          "ok": true,
+          "detail": "{\"tag\":\"dialog\",\"role\":null,\"ariaModal\":null,\"ariaLabel\":null,\"labelledby\":null,\"toggleLabel\":\"Open navigation menu\",\"toggleControls\":\"mobile-menu\",\"toggleExpanded\":\"false\",\"navLabel\":\"Mobile navigation\"}"
+        },
+        {
+          "check": "focus moves into the dialog on open (close button)",
+          "ok": true,
+          "detail": "menu-close"
+        },
+        {
+          "check": "Tab wraps: 11 presses stay inside and end on the close button",
+          "ok": true,
+          "detail": "{\"inside\":true,\"active\":\"menu-close\"}"
+        },
+        {
+          "check": "Escape closes the dialog and focus returns to the toggle",
+          "ok": true,
+          "detail": "{\"active\":\"menu-toggle\",\"expanded\":\"false\"}"
+        },
+        {
+          "check": "headings: one h1, no skipped level (25 visible headings)",
+          "ok": true
+        },
+        {
+          "check": "6 sections each labelled by a heading (aria-labelledby)",
+          "ok": true,
+          "detail": "[]"
+        },
+        {
+          "check": "main#main exists and the skip link targets it",
+          "ok": true,
+          "detail": "#main"
+        },
+        {
+          "check": "45 images all carry an alt attribute",
+          "ok": true,
+          "detail": "[]"
+        },
+        {
+          "check": "1 informative images (assets/media) have non-empty alt",
+          "ok": true,
+          "detail": "[]"
+        },
+        {
+          "check": "reduce: 5 videos, none autoplay, none playing, no loaded source, posters set",
+          "ok": true,
+          "detail": "[]"
+        },
+        {
+          "check": "no preference: 1 of 5 videos playing, all autoplay with a source",
+          "ok": true,
+          "detail": "[[true,false,4],[true,true,4],[true,true,4],[true,true,4],[true,true,4]]"
+        },
+        {
+          "check": "no uncaught exception or console.error across load, scroll, dialog, every hash and unknown URLs",
+          "ok": true
+        },
+        {
+          "check": "767 requests: none failed or >= 400 on the preview origin",
+          "ok": true,
+          "detail": "[]"
+        },
+        {
+          "check": "request hosts: the preview origin and the Google font services only",
+          "ok": true,
+          "detail": "127.0.0.1:45229, fonts.googleapis.com, fonts.gstatic.com"
+        },
+        {
+          "check": "font service requests succeeded",
+          "ok": true,
+          "detail": "[]"
+        },
+        {
+          "check": "dist/ holds only index.html, assets/index-*.js|css and the 49 public files (52 files)",
+          "ok": true
+        },
+        {
+          "check": "dist/ has no starter text (bootstrap, vue-router, Count:, Add One, Hello Vue)",
+          "ok": true
+        }
+      ],
+      "files": [
+        ".verify/evidence/pvue-16/focus-menu-button-390.png",
+        ".verify/evidence/pvue-16/focus-project-link-390.png",
+        ".verify/evidence/pvue-16/dialog-open-390.png",
+        ".verify/evidence/pvue-16/reduced-motion-work-390.png"
+      ],
+      "data": {
+        "width": 390,
+        "meta": {
+          "head": {
+            "lang": "en",
+            "title": "Kenneth Masing: Full-Stack & AI Engineer",
+            "description": "Licensed architect turned full-stack and AI engineer. Business platforms, thoughtful interfaces and AI-agent workflows with human approval at every gate.",
+            "canonical": "https://kenneth.masings.com/",
+            "ogType": "website",
+            "ogTitle": "Kenneth Masing: Full-Stack & AI Engineer",
+            "ogDescription": "I drew buildings. Now I build software. Explore business platforms, interfaces and human-led AI workflows.",
+            "ogUrl": "https://kenneth.masings.com/",
+            "ogImage": "https://kenneth.masings.com/assets/media/og-image.jpg",
+            "twitterCard": "summary_large_image",
+            "themeColor": "#173B6C",
+            "icon": "/favicon.svg",
+            "iconType": "image/svg+xml",
+            "appleTouchIcon": "/apple-touch-icon.png",
+            "headUrls": [
+              "https://kenneth.masings.com/",
+              "https://kenneth.masings.com/",
+              "https://kenneth.masings.com/assets/media/og-image.jpg",
+              "https://fonts.googleapis.com",
+              "https://fonts.gstatic.com",
+              "https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:wght@400;600;700&family=JetBrains+Mono:wght@400&family=Silkscreen&display=swap"
+            ],
+            "metaNames": [
+              "viewport",
+              "theme-color",
+              "description",
+              "og:type",
+              "og:title",
+              "og:description",
+              "og:url",
+              "og:image",
+              "twitter:card"
+            ]
+          },
+          "ogImage": {
+            "url": "/assets/media/og-image.jpg",
+            "status": 200,
+            "type": "image/jpeg",
+            "bytes": 152265,
+            "sha256": "d55cba271a2e859b5caebd914a6142bc29e6f5b46e0535b757ec3980d8395196",
+            "size": [
+              1200,
+              630
+            ]
+          },
+          "checks": [
+            {
+              "check": "lang is \"en\"",
+              "ok": true,
+              "detail": "en"
+            },
+            {
+              "check": "title is \"Kenneth Masing: Full-Stack & AI Engineer\"",
+              "ok": true,
+              "detail": "Kenneth Masing: Full-Stack & AI Engineer"
+            },
+            {
+              "check": "description is \"Licensed architect turned full-stack and AI engineer. Business platforms, thoughtful interfaces and AI-agent workflows with human approval at every gate.\"",
+              "ok": true,
+              "detail": "Licensed architect turned full-stack and AI engineer. Business platforms, thoughtful interfaces and AI-agent workflows with human approval at every gate."
+            },
+            {
+              "check": "canonical is \"https://kenneth.masings.com/\"",
+              "ok": true,
+              "detail": "https://kenneth.masings.com/"
+            },
+            {
+              "check": "ogType is \"website\"",
+              "ok": true,
+              "detail": "website"
+            },
+            {
+              "check": "ogTitle is \"Kenneth Masing: Full-Stack & AI Engineer\"",
+              "ok": true,
+              "detail": "Kenneth Masing: Full-Stack & AI Engineer"
+            },
+            {
+              "check": "ogDescription is \"I drew buildings. Now I build software. Explore business platforms, interfaces and human-led AI workflows.\"",
+              "ok": true,
+              "detail": "I drew buildings. Now I build software. Explore business platforms, interfaces and human-led AI workflows."
+            },
+            {
+              "check": "ogUrl is \"https://kenneth.masings.com/\"",
+              "ok": true,
+              "detail": "https://kenneth.masings.com/"
+            },
+            {
+              "check": "ogImage is \"https://kenneth.masings.com/assets/media/og-image.jpg\"",
+              "ok": true,
+              "detail": "https://kenneth.masings.com/assets/media/og-image.jpg"
+            },
+            {
+              "check": "twitterCard is \"summary_large_image\"",
+              "ok": true,
+              "detail": "summary_large_image"
+            },
+            {
+              "check": "themeColor is \"#173B6C\"",
+              "ok": true,
+              "detail": "#173B6C"
+            },
+            {
+              "check": "icon is \"/favicon.svg\"",
+              "ok": true,
+              "detail": "/favicon.svg"
+            },
+            {
+              "check": "appleTouchIcon is \"/apple-touch-icon.png\"",
+              "ok": true,
+              "detail": "/apple-touch-icon.png"
+            },
+            {
+              "check": "every absolute URL in <head> is on kenneth.masings.com or the Google font services",
+              "ok": true,
+              "detail": "6 URLs"
+            },
+            {
+              "check": "canonical, og:url and og:image stay on https://kenneth.masings.com/",
+              "ok": true
+            },
+            {
+              "check": "og-image.jpg is 1200x630",
+              "ok": true,
+              "detail": "1200x630"
+            },
+            {
+              "check": "link[rel=icon] is /favicon.svg, image/svg+xml",
+              "ok": true,
+              "detail": "/favicon.svg image/svg+xml"
+            }
+          ]
+        },
+        "links": {
+          "anchors": [
+            {
+              "zone": "other",
+              "href": "#main",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "Skip to content",
+              "visible": true
+            },
+            {
+              "zone": "mobile-header",
+              "href": "#top",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "Kenneth Masing",
+              "visible": true
+            },
+            {
+              "zone": "mobile-dialog",
+              "href": "#story",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "01Story",
+              "visible": false
+            },
+            {
+              "zone": "mobile-dialog",
+              "href": "#work",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "02Work",
+              "visible": false
+            },
+            {
+              "zone": "mobile-dialog",
+              "href": "#how-i-work",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "03How I work",
+              "visible": false
+            },
+            {
+              "zone": "mobile-dialog",
+              "href": "#toolbelt",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "04Toolbelt",
+              "visible": false
+            },
+            {
+              "zone": "mobile-dialog",
+              "href": "#contact",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "05Contact",
+              "visible": false
+            },
+            {
+              "zone": "mobile-dialog",
+              "href": "#contact",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "Let's build",
+              "visible": false
+            },
+            {
+              "zone": "mobile-dialog",
+              "href": "cv.pdf",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": null,
+              "name": "Download CV (PDF)",
+              "visible": false
+            },
+            {
+              "zone": "mobile-dialog",
+              "href": "https://github.com/kennmasing-zuitt",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": null,
+              "name": "GitHub",
+              "visible": false
+            },
+            {
+              "zone": "mobile-dialog",
+              "href": "https://www.linkedin.com/in/kennmasing",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": null,
+              "name": "LinkedIn",
+              "visible": false
+            },
+            {
+              "zone": "mobile-dialog",
+              "href": "mailto:kennethmasing@gmail.com",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "Email",
+              "visible": false
+            },
+            {
+              "zone": "hero",
+              "href": "#top",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "Kenneth Masing",
+              "visible": false
+            },
+            {
+              "zone": "hero",
+              "href": "#story",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "Story",
+              "visible": false
+            },
+            {
+              "zone": "hero",
+              "href": "#work",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "Work",
+              "visible": false
+            },
+            {
+              "zone": "hero",
+              "href": "#how-i-work",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "How I work",
+              "visible": false
+            },
+            {
+              "zone": "hero",
+              "href": "#toolbelt",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "Toolbelt",
+              "visible": false
+            },
+            {
+              "zone": "hero",
+              "href": "#contact",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "Contact",
+              "visible": false
+            },
+            {
+              "zone": "hero",
+              "href": "cv.pdf",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": null,
+              "name": "Resume",
+              "visible": false
+            },
+            {
+              "zone": "hero",
+              "href": "cv.pdf",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": null,
+              "name": "Resume",
+              "visible": true
+            },
+            {
+              "zone": "rail",
+              "href": "#top",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "KennethMarvinMasing",
+              "visible": false
+            },
+            {
+              "zone": "rail",
+              "href": "#story",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "01Story",
+              "visible": false
+            },
+            {
+              "zone": "rail",
+              "href": "#work",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "02Work",
+              "visible": false
+            },
+            {
+              "zone": "rail",
+              "href": "#how-i-work",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "03How I work",
+              "visible": false
+            },
+            {
+              "zone": "rail",
+              "href": "#toolbelt",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "04Toolbelt",
+              "visible": false
+            },
+            {
+              "zone": "rail",
+              "href": "#contact",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "05Contact",
+              "visible": false
+            },
+            {
+              "zone": "rail",
+              "href": "#contact",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "Let's build",
+              "visible": false
+            },
+            {
+              "zone": "rail",
+              "href": "cv.pdf",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": null,
+              "name": "Download CV (PDF)",
+              "visible": false
+            },
+            {
+              "zone": "rail",
+              "href": "https://github.com/kennmasing-zuitt",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": null,
+              "name": "GitHub",
+              "visible": false
+            },
+            {
+              "zone": "rail",
+              "href": "https://www.linkedin.com/in/kennmasing",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": null,
+              "name": "LinkedIn",
+              "visible": false
+            },
+            {
+              "zone": "rail",
+              "href": "mailto:kennethmasing@gmail.com",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "Email",
+              "visible": false
+            },
+            {
+              "zone": "main",
+              "href": "https://staging-hub.masings.com/",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": "Inspect demo (login on request): Masing's Business Platform",
+              "name": "Inspect demo (login on request): Masing's Business Platform",
+              "visible": true
+            },
+            {
+              "zone": "main",
+              "href": "assets/media/agentic-loop-diagram-full.png",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": "Full diagram: Agentic Loop",
+              "name": "Full diagram: Agentic Loop",
+              "visible": true
+            },
+            {
+              "zone": "main",
+              "href": "https://www.figma.com/design/Slqy7eXUPG4SayBfH5s7z7",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": "Figma design: Hollow Hall",
+              "name": "Figma design: Hollow Hall",
+              "visible": true
+            },
+            {
+              "zone": "main",
+              "href": "https://hollowhall.masings.com/",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": "Inspect demo: Hollow Hall",
+              "name": "Inspect demo: Hollow Hall",
+              "visible": true
+            },
+            {
+              "zone": "main",
+              "href": "https://github.com/kennmasing-zuitt/hollow-hall-client",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": "Client source code: Hollow Hall",
+              "name": "Client source code: Hollow Hall",
+              "visible": true
+            },
+            {
+              "zone": "main",
+              "href": "https://github.com/kennmasing-zuitt/event-booking-system-server",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": "Server source code: Hollow Hall",
+              "name": "Server source code: Hollow Hall",
+              "visible": true
+            },
+            {
+              "zone": "main",
+              "href": "https://kisetsuspa.masings.com/",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": "Inspect demo: Kisetsu Spa",
+              "name": "Inspect demo: Kisetsu Spa",
+              "visible": true
+            },
+            {
+              "zone": "main",
+              "href": "https://github.com/kennmasing-zuitt/kisetsuspa-web",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": "Source code: Kisetsu Spa",
+              "name": "Source code: Kisetsu Spa",
+              "visible": true
+            },
+            {
+              "zone": "main",
+              "href": "https://www.figma.com/design/rdM885pLqrH995q4N2ArD2",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": "Figma design: Hiraya",
+              "name": "Figma design: Hiraya",
+              "visible": true
+            },
+            {
+              "zone": "main",
+              "href": "https://airline-booking-system.masings.com/",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": "Inspect demo: Hiraya",
+              "name": "Inspect demo: Hiraya",
+              "visible": true
+            },
+            {
+              "zone": "main",
+              "href": "https://github.com/kennmasing-zuitt/airline-booking-system",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": "Source code: Hiraya",
+              "name": "Source code: Hiraya",
+              "visible": true
+            },
+            {
+              "zone": "main",
+              "href": "https://altmobility.masings.com/",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": "Inspect demo: AltMobility",
+              "name": "Inspect demo: AltMobility",
+              "visible": true
+            },
+            {
+              "zone": "main",
+              "href": "https://github.com/kennmasing-zuitt/b40-capstone1-revamp",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": "Source code: AltMobility",
+              "name": "Source code: AltMobility",
+              "visible": true
+            },
+            {
+              "zone": "footer",
+              "href": "mailto:kennethmasing@gmail.com",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "Email me",
+              "visible": true
+            },
+            {
+              "zone": "footer",
+              "href": "https://github.com/kennmasing-zuitt",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": null,
+              "name": "GitHub",
+              "visible": true
+            },
+            {
+              "zone": "footer",
+              "href": "https://www.linkedin.com/in/kennmasing",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": null,
+              "name": "LinkedIn",
+              "visible": true
+            },
+            {
+              "zone": "footer",
+              "href": "cv.pdf",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": null,
+              "name": "CV (PDF)",
+              "visible": true
+            },
+            {
+              "zone": "footer",
+              "href": "https://www.figma.com/design/vBz92oszjc6LmBYQ8lDVmv",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": "Figma design file (opens in a new tab)",
+              "name": "Figma design file (opens in a new tab)",
+              "visible": true
+            },
+            {
+              "zone": "footer",
+              "href": "https://github.com/kennmasing-zuitt/portfolio-revamp",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": "Portfolio source on GitHub (opens in a new tab)",
+              "name": "Portfolio source on GitHub (opens in a new tab)",
+              "visible": true
+            }
+          ],
+          "clicks": [
+            {
+              "zone": "mobile-dialog",
+              "id": "story",
+              "hash": "#story",
+              "path": "/",
+              "target": true
+            },
+            {
+              "zone": "mobile-dialog",
+              "id": "work",
+              "hash": "#work",
+              "path": "/",
+              "target": true
+            },
+            {
+              "zone": "mobile-dialog",
+              "id": "how-i-work",
+              "hash": "#how-i-work",
+              "path": "/",
+              "target": true
+            },
+            {
+              "zone": "mobile-dialog",
+              "id": "toolbelt",
+              "hash": "#toolbelt",
+              "path": "/",
+              "target": true
+            },
+            {
+              "zone": "mobile-dialog",
+              "id": "contact",
+              "hash": "#contact",
+              "path": "/",
+              "target": true
+            }
+          ],
+          "differences": [],
+          "files": {
+            "cv": {
+              "url": "cv.pdf",
+              "status": 200,
+              "type": "application/pdf",
+              "bytes": 10266,
+              "sha256": "ac8a593bc5082b3628fbcb045e6fa2a57e85d125a5dfbbcfd435dbdf8d98adf3"
+            },
+            "favicon": {
+              "url": "/favicon.svg",
+              "status": 200,
+              "type": "image/svg+xml",
+              "bytes": 318,
+              "sha256": "1957902acc3405baaced0912b64f74f95fee25bb4123c9d7b8f0e292671b1c49"
+            },
+            "appleTouchIcon": {
+              "url": "/apple-touch-icon.png",
+              "status": 200,
+              "type": "image/png",
+              "bytes": 2557,
+              "sha256": "f9e9e034cf63ad3fb919d428329600203b9139c9716b2c030bb751d09c8bf0e8"
+            },
+            "ogImage": {
+              "url": "/assets/media/og-image.jpg",
+              "status": 200,
+              "type": "image/jpeg",
+              "bytes": 152265,
+              "sha256": "d55cba271a2e859b5caebd914a6142bc29e6f5b46e0535b757ec3980d8395196",
+              "size": [
+                1200,
+                630
+              ]
+            }
+          },
+          "media": {
+            "images": [
+              {
+                "src": "assets/icons/si-github.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": false,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 839
+              },
+              {
+                "src": "assets/icons/si-linkedin.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": false,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 541
+              },
+              {
+                "src": "assets/icons/lucide-mail.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": false,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 292
+              },
+              {
+                "src": "assets/icons/si-github.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": false,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 839
+              },
+              {
+                "src": "assets/icons/si-linkedin.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": false,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 541
+              },
+              {
+                "src": "assets/icons/lucide-mail.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": false,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 292
+              },
+              {
+                "src": "assets/icons/ms-open-in-new.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 255
+              },
+              {
+                "src": "assets/media/agentic-loop-diagram.webp",
+                "alt": "Agentic Loop multi-agent architecture diagram",
+                "width": 1600,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/webp",
+                "bytes": 67328
+              },
+              {
+                "src": "assets/icons/ms-open-in-new.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 255
+              },
+              {
+                "src": "assets/icons/figma.svg",
+                "alt": "",
+                "width": 11,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 580
+              },
+              {
+                "src": "assets/icons/ms-open-in-new.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 255
+              },
+              {
+                "src": "assets/icons/ms-code.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 207
+              },
+              {
+                "src": "assets/icons/ms-dns.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 487
+              },
+              {
+                "src": "assets/icons/ms-open-in-new.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 255
+              },
+              {
+                "src": "assets/icons/ms-code.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 207
+              },
+              {
+                "src": "assets/icons/figma.svg",
+                "alt": "",
+                "width": 11,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 580
+              },
+              {
+                "src": "assets/icons/ms-open-in-new.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 255
+              },
+              {
+                "src": "assets/icons/ms-code.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 207
+              },
+              {
+                "src": "assets/icons/ms-open-in-new.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 255
+              },
+              {
+                "src": "assets/icons/ms-code.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 207
+              },
+              {
+                "src": "assets/icons/nextjs-icon.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 879
+              },
+              {
+                "src": "assets/icons/react.svg",
+                "alt": "",
+                "width": 18,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 3695
+              },
+              {
+                "src": "assets/icons/vue.svg",
+                "alt": "",
+                "width": 19,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 326
+              },
+              {
+                "src": "assets/icons/typescript-icon.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 1143
+              },
+              {
+                "src": "assets/icons/tailwindcss-icon.svg",
+                "alt": "",
+                "width": 27,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 778
+              },
+              {
+                "src": "assets/icons/figma.svg",
+                "alt": "",
+                "width": 11,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 580
+              },
+              {
+                "src": "assets/icons/nodejs-icon.svg",
+                "alt": "",
+                "width": 14,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 1577
+              },
+              {
+                "src": "assets/icons/express.svg",
+                "alt": "",
+                "width": 55,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 3624
+              },
+              {
+                "src": "assets/icons/graphql.svg",
+                "alt": "",
+                "width": 14,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 1651
+              },
+              {
+                "src": "assets/icons/ms-api.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 349
+              },
+              {
+                "src": "assets/icons/mongodb-icon.svg",
+                "alt": "",
+                "width": 8,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 569
+              },
+              {
+                "src": "assets/icons/postgresql.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 6739
+              },
+              {
+                "src": "assets/icons/digital-ocean.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 636
+              },
+              {
+                "src": "assets/icons/google-cloud.svg",
+                "alt": "",
+                "width": 20,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 1069
+              },
+              {
+                "src": "assets/icons/terraform-icon.svg",
+                "alt": "",
+                "width": 14,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 334
+              },
+              {
+                "src": "assets/icons/docker-icon.svg",
+                "alt": "",
+                "width": 22,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 797
+              },
+              {
+                "src": "assets/icons/nginx.svg",
+                "alt": "",
+                "width": 14,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 814
+              },
+              {
+                "src": "assets/icons/github-actions.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 3087
+              },
+              {
+                "src": "assets/icons/python.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 1316
+              },
+              {
+                "src": "assets/icons/si-langgraph.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 220
+              },
+              {
+                "src": "assets/icons/claude-icon.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 2031
+              },
+              {
+                "src": "assets/icons/openai-icon.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 1589
+              },
+              {
+                "src": "assets/icons/slack-icon.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 1252
+              },
+              {
+                "src": "assets/icons/jira.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 1017
+              },
+              {
+                "src": "assets/icons/figma.svg",
+                "alt": "",
+                "width": 11,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 580
+              }
+            ],
+            "videos": [
+              {
+                "src": "/assets/media/staging-hub.mp4",
+                "poster": "assets/media/staging-hub-poster.jpg",
+                "posterWidth": 560,
+                "videoWidth": 560,
+                "readyState": 4,
+                "video": {
+                  "status": 200,
+                  "type": "video/mp4"
+                },
+                "posterFetch": {
+                  "status": 200,
+                  "type": "image/jpeg"
+                }
+              },
+              {
+                "src": "/assets/media/hollow-hall.mp4",
+                "poster": "assets/media/hollow-hall-poster.jpg",
+                "posterWidth": 560,
+                "videoWidth": 560,
+                "readyState": 4,
+                "video": {
+                  "status": 200,
+                  "type": "video/mp4"
+                },
+                "posterFetch": {
+                  "status": 200,
+                  "type": "image/jpeg"
+                }
+              },
+              {
+                "src": "/assets/media/kisetsu-spa.mp4",
+                "poster": "assets/media/kisetsu-spa-poster.jpg",
+                "posterWidth": 560,
+                "videoWidth": 560,
+                "readyState": 4,
+                "video": {
+                  "status": 200,
+                  "type": "video/mp4"
+                },
+                "posterFetch": {
+                  "status": 200,
+                  "type": "image/jpeg"
+                }
+              },
+              {
+                "src": "/assets/media/hiraya.mp4",
+                "poster": "assets/media/hiraya-poster.jpg",
+                "posterWidth": 560,
+                "videoWidth": 560,
+                "readyState": 4,
+                "video": {
+                  "status": 200,
+                  "type": "video/mp4"
+                },
+                "posterFetch": {
+                  "status": 200,
+                  "type": "image/jpeg"
+                }
+              },
+              {
+                "src": "/assets/media/altmobility.mp4",
+                "poster": "assets/media/altmobility-poster.jpg",
+                "posterWidth": 560,
+                "videoWidth": 560,
+                "readyState": 4,
+                "video": {
+                  "status": 200,
+                  "type": "video/mp4"
+                },
+                "posterFetch": {
+                  "status": 200,
+                  "type": "image/jpeg"
+                }
+              }
+            ]
+          }
+        },
+        "a11y": {
+          "keyboard": [
+            {
+              "stop": 1,
+              "tag": "a",
+              "id": null,
+              "href": "#main",
+              "name": "Skip to content",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 0,
+              "body": false
+            },
+            {
+              "stop": 2,
+              "tag": "a",
+              "id": null,
+              "href": "#top",
+              "name": "Kenneth Masing",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(127, 209, 192)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 1,
+              "body": false
+            },
+            {
+              "stop": 3,
+              "tag": "button",
+              "id": "menu-toggle",
+              "href": null,
+              "name": "Open navigation menu",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(127, 209, 192)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 2,
+              "body": false
+            },
+            {
+              "stop": 4,
+              "tag": "a",
+              "id": null,
+              "href": "cv.pdf",
+              "name": "Resume",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(127, 209, 192)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 21,
+              "body": false
+            },
+            {
+              "stop": 5,
+              "tag": "a",
+              "id": null,
+              "href": "https://staging-hub.masings.com/",
+              "name": "Inspect demo (login on request): Masing's Business Platform",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": false,
+              "domIndex": 33,
+              "body": false
+            },
+            {
+              "stop": 6,
+              "tag": "a",
+              "id": null,
+              "href": "assets/media/agentic-loop-diagram-full.png",
+              "name": "Full diagram: Agentic Loop",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": false,
+              "domIndex": 34,
+              "body": false
+            },
+            {
+              "stop": 7,
+              "tag": "a",
+              "id": null,
+              "href": "https://www.figma.com/design/Slqy7eXUPG4SayBfH5s7z7",
+              "name": "Figma design: Hollow Hall",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": false,
+              "domIndex": 35,
+              "body": false
+            },
+            {
+              "stop": 8,
+              "tag": "a",
+              "id": null,
+              "href": "https://hollowhall.masings.com/",
+              "name": "Inspect demo: Hollow Hall",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": false,
+              "domIndex": 36,
+              "body": false
+            },
+            {
+              "stop": 9,
+              "tag": "a",
+              "id": null,
+              "href": "https://github.com/kennmasing-zuitt/hollow-hall-client",
+              "name": "Client source code: Hollow Hall",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": false,
+              "domIndex": 37,
+              "body": false
+            },
+            {
+              "stop": 10,
+              "tag": "a",
+              "id": null,
+              "href": "https://github.com/kennmasing-zuitt/event-booking-system-server",
+              "name": "Server source code: Hollow Hall",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 38,
+              "body": false
+            },
+            {
+              "stop": 11,
+              "tag": "a",
+              "id": null,
+              "href": "https://kisetsuspa.masings.com/",
+              "name": "Inspect demo: Kisetsu Spa",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": false,
+              "domIndex": 39,
+              "body": false
+            },
+            {
+              "stop": 12,
+              "tag": "a",
+              "id": null,
+              "href": "https://github.com/kennmasing-zuitt/kisetsuspa-web",
+              "name": "Source code: Kisetsu Spa",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 40,
+              "body": false
+            },
+            {
+              "stop": 13,
+              "tag": "a",
+              "id": null,
+              "href": "https://www.figma.com/design/rdM885pLqrH995q4N2ArD2",
+              "name": "Figma design: Hiraya",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 41,
+              "body": false
+            },
+            {
+              "stop": 14,
+              "tag": "a",
+              "id": null,
+              "href": "https://airline-booking-system.masings.com/",
+              "name": "Inspect demo: Hiraya",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 42,
+              "body": false
+            },
+            {
+              "stop": 15,
+              "tag": "a",
+              "id": null,
+              "href": "https://github.com/kennmasing-zuitt/airline-booking-system",
+              "name": "Source code: Hiraya",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 43,
+              "body": false
+            },
+            {
+              "stop": 16,
+              "tag": "a",
+              "id": null,
+              "href": "https://altmobility.masings.com/",
+              "name": "Inspect demo: AltMobility",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 44,
+              "body": false
+            },
+            {
+              "stop": 17,
+              "tag": "a",
+              "id": null,
+              "href": "https://github.com/kennmasing-zuitt/b40-capstone1-revamp",
+              "name": "Source code: AltMobility",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 45,
+              "body": false
+            },
+            {
+              "stop": 18,
+              "tag": "a",
+              "id": null,
+              "href": "mailto:kennethmasing@gmail.com",
+              "name": "Email me",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(127, 209, 192)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": false,
+              "domIndex": 46,
+              "body": false
+            },
+            {
+              "stop": 19,
+              "tag": "a",
+              "id": null,
+              "href": "https://github.com/kennmasing-zuitt",
+              "name": "GitHub",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(127, 209, 192)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": false,
+              "domIndex": 47,
+              "body": false
+            },
+            {
+              "stop": 20,
+              "tag": "a",
+              "id": null,
+              "href": "https://www.linkedin.com/in/kennmasing",
+              "name": "LinkedIn",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(127, 209, 192)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": false,
+              "domIndex": 48,
+              "body": false
+            },
+            {
+              "stop": 21,
+              "tag": "a",
+              "id": null,
+              "href": "cv.pdf",
+              "name": "CV (PDF)",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(127, 209, 192)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": false,
+              "domIndex": 49,
+              "body": false
+            },
+            {
+              "stop": 22,
+              "tag": "a",
+              "id": null,
+              "href": "https://www.figma.com/design/vBz92oszjc6LmBYQ8lDVmv",
+              "name": "Figma design file (opens in a new tab)",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(127, 209, 192)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": false,
+              "domIndex": 50,
+              "body": false
+            },
+            {
+              "stop": 23,
+              "tag": "a",
+              "id": null,
+              "href": "https://github.com/kennmasing-zuitt/portfolio-revamp",
+              "name": "Portfolio source on GitHub (opens in a new tab)",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(127, 209, 192)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": false,
+              "domIndex": 51,
+              "body": false
+            }
+          ],
+          "focusShots": [
+            {
+              "label": "menu-button",
+              "selector": "#menu-toggle",
+              "focusVisible": true,
+              "file": ".verify/evidence/pvue-16/focus-menu-button-390.png",
+              "tag": "button",
+              "id": "menu-toggle",
+              "href": null,
+              "name": "Open navigation menu",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(127, 209, 192)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 2,
+              "body": false
+            },
+            {
+              "label": "project-link",
+              "selector": "#work a[target=\"_blank\"]",
+              "focusVisible": true,
+              "file": ".verify/evidence/pvue-16/focus-project-link-390.png",
+              "tag": "a",
+              "id": null,
+              "href": "https://staging-hub.masings.com/",
+              "name": "Inspect demo (login on request): Masing's Business Platform",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 33,
+              "body": false
+            }
+          ],
+          "dialog": {
+            "attrs": {
+              "tag": "dialog",
+              "role": null,
+              "ariaModal": null,
+              "ariaLabel": null,
+              "labelledby": null,
+              "toggleLabel": "Open navigation menu",
+              "toggleControls": "mobile-menu",
+              "toggleExpanded": "false",
+              "navLabel": "Mobile navigation"
+            },
+            "opened": {
+              "modal": true,
+              "inside": true,
+              "active": "menu-close",
+              "expanded": "true",
+              "focusable": 11
+            },
+            "wrap": [
+              {
+                "inside": true,
+                "active": "#story"
+              },
+              {
+                "inside": true,
+                "active": "#work"
+              },
+              {
+                "inside": true,
+                "active": "#how-i-work"
+              },
+              {
+                "inside": true,
+                "active": "#toolbelt"
+              },
+              {
+                "inside": true,
+                "active": "#contact"
+              },
+              {
+                "inside": true,
+                "active": "#contact"
+              },
+              {
+                "inside": true,
+                "active": "cv.pdf"
+              },
+              {
+                "inside": true,
+                "active": "https://github.com/kennmasing-zuitt"
+              },
+              {
+                "inside": true,
+                "active": "https://www.linkedin.com/in/kennmasing"
+              },
+              {
+                "inside": true,
+                "active": "mailto:kennethmasing@gmail.com"
+              },
+              {
+                "inside": true,
+                "active": "menu-close"
+              }
+            ],
+            "closed": {
+              "active": "menu-toggle",
+              "expanded": "false"
+            },
+            "accessibleName": null
+          },
+          "headings": [
+            {
+              "level": 1,
+              "text": "I drewbuildings.",
+              "id": "hero-heading"
+            },
+            {
+              "level": 2,
+              "text": "Story",
+              "id": "story-heading"
+            },
+            {
+              "level": 3,
+              "text": "BS Architecture, UST",
+              "id": null
+            },
+            {
+              "level": 3,
+              "text": "Licensed architect",
+              "id": null
+            },
+            {
+              "level": 3,
+              "text": "Zuitt bootcamp",
+              "id": null
+            },
+            {
+              "level": 3,
+              "text": "Theoria Medical",
+              "id": null
+            },
+            {
+              "level": 3,
+              "text": "Masing’s + Agentic Loop",
+              "id": null
+            },
+            {
+              "level": 3,
+              "text": "Theoria Medical",
+              "id": "experience-theoria"
+            },
+            {
+              "level": 4,
+              "text": "Led",
+              "id": null
+            },
+            {
+              "level": 4,
+              "text": "Shipped",
+              "id": null
+            },
+            {
+              "level": 4,
+              "text": "Ran",
+              "id": null
+            },
+            {
+              "level": 2,
+              "text": "Selected work",
+              "id": "work-heading"
+            },
+            {
+              "level": 3,
+              "text": "Masing's Business Platform",
+              "id": null
+            },
+            {
+              "level": 3,
+              "text": "Agentic Loop",
+              "id": null
+            },
+            {
+              "level": 3,
+              "text": "Hollow Hall",
+              "id": null
+            },
+            {
+              "level": 3,
+              "text": "Kisetsu Spa",
+              "id": null
+            },
+            {
+              "level": 3,
+              "text": "Hiraya",
+              "id": null
+            },
+            {
+              "level": 3,
+              "text": "AltMobility",
+              "id": null
+            },
+            {
+              "level": 2,
+              "text": "AI does the legwork.",
+              "id": "how-heading"
+            },
+            {
+              "level": 2,
+              "text": "Toolbelt",
+              "id": "toolbelt-heading"
+            },
+            {
+              "level": 3,
+              "text": "Frontend",
+              "id": null
+            },
+            {
+              "level": 3,
+              "text": "Backend & Data",
+              "id": null
+            },
+            {
+              "level": 3,
+              "text": "Cloud & DevOps",
+              "id": null
+            },
+            {
+              "level": 3,
+              "text": "AI & Automation",
+              "id": null
+            },
+            {
+              "level": 2,
+              "text": "Let's build.",
+              "id": "contact-heading"
+            }
+          ],
+          "outline": {
+            "h1": 1,
+            "count": 25,
+            "problems": [],
+            "ok": true
+          },
+          "sections": [
+            {
+              "id": "top",
+              "tag": "section",
+              "labelledby": "hero-heading",
+              "heading": "I drewbuildings.",
+              "headingTag": "h1",
+              "ownHeadings": 1
+            },
+            {
+              "id": "story",
+              "tag": "section",
+              "labelledby": "story-heading",
+              "heading": "Story",
+              "headingTag": "h2",
+              "ownHeadings": 1
+            },
+            {
+              "id": "work",
+              "tag": "section",
+              "labelledby": "work-heading",
+              "heading": "Selected work",
+              "headingTag": "h2",
+              "ownHeadings": 1
+            },
+            {
+              "id": "how-i-work",
+              "tag": "section",
+              "labelledby": "how-heading",
+              "heading": "AI does the legwork.",
+              "headingTag": "h2",
+              "ownHeadings": 1
+            },
+            {
+              "id": "toolbelt",
+              "tag": "section",
+              "labelledby": "toolbelt-heading",
+              "heading": "Toolbelt",
+              "headingTag": "h2",
+              "ownHeadings": 1
+            },
+            {
+              "id": "contact",
+              "tag": "footer",
+              "labelledby": "contact-heading",
+              "heading": "Let's build.",
+              "headingTag": "h2",
+              "ownHeadings": 1
+            }
+          ],
+          "images": {
+            "total": 45,
+            "informative": [
+              {
+                "src": "assets/media/agentic-loop-diagram.webp",
+                "alt": "Agentic Loop multi-agent architecture diagram",
+                "rendered": true,
+                "inLink": false,
+                "linkName": null,
+                "role": null
+              }
+            ],
+            "decorativeCount": 44,
+            "decorativeInLinks": 20,
+            "exceptions": []
+          },
+          "reducedMotion": {
+            "reduce": [
+              {
+                "autoplay": false,
+                "paused": true,
+                "poster": "assets/media/staging-hub-poster.jpg",
+                "src": null,
+                "sourceAttr": false,
+                "readyState": 0
+              },
+              {
+                "autoplay": false,
+                "paused": true,
+                "poster": "assets/media/hollow-hall-poster.jpg",
+                "src": null,
+                "sourceAttr": false,
+                "readyState": 0
+              },
+              {
+                "autoplay": false,
+                "paused": true,
+                "poster": "assets/media/kisetsu-spa-poster.jpg",
+                "src": null,
+                "sourceAttr": false,
+                "readyState": 0
+              },
+              {
+                "autoplay": false,
+                "paused": true,
+                "poster": "assets/media/hiraya-poster.jpg",
+                "src": null,
+                "sourceAttr": false,
+                "readyState": 0
+              },
+              {
+                "autoplay": false,
+                "paused": true,
+                "poster": "assets/media/altmobility-poster.jpg",
+                "src": null,
+                "sourceAttr": false,
+                "readyState": 0
+              }
+            ],
+            "noPreference": [
+              {
+                "autoplay": true,
+                "paused": false,
+                "poster": "assets/media/staging-hub-poster.jpg",
+                "src": "http://127.0.0.1:45229/assets/media/staging-hub.mp4",
+                "sourceAttr": true,
+                "readyState": 4
+              },
+              {
+                "autoplay": true,
+                "paused": true,
+                "poster": "assets/media/hollow-hall-poster.jpg",
+                "src": "http://127.0.0.1:45229/assets/media/hollow-hall.mp4",
+                "sourceAttr": true,
+                "readyState": 4
+              },
+              {
+                "autoplay": true,
+                "paused": true,
+                "poster": "assets/media/kisetsu-spa-poster.jpg",
+                "src": "http://127.0.0.1:45229/assets/media/kisetsu-spa.mp4",
+                "sourceAttr": true,
+                "readyState": 4
+              },
+              {
+                "autoplay": true,
+                "paused": true,
+                "poster": "assets/media/hiraya-poster.jpg",
+                "src": "http://127.0.0.1:45229/assets/media/hiraya.mp4",
+                "sourceAttr": true,
+                "readyState": 4
+              },
+              {
+                "autoplay": true,
+                "paused": true,
+                "poster": "assets/media/altmobility-poster.jpg",
+                "src": "http://127.0.0.1:45229/assets/media/altmobility.mp4",
+                "sourceAttr": true,
+                "readyState": 4
+              }
+            ]
+          }
+        },
+        "errors": {
+          "pageErrors": [],
+          "requests": 767,
+          "failedLocal": [],
+          "hosts": [
+            "127.0.0.1:45229",
+            "fonts.googleapis.com",
+            "fonts.gstatic.com"
+          ],
+          "strayHosts": [],
+          "canceledByNavigation": [],
+          "externalFailed": [],
+          "dist": {
+            "files": 52,
+            "publicFiles": 49,
+            "unexpected": [],
+            "starter": []
+          }
+        }
+      }
+    },
+    {
+      "width": 1440,
+      "ok": true,
+      "steps": [
+        {
+          "check": "lang is \"en\"",
+          "ok": true,
+          "detail": "en"
+        },
+        {
+          "check": "title is \"Kenneth Masing: Full-Stack & AI Engineer\"",
+          "ok": true,
+          "detail": "Kenneth Masing: Full-Stack & AI Engineer"
+        },
+        {
+          "check": "description is \"Licensed architect turned full-stack and AI engineer. Business platforms, thoughtful interfaces and AI-agent workflows with human approval at every gate.\"",
+          "ok": true,
+          "detail": "Licensed architect turned full-stack and AI engineer. Business platforms, thoughtful interfaces and AI-agent workflows with human approval at every gate."
+        },
+        {
+          "check": "canonical is \"https://kenneth.masings.com/\"",
+          "ok": true,
+          "detail": "https://kenneth.masings.com/"
+        },
+        {
+          "check": "ogType is \"website\"",
+          "ok": true,
+          "detail": "website"
+        },
+        {
+          "check": "ogTitle is \"Kenneth Masing: Full-Stack & AI Engineer\"",
+          "ok": true,
+          "detail": "Kenneth Masing: Full-Stack & AI Engineer"
+        },
+        {
+          "check": "ogDescription is \"I drew buildings. Now I build software. Explore business platforms, interfaces and human-led AI workflows.\"",
+          "ok": true,
+          "detail": "I drew buildings. Now I build software. Explore business platforms, interfaces and human-led AI workflows."
+        },
+        {
+          "check": "ogUrl is \"https://kenneth.masings.com/\"",
+          "ok": true,
+          "detail": "https://kenneth.masings.com/"
+        },
+        {
+          "check": "ogImage is \"https://kenneth.masings.com/assets/media/og-image.jpg\"",
+          "ok": true,
+          "detail": "https://kenneth.masings.com/assets/media/og-image.jpg"
+        },
+        {
+          "check": "twitterCard is \"summary_large_image\"",
+          "ok": true,
+          "detail": "summary_large_image"
+        },
+        {
+          "check": "themeColor is \"#173B6C\"",
+          "ok": true,
+          "detail": "#173B6C"
+        },
+        {
+          "check": "icon is \"/favicon.svg\"",
+          "ok": true,
+          "detail": "/favicon.svg"
+        },
+        {
+          "check": "appleTouchIcon is \"/apple-touch-icon.png\"",
+          "ok": true,
+          "detail": "/apple-touch-icon.png"
+        },
+        {
+          "check": "every absolute URL in <head> is on kenneth.masings.com or the Google font services",
+          "ok": true,
+          "detail": "6 URLs"
+        },
+        {
+          "check": "canonical, og:url and og:image stay on https://kenneth.masings.com/",
+          "ok": true
+        },
+        {
+          "check": "og-image.jpg is 1200x630",
+          "ok": true,
+          "detail": "1200x630"
+        },
+        {
+          "check": "link[rel=icon] is /favicon.svg, image/svg+xml",
+          "ok": true,
+          "detail": "/favicon.svg image/svg+xml"
+        },
+        {
+          "check": "50 anchors match the live table (zone, href, target, rel, aria-label)",
+          "ok": true
+        },
+        {
+          "check": "20 external anchors open in a new tab with rel noopener",
+          "ok": true
+        },
+        {
+          "check": "every anchor has an accessible name",
+          "ok": true
+        },
+        {
+          "check": "7 in-page targets exist (main, top, story, work, how-i-work, toolbelt, contact)",
+          "ok": true
+        },
+        {
+          "check": "10 section-link clicks (rail, top-bar) keep the hash on /",
+          "ok": true,
+          "detail": "[]"
+        },
+        {
+          "check": "cv.pdf: 200, application/pdf, bytes and sha256 equal public/cv.pdf",
+          "ok": true,
+          "detail": "200 application/pdf 10266 bytes"
+        },
+        {
+          "check": "/favicon.svg is 200 image/svg+xml and /apple-touch-icon.png is 200 image/png",
+          "ok": true,
+          "detail": "image/svg+xml, image/png"
+        },
+        {
+          "check": "45 images: HTTP 200, image type, decoded when rendered",
+          "ok": true,
+          "detail": "[]"
+        },
+        {
+          "check": "5 videos: MP4 and poster HTTP 200, poster decoded",
+          "ok": true,
+          "detail": "[]"
+        },
+        {
+          "check": "first Tab stop is the skip link to #main",
+          "ok": true,
+          "detail": "a #main"
+        },
+        {
+          "check": "38 Tab stops reach every one of the 38 visible links and buttons, none on a hidden element",
+          "ok": true,
+          "detail": "[]"
+        },
+        {
+          "check": "38 Tab stops: each has a visible outline (style not none, width > 0)",
+          "ok": true,
+          "detail": "[]"
+        },
+        {
+          "check": "38 Tab stops: each has an accessible name",
+          "ok": true,
+          "detail": "[]"
+        },
+        {
+          "check": "Tab order follows DOM order",
+          "ok": true,
+          "detail": "[]"
+        },
+        {
+          "check": "focus on rail-link shows an outline (3px solid) and :focus-visible, in the viewport",
+          "ok": true,
+          "detail": "solid 3px rgb(46, 76, 70) inViewport=true"
+        },
+        {
+          "check": "focus on project-link shows an outline (3px solid) and :focus-visible, in the viewport",
+          "ok": true,
+          "detail": "solid 3px rgb(46, 76, 70) inViewport=true"
+        },
+        {
+          "check": "headings: one h1, no skipped level (25 visible headings)",
+          "ok": true
+        },
+        {
+          "check": "6 sections each labelled by a heading (aria-labelledby)",
+          "ok": true,
+          "detail": "[]"
+        },
+        {
+          "check": "main#main exists and the skip link targets it",
+          "ok": true,
+          "detail": "#main"
+        },
+        {
+          "check": "45 images all carry an alt attribute",
+          "ok": true,
+          "detail": "[]"
+        },
+        {
+          "check": "1 informative images (assets/media) have non-empty alt",
+          "ok": true,
+          "detail": "[]"
+        },
+        {
+          "check": "reduce: 5 videos, none autoplay, none playing, no loaded source, posters set",
+          "ok": true,
+          "detail": "[]"
+        },
+        {
+          "check": "no preference: 1 of 5 videos playing, all autoplay with a source",
+          "ok": true,
+          "detail": "[[true,false,4],[true,true,4],[true,true,4],[true,true,4],[true,true,4]]"
+        },
+        {
+          "check": "no uncaught exception or console.error across load, scroll, dialog, every hash and unknown URLs",
+          "ok": true
+        },
+        {
+          "check": "1005 requests: none failed or >= 400 on the preview origin",
+          "ok": true,
+          "detail": "[]"
+        },
+        {
+          "check": "request hosts: the preview origin and the Google font services only",
+          "ok": true,
+          "detail": "127.0.0.1:45229, fonts.googleapis.com, fonts.gstatic.com"
+        },
+        {
+          "check": "font service requests succeeded",
+          "ok": true,
+          "detail": "[]"
+        },
+        {
+          "check": "dist/ holds only index.html, assets/index-*.js|css and the 49 public files (52 files)",
+          "ok": true
+        },
+        {
+          "check": "dist/ has no starter text (bootstrap, vue-router, Count:, Add One, Hello Vue)",
+          "ok": true
+        }
+      ],
+      "files": [
+        ".verify/evidence/pvue-16/focus-rail-link-1440.png",
+        ".verify/evidence/pvue-16/focus-project-link-1440.png",
+        ".verify/evidence/pvue-16/reduced-motion-work-1440.png"
+      ],
+      "data": {
+        "width": 1440,
+        "meta": {
+          "head": {
+            "lang": "en",
+            "title": "Kenneth Masing: Full-Stack & AI Engineer",
+            "description": "Licensed architect turned full-stack and AI engineer. Business platforms, thoughtful interfaces and AI-agent workflows with human approval at every gate.",
+            "canonical": "https://kenneth.masings.com/",
+            "ogType": "website",
+            "ogTitle": "Kenneth Masing: Full-Stack & AI Engineer",
+            "ogDescription": "I drew buildings. Now I build software. Explore business platforms, interfaces and human-led AI workflows.",
+            "ogUrl": "https://kenneth.masings.com/",
+            "ogImage": "https://kenneth.masings.com/assets/media/og-image.jpg",
+            "twitterCard": "summary_large_image",
+            "themeColor": "#173B6C",
+            "icon": "/favicon.svg",
+            "iconType": "image/svg+xml",
+            "appleTouchIcon": "/apple-touch-icon.png",
+            "headUrls": [
+              "https://kenneth.masings.com/",
+              "https://kenneth.masings.com/",
+              "https://kenneth.masings.com/assets/media/og-image.jpg",
+              "https://fonts.googleapis.com",
+              "https://fonts.gstatic.com",
+              "https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:wght@400;600;700&family=JetBrains+Mono:wght@400&family=Silkscreen&display=swap"
+            ],
+            "metaNames": [
+              "viewport",
+              "theme-color",
+              "description",
+              "og:type",
+              "og:title",
+              "og:description",
+              "og:url",
+              "og:image",
+              "twitter:card"
+            ]
+          },
+          "ogImage": {
+            "url": "/assets/media/og-image.jpg",
+            "status": 200,
+            "type": "image/jpeg",
+            "bytes": 152265,
+            "sha256": "d55cba271a2e859b5caebd914a6142bc29e6f5b46e0535b757ec3980d8395196",
+            "size": [
+              1200,
+              630
+            ]
+          },
+          "checks": [
+            {
+              "check": "lang is \"en\"",
+              "ok": true,
+              "detail": "en"
+            },
+            {
+              "check": "title is \"Kenneth Masing: Full-Stack & AI Engineer\"",
+              "ok": true,
+              "detail": "Kenneth Masing: Full-Stack & AI Engineer"
+            },
+            {
+              "check": "description is \"Licensed architect turned full-stack and AI engineer. Business platforms, thoughtful interfaces and AI-agent workflows with human approval at every gate.\"",
+              "ok": true,
+              "detail": "Licensed architect turned full-stack and AI engineer. Business platforms, thoughtful interfaces and AI-agent workflows with human approval at every gate."
+            },
+            {
+              "check": "canonical is \"https://kenneth.masings.com/\"",
+              "ok": true,
+              "detail": "https://kenneth.masings.com/"
+            },
+            {
+              "check": "ogType is \"website\"",
+              "ok": true,
+              "detail": "website"
+            },
+            {
+              "check": "ogTitle is \"Kenneth Masing: Full-Stack & AI Engineer\"",
+              "ok": true,
+              "detail": "Kenneth Masing: Full-Stack & AI Engineer"
+            },
+            {
+              "check": "ogDescription is \"I drew buildings. Now I build software. Explore business platforms, interfaces and human-led AI workflows.\"",
+              "ok": true,
+              "detail": "I drew buildings. Now I build software. Explore business platforms, interfaces and human-led AI workflows."
+            },
+            {
+              "check": "ogUrl is \"https://kenneth.masings.com/\"",
+              "ok": true,
+              "detail": "https://kenneth.masings.com/"
+            },
+            {
+              "check": "ogImage is \"https://kenneth.masings.com/assets/media/og-image.jpg\"",
+              "ok": true,
+              "detail": "https://kenneth.masings.com/assets/media/og-image.jpg"
+            },
+            {
+              "check": "twitterCard is \"summary_large_image\"",
+              "ok": true,
+              "detail": "summary_large_image"
+            },
+            {
+              "check": "themeColor is \"#173B6C\"",
+              "ok": true,
+              "detail": "#173B6C"
+            },
+            {
+              "check": "icon is \"/favicon.svg\"",
+              "ok": true,
+              "detail": "/favicon.svg"
+            },
+            {
+              "check": "appleTouchIcon is \"/apple-touch-icon.png\"",
+              "ok": true,
+              "detail": "/apple-touch-icon.png"
+            },
+            {
+              "check": "every absolute URL in <head> is on kenneth.masings.com or the Google font services",
+              "ok": true,
+              "detail": "6 URLs"
+            },
+            {
+              "check": "canonical, og:url and og:image stay on https://kenneth.masings.com/",
+              "ok": true
+            },
+            {
+              "check": "og-image.jpg is 1200x630",
+              "ok": true,
+              "detail": "1200x630"
+            },
+            {
+              "check": "link[rel=icon] is /favicon.svg, image/svg+xml",
+              "ok": true,
+              "detail": "/favicon.svg image/svg+xml"
+            }
+          ]
+        },
+        "links": {
+          "anchors": [
+            {
+              "zone": "other",
+              "href": "#main",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "Skip to content",
+              "visible": true
+            },
+            {
+              "zone": "mobile-header",
+              "href": "#top",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "Kenneth Masing",
+              "visible": false
+            },
+            {
+              "zone": "mobile-dialog",
+              "href": "#story",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "01Story",
+              "visible": false
+            },
+            {
+              "zone": "mobile-dialog",
+              "href": "#work",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "02Work",
+              "visible": false
+            },
+            {
+              "zone": "mobile-dialog",
+              "href": "#how-i-work",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "03How I work",
+              "visible": false
+            },
+            {
+              "zone": "mobile-dialog",
+              "href": "#toolbelt",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "04Toolbelt",
+              "visible": false
+            },
+            {
+              "zone": "mobile-dialog",
+              "href": "#contact",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "05Contact",
+              "visible": false
+            },
+            {
+              "zone": "mobile-dialog",
+              "href": "#contact",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "Let's build",
+              "visible": false
+            },
+            {
+              "zone": "mobile-dialog",
+              "href": "cv.pdf",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": null,
+              "name": "Download CV (PDF)",
+              "visible": false
+            },
+            {
+              "zone": "mobile-dialog",
+              "href": "https://github.com/kennmasing-zuitt",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": null,
+              "name": "GitHub",
+              "visible": false
+            },
+            {
+              "zone": "mobile-dialog",
+              "href": "https://www.linkedin.com/in/kennmasing",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": null,
+              "name": "LinkedIn",
+              "visible": false
+            },
+            {
+              "zone": "mobile-dialog",
+              "href": "mailto:kennethmasing@gmail.com",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "Email",
+              "visible": false
+            },
+            {
+              "zone": "hero",
+              "href": "#top",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "Kenneth Masing",
+              "visible": true
+            },
+            {
+              "zone": "hero",
+              "href": "#story",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "Story",
+              "visible": true
+            },
+            {
+              "zone": "hero",
+              "href": "#work",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "Work",
+              "visible": true
+            },
+            {
+              "zone": "hero",
+              "href": "#how-i-work",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "How I work",
+              "visible": true
+            },
+            {
+              "zone": "hero",
+              "href": "#toolbelt",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "Toolbelt",
+              "visible": true
+            },
+            {
+              "zone": "hero",
+              "href": "#contact",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "Contact",
+              "visible": true
+            },
+            {
+              "zone": "hero",
+              "href": "cv.pdf",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": null,
+              "name": "Resume",
+              "visible": true
+            },
+            {
+              "zone": "hero",
+              "href": "cv.pdf",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": null,
+              "name": "Resume",
+              "visible": false
+            },
+            {
+              "zone": "rail",
+              "href": "#top",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "KennethMarvinMasing",
+              "visible": true
+            },
+            {
+              "zone": "rail",
+              "href": "#story",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "01Story",
+              "visible": true
+            },
+            {
+              "zone": "rail",
+              "href": "#work",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "02Work",
+              "visible": true
+            },
+            {
+              "zone": "rail",
+              "href": "#how-i-work",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "03How I work",
+              "visible": true
+            },
+            {
+              "zone": "rail",
+              "href": "#toolbelt",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "04Toolbelt",
+              "visible": true
+            },
+            {
+              "zone": "rail",
+              "href": "#contact",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "05Contact",
+              "visible": true
+            },
+            {
+              "zone": "rail",
+              "href": "#contact",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "Let's build",
+              "visible": true
+            },
+            {
+              "zone": "rail",
+              "href": "cv.pdf",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": null,
+              "name": "Download CV (PDF)",
+              "visible": true
+            },
+            {
+              "zone": "rail",
+              "href": "https://github.com/kennmasing-zuitt",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": null,
+              "name": "GitHub",
+              "visible": true
+            },
+            {
+              "zone": "rail",
+              "href": "https://www.linkedin.com/in/kennmasing",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": null,
+              "name": "LinkedIn",
+              "visible": true
+            },
+            {
+              "zone": "rail",
+              "href": "mailto:kennethmasing@gmail.com",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "Email",
+              "visible": true
+            },
+            {
+              "zone": "main",
+              "href": "https://staging-hub.masings.com/",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": "Inspect demo (login on request): Masing's Business Platform",
+              "name": "Inspect demo (login on request): Masing's Business Platform",
+              "visible": true
+            },
+            {
+              "zone": "main",
+              "href": "assets/media/agentic-loop-diagram-full.png",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": "Full diagram: Agentic Loop",
+              "name": "Full diagram: Agentic Loop",
+              "visible": true
+            },
+            {
+              "zone": "main",
+              "href": "https://www.figma.com/design/Slqy7eXUPG4SayBfH5s7z7",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": "Figma design: Hollow Hall",
+              "name": "Figma design: Hollow Hall",
+              "visible": true
+            },
+            {
+              "zone": "main",
+              "href": "https://hollowhall.masings.com/",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": "Inspect demo: Hollow Hall",
+              "name": "Inspect demo: Hollow Hall",
+              "visible": true
+            },
+            {
+              "zone": "main",
+              "href": "https://github.com/kennmasing-zuitt/hollow-hall-client",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": "Client source code: Hollow Hall",
+              "name": "Client source code: Hollow Hall",
+              "visible": true
+            },
+            {
+              "zone": "main",
+              "href": "https://github.com/kennmasing-zuitt/event-booking-system-server",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": "Server source code: Hollow Hall",
+              "name": "Server source code: Hollow Hall",
+              "visible": true
+            },
+            {
+              "zone": "main",
+              "href": "https://kisetsuspa.masings.com/",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": "Inspect demo: Kisetsu Spa",
+              "name": "Inspect demo: Kisetsu Spa",
+              "visible": true
+            },
+            {
+              "zone": "main",
+              "href": "https://github.com/kennmasing-zuitt/kisetsuspa-web",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": "Source code: Kisetsu Spa",
+              "name": "Source code: Kisetsu Spa",
+              "visible": true
+            },
+            {
+              "zone": "main",
+              "href": "https://www.figma.com/design/rdM885pLqrH995q4N2ArD2",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": "Figma design: Hiraya",
+              "name": "Figma design: Hiraya",
+              "visible": true
+            },
+            {
+              "zone": "main",
+              "href": "https://airline-booking-system.masings.com/",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": "Inspect demo: Hiraya",
+              "name": "Inspect demo: Hiraya",
+              "visible": true
+            },
+            {
+              "zone": "main",
+              "href": "https://github.com/kennmasing-zuitt/airline-booking-system",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": "Source code: Hiraya",
+              "name": "Source code: Hiraya",
+              "visible": true
+            },
+            {
+              "zone": "main",
+              "href": "https://altmobility.masings.com/",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": "Inspect demo: AltMobility",
+              "name": "Inspect demo: AltMobility",
+              "visible": true
+            },
+            {
+              "zone": "main",
+              "href": "https://github.com/kennmasing-zuitt/b40-capstone1-revamp",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": "Source code: AltMobility",
+              "name": "Source code: AltMobility",
+              "visible": true
+            },
+            {
+              "zone": "footer",
+              "href": "mailto:kennethmasing@gmail.com",
+              "target": null,
+              "rel": null,
+              "label": null,
+              "name": "Email me",
+              "visible": true
+            },
+            {
+              "zone": "footer",
+              "href": "https://github.com/kennmasing-zuitt",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": null,
+              "name": "GitHub",
+              "visible": true
+            },
+            {
+              "zone": "footer",
+              "href": "https://www.linkedin.com/in/kennmasing",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": null,
+              "name": "LinkedIn",
+              "visible": true
+            },
+            {
+              "zone": "footer",
+              "href": "cv.pdf",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": null,
+              "name": "CV (PDF)",
+              "visible": true
+            },
+            {
+              "zone": "footer",
+              "href": "https://www.figma.com/design/vBz92oszjc6LmBYQ8lDVmv",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": "Figma design file (opens in a new tab)",
+              "name": "Figma design file (opens in a new tab)",
+              "visible": true
+            },
+            {
+              "zone": "footer",
+              "href": "https://github.com/kennmasing-zuitt/portfolio-revamp",
+              "target": "_blank",
+              "rel": "noopener",
+              "label": "Portfolio source on GitHub (opens in a new tab)",
+              "name": "Portfolio source on GitHub (opens in a new tab)",
+              "visible": true
+            }
+          ],
+          "clicks": [
+            {
+              "zone": "rail",
+              "id": "story",
+              "hash": "#story",
+              "path": "/",
+              "target": true
+            },
+            {
+              "zone": "rail",
+              "id": "work",
+              "hash": "#work",
+              "path": "/",
+              "target": true
+            },
+            {
+              "zone": "rail",
+              "id": "how-i-work",
+              "hash": "#how-i-work",
+              "path": "/",
+              "target": true
+            },
+            {
+              "zone": "rail",
+              "id": "toolbelt",
+              "hash": "#toolbelt",
+              "path": "/",
+              "target": true
+            },
+            {
+              "zone": "rail",
+              "id": "contact",
+              "hash": "#contact",
+              "path": "/",
+              "target": true
+            },
+            {
+              "zone": "top-bar",
+              "id": "story",
+              "hash": "#story",
+              "path": "/",
+              "target": true
+            },
+            {
+              "zone": "top-bar",
+              "id": "work",
+              "hash": "#work",
+              "path": "/",
+              "target": true
+            },
+            {
+              "zone": "top-bar",
+              "id": "how-i-work",
+              "hash": "#how-i-work",
+              "path": "/",
+              "target": true
+            },
+            {
+              "zone": "top-bar",
+              "id": "toolbelt",
+              "hash": "#toolbelt",
+              "path": "/",
+              "target": true
+            },
+            {
+              "zone": "top-bar",
+              "id": "contact",
+              "hash": "#contact",
+              "path": "/",
+              "target": true
+            }
+          ],
+          "differences": [],
+          "files": {
+            "cv": {
+              "url": "cv.pdf",
+              "status": 200,
+              "type": "application/pdf",
+              "bytes": 10266,
+              "sha256": "ac8a593bc5082b3628fbcb045e6fa2a57e85d125a5dfbbcfd435dbdf8d98adf3"
+            },
+            "favicon": {
+              "url": "/favicon.svg",
+              "status": 200,
+              "type": "image/svg+xml",
+              "bytes": 318,
+              "sha256": "1957902acc3405baaced0912b64f74f95fee25bb4123c9d7b8f0e292671b1c49"
+            },
+            "appleTouchIcon": {
+              "url": "/apple-touch-icon.png",
+              "status": 200,
+              "type": "image/png",
+              "bytes": 2557,
+              "sha256": "f9e9e034cf63ad3fb919d428329600203b9139c9716b2c030bb751d09c8bf0e8"
+            },
+            "ogImage": {
+              "url": "/assets/media/og-image.jpg",
+              "status": 200,
+              "type": "image/jpeg",
+              "bytes": 152265,
+              "sha256": "d55cba271a2e859b5caebd914a6142bc29e6f5b46e0535b757ec3980d8395196",
+              "size": [
+                1200,
+                630
+              ]
+            }
+          },
+          "media": {
+            "images": [
+              {
+                "src": "assets/icons/si-github.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": false,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 839
+              },
+              {
+                "src": "assets/icons/si-linkedin.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": false,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 541
+              },
+              {
+                "src": "assets/icons/lucide-mail.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": false,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 292
+              },
+              {
+                "src": "assets/icons/si-github.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 839
+              },
+              {
+                "src": "assets/icons/si-linkedin.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 541
+              },
+              {
+                "src": "assets/icons/lucide-mail.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 292
+              },
+              {
+                "src": "assets/icons/ms-open-in-new.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 255
+              },
+              {
+                "src": "assets/media/agentic-loop-diagram.webp",
+                "alt": "Agentic Loop multi-agent architecture diagram",
+                "width": 1600,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/webp",
+                "bytes": 67328
+              },
+              {
+                "src": "assets/icons/ms-open-in-new.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 255
+              },
+              {
+                "src": "assets/icons/figma.svg",
+                "alt": "",
+                "width": 11,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 580
+              },
+              {
+                "src": "assets/icons/ms-open-in-new.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 255
+              },
+              {
+                "src": "assets/icons/ms-code.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 207
+              },
+              {
+                "src": "assets/icons/ms-dns.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 487
+              },
+              {
+                "src": "assets/icons/ms-open-in-new.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 255
+              },
+              {
+                "src": "assets/icons/ms-code.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 207
+              },
+              {
+                "src": "assets/icons/figma.svg",
+                "alt": "",
+                "width": 11,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 580
+              },
+              {
+                "src": "assets/icons/ms-open-in-new.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 255
+              },
+              {
+                "src": "assets/icons/ms-code.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 207
+              },
+              {
+                "src": "assets/icons/ms-open-in-new.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 255
+              },
+              {
+                "src": "assets/icons/ms-code.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 207
+              },
+              {
+                "src": "assets/icons/nextjs-icon.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 879
+              },
+              {
+                "src": "assets/icons/react.svg",
+                "alt": "",
+                "width": 18,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 3695
+              },
+              {
+                "src": "assets/icons/vue.svg",
+                "alt": "",
+                "width": 19,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 326
+              },
+              {
+                "src": "assets/icons/typescript-icon.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 1143
+              },
+              {
+                "src": "assets/icons/tailwindcss-icon.svg",
+                "alt": "",
+                "width": 27,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 778
+              },
+              {
+                "src": "assets/icons/figma.svg",
+                "alt": "",
+                "width": 11,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 580
+              },
+              {
+                "src": "assets/icons/nodejs-icon.svg",
+                "alt": "",
+                "width": 14,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 1577
+              },
+              {
+                "src": "assets/icons/express.svg",
+                "alt": "",
+                "width": 55,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 3624
+              },
+              {
+                "src": "assets/icons/graphql.svg",
+                "alt": "",
+                "width": 14,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 1651
+              },
+              {
+                "src": "assets/icons/ms-api.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 349
+              },
+              {
+                "src": "assets/icons/mongodb-icon.svg",
+                "alt": "",
+                "width": 8,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 569
+              },
+              {
+                "src": "assets/icons/postgresql.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 6739
+              },
+              {
+                "src": "assets/icons/digital-ocean.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 636
+              },
+              {
+                "src": "assets/icons/google-cloud.svg",
+                "alt": "",
+                "width": 20,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 1069
+              },
+              {
+                "src": "assets/icons/terraform-icon.svg",
+                "alt": "",
+                "width": 14,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 334
+              },
+              {
+                "src": "assets/icons/docker-icon.svg",
+                "alt": "",
+                "width": 22,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 797
+              },
+              {
+                "src": "assets/icons/nginx.svg",
+                "alt": "",
+                "width": 14,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 814
+              },
+              {
+                "src": "assets/icons/github-actions.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 3087
+              },
+              {
+                "src": "assets/icons/python.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 1316
+              },
+              {
+                "src": "assets/icons/si-langgraph.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 220
+              },
+              {
+                "src": "assets/icons/claude-icon.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 2031
+              },
+              {
+                "src": "assets/icons/openai-icon.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 1589
+              },
+              {
+                "src": "assets/icons/slack-icon.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 1252
+              },
+              {
+                "src": "assets/icons/jira.svg",
+                "alt": "",
+                "width": 16,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 1017
+              },
+              {
+                "src": "assets/icons/figma.svg",
+                "alt": "",
+                "width": 11,
+                "complete": true,
+                "rendered": true,
+                "status": 200,
+                "type": "image/svg+xml",
+                "bytes": 580
+              }
+            ],
+            "videos": [
+              {
+                "src": "/assets/media/staging-hub.mp4",
+                "poster": "assets/media/staging-hub-poster.jpg",
+                "posterWidth": 560,
+                "videoWidth": 560,
+                "readyState": 4,
+                "video": {
+                  "status": 200,
+                  "type": "video/mp4"
+                },
+                "posterFetch": {
+                  "status": 200,
+                  "type": "image/jpeg"
+                }
+              },
+              {
+                "src": "/assets/media/hollow-hall.mp4",
+                "poster": "assets/media/hollow-hall-poster.jpg",
+                "posterWidth": 560,
+                "videoWidth": 560,
+                "readyState": 4,
+                "video": {
+                  "status": 200,
+                  "type": "video/mp4"
+                },
+                "posterFetch": {
+                  "status": 200,
+                  "type": "image/jpeg"
+                }
+              },
+              {
+                "src": "/assets/media/kisetsu-spa.mp4",
+                "poster": "assets/media/kisetsu-spa-poster.jpg",
+                "posterWidth": 560,
+                "videoWidth": 560,
+                "readyState": 4,
+                "video": {
+                  "status": 200,
+                  "type": "video/mp4"
+                },
+                "posterFetch": {
+                  "status": 200,
+                  "type": "image/jpeg"
+                }
+              },
+              {
+                "src": "/assets/media/hiraya.mp4",
+                "poster": "assets/media/hiraya-poster.jpg",
+                "posterWidth": 560,
+                "videoWidth": 560,
+                "readyState": 4,
+                "video": {
+                  "status": 200,
+                  "type": "video/mp4"
+                },
+                "posterFetch": {
+                  "status": 200,
+                  "type": "image/jpeg"
+                }
+              },
+              {
+                "src": "/assets/media/altmobility.mp4",
+                "poster": "assets/media/altmobility-poster.jpg",
+                "posterWidth": 560,
+                "videoWidth": 560,
+                "readyState": 4,
+                "video": {
+                  "status": 200,
+                  "type": "video/mp4"
+                },
+                "posterFetch": {
+                  "status": 200,
+                  "type": "image/jpeg"
+                }
+              }
+            ]
+          }
+        },
+        "a11y": {
+          "keyboard": [
+            {
+              "stop": 1,
+              "tag": "a",
+              "id": null,
+              "href": "#main",
+              "name": "Skip to content",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 0,
+              "body": false
+            },
+            {
+              "stop": 2,
+              "tag": "a",
+              "id": null,
+              "href": "#top",
+              "name": "Kenneth Masing",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(127, 209, 192)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 14,
+              "body": false
+            },
+            {
+              "stop": 3,
+              "tag": "a",
+              "id": null,
+              "href": "#story",
+              "name": "Story",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(127, 209, 192)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 15,
+              "body": false
+            },
+            {
+              "stop": 4,
+              "tag": "a",
+              "id": null,
+              "href": "#work",
+              "name": "Work",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(127, 209, 192)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 16,
+              "body": false
+            },
+            {
+              "stop": 5,
+              "tag": "a",
+              "id": null,
+              "href": "#how-i-work",
+              "name": "How I work",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(127, 209, 192)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 17,
+              "body": false
+            },
+            {
+              "stop": 6,
+              "tag": "a",
+              "id": null,
+              "href": "#toolbelt",
+              "name": "Toolbelt",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(127, 209, 192)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 18,
+              "body": false
+            },
+            {
+              "stop": 7,
+              "tag": "a",
+              "id": null,
+              "href": "#contact",
+              "name": "Contact",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(127, 209, 192)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 19,
+              "body": false
+            },
+            {
+              "stop": 8,
+              "tag": "a",
+              "id": null,
+              "href": "cv.pdf",
+              "name": "Resume",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(127, 209, 192)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 20,
+              "body": false
+            },
+            {
+              "stop": 9,
+              "tag": "a",
+              "id": null,
+              "href": "#top",
+              "name": "KennethMarvinMasing",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 22,
+              "body": false
+            },
+            {
+              "stop": 10,
+              "tag": "a",
+              "id": null,
+              "href": "#story",
+              "name": "01Story",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 23,
+              "body": false
+            },
+            {
+              "stop": 11,
+              "tag": "a",
+              "id": null,
+              "href": "#work",
+              "name": "02Work",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 24,
+              "body": false
+            },
+            {
+              "stop": 12,
+              "tag": "a",
+              "id": null,
+              "href": "#how-i-work",
+              "name": "03How I work",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 25,
+              "body": false
+            },
+            {
+              "stop": 13,
+              "tag": "a",
+              "id": null,
+              "href": "#toolbelt",
+              "name": "04Toolbelt",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 26,
+              "body": false
+            },
+            {
+              "stop": 14,
+              "tag": "a",
+              "id": null,
+              "href": "#contact",
+              "name": "05Contact",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 27,
+              "body": false
+            },
+            {
+              "stop": 15,
+              "tag": "a",
+              "id": null,
+              "href": "#contact",
+              "name": "Let's build",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 28,
+              "body": false
+            },
+            {
+              "stop": 16,
+              "tag": "a",
+              "id": null,
+              "href": "cv.pdf",
+              "name": "Download CV (PDF)",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 29,
+              "body": false
+            },
+            {
+              "stop": 17,
+              "tag": "a",
+              "id": null,
+              "href": "https://github.com/kennmasing-zuitt",
+              "name": "GitHub",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 30,
+              "body": false
+            },
+            {
+              "stop": 18,
+              "tag": "a",
+              "id": null,
+              "href": "https://www.linkedin.com/in/kennmasing",
+              "name": "LinkedIn",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 31,
+              "body": false
+            },
+            {
+              "stop": 19,
+              "tag": "a",
+              "id": null,
+              "href": "mailto:kennethmasing@gmail.com",
+              "name": "Email",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 32,
+              "body": false
+            },
+            {
+              "stop": 20,
+              "tag": "a",
+              "id": null,
+              "href": "https://staging-hub.masings.com/",
+              "name": "Inspect demo (login on request): Masing's Business Platform",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 33,
+              "body": false
+            },
+            {
+              "stop": 21,
+              "tag": "a",
+              "id": null,
+              "href": "assets/media/agentic-loop-diagram-full.png",
+              "name": "Full diagram: Agentic Loop",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": false,
+              "domIndex": 34,
+              "body": false
+            },
+            {
+              "stop": 22,
+              "tag": "a",
+              "id": null,
+              "href": "https://www.figma.com/design/Slqy7eXUPG4SayBfH5s7z7",
+              "name": "Figma design: Hollow Hall",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 35,
+              "body": false
+            },
+            {
+              "stop": 23,
+              "tag": "a",
+              "id": null,
+              "href": "https://hollowhall.masings.com/",
+              "name": "Inspect demo: Hollow Hall",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 36,
+              "body": false
+            },
+            {
+              "stop": 24,
+              "tag": "a",
+              "id": null,
+              "href": "https://github.com/kennmasing-zuitt/hollow-hall-client",
+              "name": "Client source code: Hollow Hall",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 37,
+              "body": false
+            },
+            {
+              "stop": 25,
+              "tag": "a",
+              "id": null,
+              "href": "https://github.com/kennmasing-zuitt/event-booking-system-server",
+              "name": "Server source code: Hollow Hall",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 38,
+              "body": false
+            },
+            {
+              "stop": 26,
+              "tag": "a",
+              "id": null,
+              "href": "https://kisetsuspa.masings.com/",
+              "name": "Inspect demo: Kisetsu Spa",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 39,
+              "body": false
+            },
+            {
+              "stop": 27,
+              "tag": "a",
+              "id": null,
+              "href": "https://github.com/kennmasing-zuitt/kisetsuspa-web",
+              "name": "Source code: Kisetsu Spa",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 40,
+              "body": false
+            },
+            {
+              "stop": 28,
+              "tag": "a",
+              "id": null,
+              "href": "https://www.figma.com/design/rdM885pLqrH995q4N2ArD2",
+              "name": "Figma design: Hiraya",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 41,
+              "body": false
+            },
+            {
+              "stop": 29,
+              "tag": "a",
+              "id": null,
+              "href": "https://airline-booking-system.masings.com/",
+              "name": "Inspect demo: Hiraya",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 42,
+              "body": false
+            },
+            {
+              "stop": 30,
+              "tag": "a",
+              "id": null,
+              "href": "https://github.com/kennmasing-zuitt/airline-booking-system",
+              "name": "Source code: Hiraya",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 43,
+              "body": false
+            },
+            {
+              "stop": 31,
+              "tag": "a",
+              "id": null,
+              "href": "https://altmobility.masings.com/",
+              "name": "Inspect demo: AltMobility",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 44,
+              "body": false
+            },
+            {
+              "stop": 32,
+              "tag": "a",
+              "id": null,
+              "href": "https://github.com/kennmasing-zuitt/b40-capstone1-revamp",
+              "name": "Source code: AltMobility",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 45,
+              "body": false
+            },
+            {
+              "stop": 33,
+              "tag": "a",
+              "id": null,
+              "href": "mailto:kennethmasing@gmail.com",
+              "name": "Email me",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(127, 209, 192)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": false,
+              "domIndex": 46,
+              "body": false
+            },
+            {
+              "stop": 34,
+              "tag": "a",
+              "id": null,
+              "href": "https://github.com/kennmasing-zuitt",
+              "name": "GitHub",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(127, 209, 192)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": false,
+              "domIndex": 47,
+              "body": false
+            },
+            {
+              "stop": 35,
+              "tag": "a",
+              "id": null,
+              "href": "https://www.linkedin.com/in/kennmasing",
+              "name": "LinkedIn",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(127, 209, 192)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": false,
+              "domIndex": 48,
+              "body": false
+            },
+            {
+              "stop": 36,
+              "tag": "a",
+              "id": null,
+              "href": "cv.pdf",
+              "name": "CV (PDF)",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(127, 209, 192)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 49,
+              "body": false
+            },
+            {
+              "stop": 37,
+              "tag": "a",
+              "id": null,
+              "href": "https://www.figma.com/design/vBz92oszjc6LmBYQ8lDVmv",
+              "name": "Figma design file (opens in a new tab)",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(127, 209, 192)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 50,
+              "body": false
+            },
+            {
+              "stop": 38,
+              "tag": "a",
+              "id": null,
+              "href": "https://github.com/kennmasing-zuitt/portfolio-revamp",
+              "name": "Portfolio source on GitHub (opens in a new tab)",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(127, 209, 192)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 51,
+              "body": false
+            }
+          ],
+          "focusShots": [
+            {
+              "label": "rail-link",
+              "selector": ".rail nav a[href=\"#work\"]",
+              "focusVisible": true,
+              "file": ".verify/evidence/pvue-16/focus-rail-link-1440.png",
+              "tag": "a",
+              "id": null,
+              "href": "#work",
+              "name": "02Work",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 24,
+              "body": false
+            },
+            {
+              "label": "project-link",
+              "selector": "#work a[target=\"_blank\"]",
+              "focusVisible": true,
+              "file": ".verify/evidence/pvue-16/focus-project-link-1440.png",
+              "tag": "a",
+              "id": null,
+              "href": "https://staging-hub.masings.com/",
+              "name": "Inspect demo (login on request): Masing's Business Platform",
+              "outlineStyle": "solid",
+              "outlineWidth": "3px",
+              "outlineColor": "rgb(46, 76, 70)",
+              "outlineOffset": "6px",
+              "visible": true,
+              "inViewport": true,
+              "domIndex": 33,
+              "body": false
+            }
+          ],
+          "headings": [
+            {
+              "level": 1,
+              "text": "I drewbuildings.",
+              "id": "hero-heading"
+            },
+            {
+              "level": 2,
+              "text": "Story",
+              "id": "story-heading"
+            },
+            {
+              "level": 3,
+              "text": "BS Architecture, UST",
+              "id": null
+            },
+            {
+              "level": 3,
+              "text": "Licensed architect",
+              "id": null
+            },
+            {
+              "level": 3,
+              "text": "Zuitt bootcamp",
+              "id": null
+            },
+            {
+              "level": 3,
+              "text": "Theoria Medical",
+              "id": null
+            },
+            {
+              "level": 3,
+              "text": "Masing’s + Agentic Loop",
+              "id": null
+            },
+            {
+              "level": 3,
+              "text": "Theoria Medical",
+              "id": "experience-theoria"
+            },
+            {
+              "level": 4,
+              "text": "Led",
+              "id": null
+            },
+            {
+              "level": 4,
+              "text": "Shipped",
+              "id": null
+            },
+            {
+              "level": 4,
+              "text": "Ran",
+              "id": null
+            },
+            {
+              "level": 2,
+              "text": "Selected work",
+              "id": "work-heading"
+            },
+            {
+              "level": 3,
+              "text": "Masing's Business Platform",
+              "id": null
+            },
+            {
+              "level": 3,
+              "text": "Agentic Loop",
+              "id": null
+            },
+            {
+              "level": 3,
+              "text": "Hollow Hall",
+              "id": null
+            },
+            {
+              "level": 3,
+              "text": "Kisetsu Spa",
+              "id": null
+            },
+            {
+              "level": 3,
+              "text": "Hiraya",
+              "id": null
+            },
+            {
+              "level": 3,
+              "text": "AltMobility",
+              "id": null
+            },
+            {
+              "level": 2,
+              "text": "AI does the legwork.",
+              "id": "how-heading"
+            },
+            {
+              "level": 2,
+              "text": "Toolbelt",
+              "id": "toolbelt-heading"
+            },
+            {
+              "level": 3,
+              "text": "Frontend",
+              "id": null
+            },
+            {
+              "level": 3,
+              "text": "Backend & Data",
+              "id": null
+            },
+            {
+              "level": 3,
+              "text": "Cloud & DevOps",
+              "id": null
+            },
+            {
+              "level": 3,
+              "text": "AI & Automation",
+              "id": null
+            },
+            {
+              "level": 2,
+              "text": "Let's build.",
+              "id": "contact-heading"
+            }
+          ],
+          "outline": {
+            "h1": 1,
+            "count": 25,
+            "problems": [],
+            "ok": true
+          },
+          "sections": [
+            {
+              "id": "top",
+              "tag": "section",
+              "labelledby": "hero-heading",
+              "heading": "I drewbuildings.",
+              "headingTag": "h1",
+              "ownHeadings": 1
+            },
+            {
+              "id": "story",
+              "tag": "section",
+              "labelledby": "story-heading",
+              "heading": "Story",
+              "headingTag": "h2",
+              "ownHeadings": 1
+            },
+            {
+              "id": "work",
+              "tag": "section",
+              "labelledby": "work-heading",
+              "heading": "Selected work",
+              "headingTag": "h2",
+              "ownHeadings": 1
+            },
+            {
+              "id": "how-i-work",
+              "tag": "section",
+              "labelledby": "how-heading",
+              "heading": "AI does the legwork.",
+              "headingTag": "h2",
+              "ownHeadings": 1
+            },
+            {
+              "id": "toolbelt",
+              "tag": "section",
+              "labelledby": "toolbelt-heading",
+              "heading": "Toolbelt",
+              "headingTag": "h2",
+              "ownHeadings": 1
+            },
+            {
+              "id": "contact",
+              "tag": "footer",
+              "labelledby": "contact-heading",
+              "heading": "Let's build.",
+              "headingTag": "h2",
+              "ownHeadings": 1
+            }
+          ],
+          "images": {
+            "total": 45,
+            "informative": [
+              {
+                "src": "assets/media/agentic-loop-diagram.webp",
+                "alt": "Agentic Loop multi-agent architecture diagram",
+                "rendered": true,
+                "inLink": false,
+                "linkName": null,
+                "role": null
+              }
+            ],
+            "decorativeCount": 44,
+            "decorativeInLinks": 20,
+            "exceptions": []
+          },
+          "reducedMotion": {
+            "reduce": [
+              {
+                "autoplay": false,
+                "paused": true,
+                "poster": "assets/media/staging-hub-poster.jpg",
+                "src": null,
+                "sourceAttr": false,
+                "readyState": 0
+              },
+              {
+                "autoplay": false,
+                "paused": true,
+                "poster": "assets/media/hollow-hall-poster.jpg",
+                "src": null,
+                "sourceAttr": false,
+                "readyState": 0
+              },
+              {
+                "autoplay": false,
+                "paused": true,
+                "poster": "assets/media/kisetsu-spa-poster.jpg",
+                "src": null,
+                "sourceAttr": false,
+                "readyState": 0
+              },
+              {
+                "autoplay": false,
+                "paused": true,
+                "poster": "assets/media/hiraya-poster.jpg",
+                "src": null,
+                "sourceAttr": false,
+                "readyState": 0
+              },
+              {
+                "autoplay": false,
+                "paused": true,
+                "poster": "assets/media/altmobility-poster.jpg",
+                "src": null,
+                "sourceAttr": false,
+                "readyState": 0
+              }
+            ],
+            "noPreference": [
+              {
+                "autoplay": true,
+                "paused": false,
+                "poster": "assets/media/staging-hub-poster.jpg",
+                "src": "http://127.0.0.1:45229/assets/media/staging-hub.mp4",
+                "sourceAttr": true,
+                "readyState": 4
+              },
+              {
+                "autoplay": true,
+                "paused": true,
+                "poster": "assets/media/hollow-hall-poster.jpg",
+                "src": "http://127.0.0.1:45229/assets/media/hollow-hall.mp4",
+                "sourceAttr": true,
+                "readyState": 4
+              },
+              {
+                "autoplay": true,
+                "paused": true,
+                "poster": "assets/media/kisetsu-spa-poster.jpg",
+                "src": "http://127.0.0.1:45229/assets/media/kisetsu-spa.mp4",
+                "sourceAttr": true,
+                "readyState": 4
+              },
+              {
+                "autoplay": true,
+                "paused": true,
+                "poster": "assets/media/hiraya-poster.jpg",
+                "src": "http://127.0.0.1:45229/assets/media/hiraya.mp4",
+                "sourceAttr": true,
+                "readyState": 4
+              },
+              {
+                "autoplay": true,
+                "paused": true,
+                "poster": "assets/media/altmobility-poster.jpg",
+                "src": "http://127.0.0.1:45229/assets/media/altmobility.mp4",
+                "sourceAttr": true,
+                "readyState": 4
+              }
+            ]
+          }
+        },
+        "errors": {
+          "pageErrors": [],
+          "requests": 1005,
+          "failedLocal": [],
+          "hosts": [
+            "127.0.0.1:45229",
+            "fonts.googleapis.com",
+            "fonts.gstatic.com"
+          ],
+          "strayHosts": [],
+          "canceledByNavigation": [],
+          "externalFailed": [],
+          "dist": {
+            "files": 52,
+            "publicFiles": 49,
+            "unexpected": [],
+            "starter": []
+          }
+        }
+      }
+    }
+  ]
+}

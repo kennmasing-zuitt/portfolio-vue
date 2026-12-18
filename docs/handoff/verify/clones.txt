@@ -1,0 +1,8 @@
+before (git status --porcelain, line counts):
+portfolio-vue-source
+0
+portfolio-vue-reference
+0
+after:
+portfolio-vue-source after: 0 changed files
+portfolio-vue-reference after: 0 changed files

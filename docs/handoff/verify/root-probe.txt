@@ -1,0 +1,10 @@
+{
+  "target": "http://127.0.0.1:45229/",
+  "url": "http://127.0.0.1:45229/",
+  "title": "Kenneth Masing: Full-Stack & AI Engineer",
+  "brokenImages": 0,
+  "images": 45,
+  "cvHref": "http://127.0.0.1:45229/cv.pdf",
+  "firstVideoPoster": "http://127.0.0.1:45229/assets/media/staging-hub-poster.jpg",
+  "failedResponses": []
+}

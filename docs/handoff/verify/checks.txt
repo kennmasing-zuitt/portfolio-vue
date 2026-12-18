@@ -1,0 +1,69 @@
+$ npm ci
+npm warn deprecated glob@13.0.7: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+
+added 190 packages, and audited 191 packages in 8s
+
+48 packages are looking for funding
+  run `npm fund` for details
+
+5 moderate severity vulnerabilities
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+exit=0
+
+$ npm run lint
+
+> portfolio-vue@0.0.0 lint
+> eslint .
+
+exit=0
+
+$ npm run format:check
+
+> portfolio-vue@0.0.0 format:check
+> prettier --check .
+
+Checking formatting...
+All matched files use Prettier code style!
+exit=0
+
+$ npm test
+
+> portfolio-vue@0.0.0 test
+> vitest run
+
+
+ RUN  v5.1.2 /home/masings/projects/portfolio-vue
+
+
+ Test Files  20 passed (20)
+      Tests  202 passed (202)
+   Start at  18:00:28
+   Duration  18.26s (environment 61%, tests 22%, import 9%, transform 6%, setup 1%, worker 1%)
+
+Environment  jsdom was created 20 times · 28.50s total, 61% of tracked time
+             create it once per worker with pool: 'vmThreads' (keeps per-file isolation) or isolate: false (shares it across files)
+             learn more: https://vitest.dev/guide/improving-performance#test-environments
+
+exit=0
+
+$ npm run build
+
+> portfolio-vue@0.0.0 build
+> vite build
+
+vite v8.4.0 building client environment for production...
+transforming...
+✓ 42 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                  1.89 kB │ gzip:  0.77 kB
+dist/assets/index-D7P7e0n9.css  32.05 kB │ gzip:  7.02 kB
+dist/assets/index-CVObjwD_.js   93.36 kB │ gzip: 34.66 kB
+
+✓ built in 601ms
+exit=0
+
