@@ -1,5 +1,24 @@
-# Vue 3 + Vite
+# portfolio-vue
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+Vue 3 port of the portfolio at https://kenneth.masings.com. Single page, hash navigation, no backend.
+Status: app shell only (five section placeholders with the published ids). Content, tokens and media arrive in
+later tickets; see `AGENTS.md` for the rules and `docs/migration/README.md` for the reference capture.
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+## Commands (Node 22)
+
+    npm ci
+    npm run dev          Vite dev server
+    npm run build        production build into dist/
+    npm run lint
+    npm run format:check
+    npm test             Vitest, one run
+    npm run verify -- help
+
+## Structure
+
+    src/App.vue               shell: skip link, main#main (story, work, how-i-work, toolbelt), footer#contact
+    src/sections/             one component per section
+    src/lib/location.js       unknown-URL rule: any path other than / becomes /, known #section kept
+    src/composables/          useEventListener (listener removed on unmount)
+    src/shell/                useLocationGuard (applies the rule at mount and on popstate)
+    scripts/verify/           verify CLI (see AGENTS.md)

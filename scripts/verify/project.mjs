@@ -1,0 +1,368 @@
+// verify project layer for portfolio-vue: builds the app, serves the production build with
+// `vite preview`, and drives it in headless Chrome. Core and CLI come unchanged from the
+// Hermes skill `verify-core` (version 1); only this file is project specific.
+//
+// Commands: up, doctor, down, go, shot, text, eval, reset (generic) + flow, fit (here).
+import { createHash } from "node:crypto";
+import { execFileSync } from "node:child_process";
+import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
+import { join, relative } from "node:path";
+import {
+    VerifyError,
+    freePort,
+    isAlive,
+    sleep,
+    sourceRevision,
+    waitForHttp,
+    widths,
+} from "./core.mjs";
+
+// Section anchors that exist in the shell, in page order (main > four sections, then footer).
+export const ANCHORS = ["story", "work", "how-i-work", "toolbelt", "contact"];
+const TITLE = "Kenneth Masing: Full-Stack & AI Engineer";
+const STARTER_TEXT = /Hollow Hall|Count:|Add One|About/;
+
+// ---------- build record: what is in dist/, not only which source built it ----------
+
+const buildFile = (root) => join(root, ".verify", "build.json");
+const pendingFile = (root) => join(root, ".verify", "pending.json");
+
+export function distDigest(root) {
+    const dist = join(root, "dist");
+    if (!existsSync(dist)) return null;
+    const hash = createHash("sha256");
+    const walk = (dir) => {
+        for (const entry of readdirSync(dir, { withFileTypes: true }).sort((a, b) =>
+            a.name.localeCompare(b.name),
+        )) {
+            const path = join(dir, entry.name);
+            if (entry.isDirectory()) walk(path);
+            else hash.update(relative(dist, path)).update("\0").update(readFileSync(path));
+        }
+    };
+    walk(dist);
+    return hash.digest("hex");
+}
+
+function readBuildRecord(root) {
+    return existsSync(buildFile(root)) ? JSON.parse(readFileSync(buildFile(root), "utf8")) : null;
+}
+
+// ---------- cleanup of what startApp started, until `up` exits 0 ----------
+
+function killGroup(pid) {
+    if (!isAlive(pid)) return;
+    try {
+        process.kill(-pid, "SIGTERM");
+    } catch {
+        try {
+            process.kill(pid, "SIGTERM");
+        } catch {
+            // already gone
+        }
+    }
+}
+
+// The core starts Chrome after startApp returns and saves state later. Until `up` exits 0
+// every recorded group is stopped on a non-zero exit, SIGINT or SIGTERM.
+function guardUp(root) {
+    const cleanup = () => {
+        const pids = [];
+        if (existsSync(pendingFile(root)))
+            pids.push(...JSON.parse(readFileSync(pendingFile(root), "utf8")).pids);
+        const state = join(root, ".verify", "state.json");
+        if (existsSync(state)) {
+            for (const p of Object.values(JSON.parse(readFileSync(state, "utf8")).processes ?? {}))
+                pids.push(p.pid);
+        }
+        pids.forEach(killGroup);
+        rmSync(pendingFile(root), { force: true });
+        rmSync(state, { force: true });
+    };
+    process.once("exit", (code) => {
+        if (code === 0) rmSync(pendingFile(root), { force: true });
+        else cleanup();
+    });
+    for (const [signal, code] of [
+        ["SIGINT", 130],
+        ["SIGTERM", 143],
+    ]) {
+        process.once(signal, () => {
+            cleanup();
+            process.exit(code);
+        });
+    }
+}
+
+// ---------- page helpers ----------
+
+async function settle(page) {
+    await page.until(`document.querySelector("#main")`, "the app to render");
+    await page.run(`document.fonts.ready.then(() => true)`);
+    await sleep(200);
+}
+
+// Navigates by URL (the app has no router and no in-memory state, so a load is fine).
+async function go(page, path) {
+    const origin = await page.run("location.origin");
+    if (!origin || origin === "null")
+        throw new VerifyError("The page is not on the app.", "Run `reset`.");
+    await page.navigate(new URL(path, origin).href);
+    await settle(page);
+    return {
+        path: await page.run("location.pathname + location.search"),
+        hash: await page.run("location.hash"),
+        h1: await page.run(`document.querySelector("h1")?.innerText ?? null`),
+    };
+}
+
+const check = (name, ok, detail) => ({
+    check: name,
+    ok: Boolean(ok),
+    ...(detail ? { detail } : {}),
+});
+
+// Facts about the shell the flows and doctor both read.
+const SHELL_FACTS = `(() => ({
+    title: document.title,
+    main: Boolean(document.querySelector("main#main")),
+    order: [...document.querySelectorAll("main#main > section[id], body footer[id]")].map((e) => e.id),
+    headings: [...document.querySelectorAll("h2")].map((e) => e.textContent.trim()),
+    text: document.body.innerText,
+    skip: document.querySelector("a.skip-link")?.getAttribute("href") ?? null,
+    overflow: document.documentElement.scrollWidth - window.innerWidth,
+}))()`;
+
+function shellChecks(f) {
+    return [
+        check("title is the portfolio title", f.title === TITLE, f.title),
+        check("main#main present", f.main),
+        check(
+            "anchors in order",
+            JSON.stringify(f.order) === JSON.stringify(ANCHORS),
+            f.order.join(","),
+        ),
+        check("skip link targets #main", f.skip === "#main", String(f.skip)),
+        check("no starter text", !STARTER_TEXT.test(f.text)),
+    ];
+}
+
+// ---------- flows ----------
+
+const flows = {
+    shell: {
+        about: "Home at /: portfolio title, main#main, five anchors in order, no starter text.",
+        async run(page, { shot }) {
+            const where = await go(page, "/");
+            const facts = await page.run(SHELL_FACTS);
+            const steps = [
+                check("path is /", where.path === "/", where.path),
+                ...shellChecks(facts),
+            ];
+            const file = await shot("shell");
+            return { steps, files: [file] };
+        },
+    },
+    anchors: {
+        about: "Opens /#story, /#work, /#how-i-work, /#toolbelt, /#contact: hash kept, target exists.",
+        async run(page, { shot }) {
+            const steps = [];
+            let file;
+            for (const id of ANCHORS) {
+                const where = await go(page, `/#${id}`);
+                const target = await page.run(
+                    `Boolean(document.getElementById(${JSON.stringify(id)}))`,
+                );
+                steps.push(
+                    check(
+                        `/#${id} keeps its hash on /`,
+                        where.path === "/" && where.hash === `#${id}`,
+                        `${where.path}${where.hash}`,
+                    ),
+                    check(`#${id} exists`, target),
+                );
+                file = await shot(`anchor-${id}`);
+            }
+            return { steps, files: [file] };
+        },
+    },
+    "unknown-url": {
+        about: "Opens /does-not-exist and /about#work: replaced with / (known hash kept), shell still shown.",
+        async run(page, { shot }) {
+            const steps = [];
+            await go(page, "/does-not-exist");
+            await page.until(`location.pathname === "/"`, "the unknown path to be replaced");
+            steps.push(
+                check(
+                    "/does-not-exist -> /",
+                    await page.run(`location.pathname === "/" && location.hash === ""`),
+                ),
+            );
+            steps.push(
+                check(
+                    "shell still shown",
+                    await page.run(`Boolean(document.querySelector("#story"))`),
+                ),
+            );
+            await go(page, "/about#work");
+            await page.until(`location.pathname === "/"`, "/about to be replaced");
+            steps.push(
+                check(
+                    "/about#work -> /#work",
+                    await page.run(`location.pathname + location.hash === "/#work"`),
+                    await page.run("location.pathname + location.hash"),
+                ),
+            );
+            steps.push(
+                check("no About page", await page.run(`!/About/.test(document.body.innerText)`)),
+            );
+            const file = await shot("unknown-url");
+            return { steps, files: [file] };
+        },
+    },
+};
+
+async function flowCommand(args, { withPage, root, rel }) {
+    if (args.list) {
+        return {
+            ok: true,
+            flows: Object.entries(flows).map(([name, f]) => ({ name, about: f.about })),
+        };
+    }
+    const name = args._[0];
+    const flow = flows[name];
+    if (!flow) throw new VerifyError(`Unknown flow "${name}".`, "Run `flow --list`.");
+    return withPage(async (page, state) => {
+        const dir = join(root, state.evidence);
+        mkdirSync(dir, { recursive: true });
+        const results = [];
+        for (const width of widths(args.width, "390,1440")) {
+            await page.setWidth(width);
+            const shot = async (label) => {
+                await settle(page);
+                const [file] = await page.screenshot(join(dir, `${label}-${width}.png`));
+                return rel(file);
+            };
+            const result = await flow.run(page, { shot, width });
+            results.push({ width, ok: result.steps.every((s) => s.ok), ...result });
+        }
+        const failures = page.consoleErrors.length;
+        return {
+            ok: results.every((r) => r.ok) && failures === 0,
+            flow: name,
+            results,
+        };
+    });
+}
+
+// `fit wide`: no horizontal overflow at 1440 and 1920, and every anchor target exists.
+async function fitCommand(args, { withPage }) {
+    if (args._[0] !== "wide") throw new VerifyError("Unknown fit.", "Use `fit wide`.");
+    return withPage(async (page) => {
+        const checks = [];
+        for (const width of [1440, 1920]) {
+            await page.setWidth(width);
+            await go(page, "/");
+            const f = await page.run(SHELL_FACTS);
+            checks.push(
+                check(
+                    `no horizontal overflow at ${width}`,
+                    f.overflow <= 0,
+                    `scrollWidth - innerWidth = ${f.overflow}`,
+                ),
+            );
+            checks.push(
+                check(
+                    `anchors in order at ${width}`,
+                    JSON.stringify(f.order) === JSON.stringify(ANCHORS),
+                    f.order.join(","),
+                ),
+            );
+        }
+        return { ok: checks.every((c) => c.ok), checks };
+    });
+}
+
+export default {
+    name: "portfolio-vue",
+    defaultWidths: "390,1440",
+    settle,
+    go,
+
+    async startApp(instance, args) {
+        const root = instance.root;
+        mkdirSync(join(root, ".verify"), { recursive: true });
+        guardUp(root);
+        let revision;
+        if (args["no-build"]) {
+            const record = readBuildRecord(root);
+            const digest = distDigest(root);
+            if (!record || !digest) {
+                throw new VerifyError(
+                    "No verified build to reuse.",
+                    "Run `up` without --no-build.",
+                );
+            }
+            if (record.digest !== digest) {
+                throw new VerifyError(
+                    "dist/ is not the build `up` made (its files changed since).",
+                    "Run `up` without --no-build.",
+                );
+            }
+            revision = record.revision;
+        } else {
+            revision = sourceRevision(root);
+            try {
+                execFileSync("npm", ["run", "build"], { cwd: root, stdio: "pipe" });
+            } catch (err) {
+                throw new VerifyError(
+                    `build failed: ${String(err.stdout ?? err.message).slice(-600)}`,
+                    "Fix the build, then `up` again.",
+                );
+            }
+            writeFileSync(
+                buildFile(root),
+                JSON.stringify({ revision, digest: distDigest(root) }, null, 2) + "\n",
+            );
+        }
+        const port = await freePort();
+        const proc = instance.start("app", join(root, "node_modules", ".bin", "vite"), [
+            "preview",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            String(port),
+            "--strictPort",
+        ]);
+        writeFileSync(pendingFile(root), JSON.stringify({ pids: [proc.pid] }) + "\n");
+        const base = `http://127.0.0.1:${port}/`;
+        await waitForHttp(base, "the app");
+        return { ...proc, base, revision };
+    },
+
+    async doctor(page) {
+        const facts = await page.run(SHELL_FACTS);
+        const checks = shellChecks(facts);
+        const root = join(import.meta.dirname, "..", "..");
+        const record = readBuildRecord(root);
+        checks.push(
+            check(
+                "dist/ matches the build `up` made",
+                record && record.digest === distDigest(root),
+                record ? undefined : "no build record",
+            ),
+        );
+        return { checks };
+    },
+
+    help: [
+        "flow --list                        list flows (shell, anchors, unknown-url)",
+        "flow <name> [--width 390,1440]     run a flow at each width; screenshots go to the evidence folder",
+        "fit wide                           no horizontal overflow at 1440 and 1920, anchors present",
+    ],
+
+    commands: {
+        flow: flowCommand,
+        fit: fitCommand,
+    },
+};

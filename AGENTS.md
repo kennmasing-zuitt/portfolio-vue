@@ -6,8 +6,9 @@ repository owner (Kenneth). If this file and a ticket disagree, stop and ask in 
 ## What this repository is
 
 The Vue 3 port of the live portfolio at https://kenneth.masings.com (source: `portfolio-revamp`, a static HTML/CSS/JS site).
-The existing files in `src/`, `DESIGN.md` and `docs/design/` are a leftover "Hollow Hall" starter. They are NOT the
-authority for the portfolio; replace them only when the ticket that owns them says so. Docs that describe the
+`src/` is now the portfolio app shell (PVUE-3): five section placeholders with the published ids and headings.
+The Hollow Hall starter, its theme and `docs/design/` are gone. Content, tokens, fonts and media still come from
+the live site and arrive with PVUE-4 to PVUE-9. Docs that describe the
 portfolio live in `docs/migration/` (start at `docs/migration/README.md`).
 
 ## Source of truth and reference repositories
@@ -83,7 +84,25 @@ built-ins only. They are not repo tooling: not in `package.json`, not run by CI,
     npm ci
     npm run lint
     npm run format:check
-    npm test --if-present
+    npm test
     npm run build
 
-`npm test` and `npm run verify` do not exist until PVUE-3. Use Node 22.
+Use Node 22. `npm test` runs Vitest once (jsdom, `src/**/*.test.js`). CI (`.github/workflows/ci.yml`) runs the
+same five commands on pull requests only; there is no deployment workflow.
+
+## Verify CLI
+
+`npm run verify -- <command>` builds the app, serves the production build with `vite preview` and drives it in
+headless Chrome (needs a Chromium under `~/.cache/ms-playwright` or `CHROME_BIN`). `scripts/verify/core.mjs` and
+`cli.mjs` are copies of the Hermes skill `verify-core` (version 1): change the skill first, not these files.
+`scripts/verify/project.mjs` is this repository's layer.
+
+    npm run verify -- up --label <name>      build, serve, open Chrome; evidence in .verify/evidence/<name>/
+    npm run verify -- doctor                 processes, build freshness, shell checks
+    npm run verify -- eval "<js>"            run JavaScript in the page
+    npm run verify -- flow --list            flows: shell, anchors, unknown-url
+    npm run verify -- flow <name> --width 390,1440
+    npm run verify -- fit wide               no horizontal overflow at 1440 and 1920, anchors present
+    npm run verify -- down                   stop what `up` started (evidence is kept)
+
+`.verify/` is git-ignored. New sections add their own flow to `project.mjs`.
