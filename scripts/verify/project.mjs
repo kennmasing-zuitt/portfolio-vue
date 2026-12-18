@@ -186,6 +186,143 @@ const flows = {
             return { steps, files: [file] };
         },
     },
+    assets: {
+        about: "Tokens, fonts and static assets (PVUE-4): computed styles, HTTP 200 for every public file, request hosts.",
+        async run(page, { shot, root }) {
+            await go(page, "/");
+            const steps = [];
+
+            // Tokens and global styles, read from the browser.
+            const css = await page.run(`(() => {
+                const root = getComputedStyle(document.documentElement);
+                const body = getComputedStyle(document.body);
+                const probe = document.createElement("div");
+                probe.className = "mode-deep";
+                document.body.append(probe);
+                const deep = getComputedStyle(probe).getPropertyValue("--color-background").trim();
+                probe.remove();
+                return {
+                    primary: root.getPropertyValue("--color-primary").trim(),
+                    text: root.getPropertyValue("--color-text").trim(),
+                    bodyBackground: body.backgroundColor,
+                    bodyFont: body.fontFamily,
+                    deep,
+                };
+            })()`);
+            steps.push(
+                check("--color-primary is #f2d378", css.primary === "#f2d378", css.primary),
+                check("--color-text is #14304f", css.text === "#14304f", css.text),
+                check(
+                    "body background is rgb(233, 239, 245)",
+                    css.bodyBackground === "rgb(233, 239, 245)",
+                    css.bodyBackground,
+                ),
+                check(
+                    "body font starts with Instrument Sans",
+                    css.bodyFont.startsWith('"Instrument Sans"'),
+                    css.bodyFont,
+                ),
+                check(".mode-deep background is #173b6c", css.deep === "#173b6c", css.deep),
+            );
+
+            // Fonts: force each family to load, then read what the browser has.
+            const fonts = await page.run(`(async () => {
+                const wanted = [
+                    ["400", "Gloock"],
+                    ["400", "Instrument Sans"],
+                    ["600", "Instrument Sans"],
+                    ["700", "Instrument Sans"],
+                    ["400", "JetBrains Mono"],
+                    ["400", "Silkscreen"],
+                ];
+                const out = [];
+                for (const [weight, family] of wanted) {
+                    const faces = await document.fonts.load(weight + ' 16px "' + family + '"');
+                    out.push({ face: weight + " " + family, loaded: faces.length > 0 &&
+                        document.fonts.check(weight + ' 16px "' + family + '"') });
+                }
+                return out;
+            })()`);
+            for (const f of fonts) {
+                steps.push(check(`font loaded: ${f.face}`, f.loaded));
+            }
+
+            // Every file under public/ is served as itself (status, type, byte length).
+            const publicDir = join(root, "public");
+            const files = [];
+            const walk = (dir) => {
+                for (const entry of readdirSync(dir, { withFileTypes: true })) {
+                    const path = join(dir, entry.name);
+                    if (entry.isDirectory()) walk(path);
+                    else
+                        files.push({
+                            url: "/" + relative(publicDir, path),
+                            bytes: readFileSync(path).length,
+                        });
+                }
+            };
+            walk(publicDir);
+            const served = await page.run(`(async () => {
+                const out = [];
+                for (const f of ${JSON.stringify(files)}) {
+                    const res = await fetch(f.url, { cache: "no-store" });
+                    const body = await res.arrayBuffer();
+                    out.push({ url: f.url, expected: f.bytes, status: res.status,
+                        type: res.headers.get("content-type"), bytes: body.byteLength });
+                }
+                return out;
+            })()`);
+            const bad = served.filter(
+                (s) =>
+                    s.status !== 200 || /text\/html/.test(s.type ?? "") || s.bytes !== s.expected,
+            );
+            steps.push(
+                check(
+                    `${served.length} public files served with HTTP 200, own type and size`,
+                    served.length === files.length && files.length === 49 && bad.length === 0,
+                    bad.length ? JSON.stringify(bad) : `${served.length} files`,
+                ),
+            );
+
+            // Posters decode as images.
+            const posters = await page.run(`(async () => {
+                const out = {};
+                for (const name of ["altmobility", "hiraya", "hollow-hall", "kisetsu-spa", "staging-hub"]) {
+                    const img = new Image();
+                    img.src = "/assets/media/" + name + "-poster.jpg";
+                    await img.decode();
+                    out[name] = [img.naturalWidth, img.naturalHeight];
+                }
+                return out;
+            })()`);
+            steps.push(
+                check(
+                    "five posters decode (560 wide, 364 high, hiraya 307 high)",
+                    Object.entries(posters).every(
+                        ([n, [w, h]]) => w === 560 && h === (n === "hiraya" ? 307 : 364),
+                    ),
+                    JSON.stringify(posters),
+                ),
+            );
+
+            // Request hosts after load: the preview origin and the font services only.
+            const hosts = await page.run(`[...new Set(performance.getEntriesByType("resource")
+                .map((e) => new URL(e.name).host))]`);
+            const origin = new URL(await page.run("location.origin")).host;
+            const allowed = [origin, "fonts.googleapis.com", "fonts.gstatic.com"];
+            steps.push(
+                check(
+                    "request hosts are the preview origin and the Google font services",
+                    hosts.every((h) => allowed.includes(h)) &&
+                        !hosts.includes("kenneth.masings.com"),
+                    hosts.join(", "),
+                ),
+            );
+
+            const file = await shot("assets");
+            return { steps, files: [file] };
+        },
+    },
     "unknown-url": {
         about: "Opens /does-not-exist and /about#work: replaced with / (known hash kept), shell still shown.",
         async run(page, { shot }) {
@@ -243,7 +380,7 @@ async function flowCommand(args, { withPage, root, rel }) {
                 const [file] = await page.screenshot(join(dir, `${label}-${width}.png`));
                 return rel(file);
             };
-            const result = await flow.run(page, { shot, width });
+            const result = await flow.run(page, { shot, width, root });
             results.push({ width, ok: result.steps.every((s) => s.ok), ...result });
         }
         const failures = page.consoleErrors.length;
@@ -356,7 +493,7 @@ export default {
     },
 
     help: [
-        "flow --list                        list flows (shell, anchors, unknown-url)",
+        "flow --list                        list flows (shell, anchors, assets, unknown-url)",
         "flow <name> [--width 390,1440]     run a flow at each width; screenshots go to the evidence folder",
         "fit wide                           no horizontal overflow at 1440 and 1920, anchors present",
     ],

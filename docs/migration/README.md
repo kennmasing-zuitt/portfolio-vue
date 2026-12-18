@@ -8,6 +8,7 @@ The live site is the authority; the `portfolio-revamp` source at `632236d` was b
 | `reference-snapshot.md` / `.json` | Source commit, live-vs-source result for all 54 files, screenshot manifest, tool versions |
 | `content-inventory.md` | Sections, copy, 6 project cards in order, navigation, links, contact, résumé, hidden states per breakpoint |
 | `assets-inventory.md` | CSS tokens, fonts, 31 SVG icons, 5 MP4 + poster pairs, other media, metadata, live vs source |
+| `assets-carryover.md` | Where tokens, CSS, fonts and the 49 static files live now (PVUE-4), hash checks, what was not copied, Hollow Hall inventory |
 | `behavior-checklist.md` | Mobile dialog, scroll highlighting, footer CTA, reduced motion, hash navigation, external links |
 | `screenshots/` | Real renders of the live site (1440 and 390 full page, menu open, rail, footer CTA, reduced motion) and `manifest.json` |
 | `capture/` | `capture.mjs`, `compare.mjs` and their raw output: `probe-results.json`, `live-vs-source.json` |
