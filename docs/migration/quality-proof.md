@@ -73,6 +73,10 @@ Automated checks of the served page at 390 and 1440 (a full WCAG audit and scree
   [project link 1440](screenshots/pvue-15/focus-project-link-1440.png),
   [project link 390](screenshots/pvue-15/focus-project-link-390.png),
   [menu button](screenshots/pvue-15/focus-menu-button-390.png), [dialog open](screenshots/pvue-15/dialog-open-390.png).
+  `site.css` sets `scroll-behavior: smooth`, so a plain `focus()` scrolls after the read. The flow therefore calls
+  `scrollIntoView({block: "center", behavior: "instant"})` and `focus({preventScroll: true})` before each shot, and a focus
+  step fails unless the element is in the viewport (`inViewport` is also checked in `src/quality.test.js`). Each of the
+  four focus images was looked at and shows the 3px outline on the named element.
 - Dialog (390): a native `<dialog>` opened with `showModal()` (`:modal` is true); the toggle has `aria-label`,
   `aria-controls="mobile-menu"` and `aria-expanded` (false, true while open, false again). Focus moves to the close button
   on open; 11 Tab presses stay inside and end on it; Escape closes and returns focus to the toggle. `flow dialog-media`
