@@ -1,0 +1,19 @@
+
+> portfolio-vue@0.0.0 test
+> vitest run
+
+
+ RUN  v5.1.2 /home/masings/projects/portfolio-vue
+
+
+ Test Files  19 passed (19)
+      Tests  187 passed (187)
+   Start at  17:27:26
+   Duration  19.20s (environment 60%, tests 22%, import 10%, transform 6%, setup 1%, worker 1%)
+
+Environment  jsdom was created 19 times · 29.64s total, 60% of tracked time
+             create it once per worker with pool: 'vmThreads' (keeps per-file isolation) or isolate: false (shares it across files)
+             learn more: https://vitest.dev/guide/improving-performance#test-environments
+
+
+exit=0

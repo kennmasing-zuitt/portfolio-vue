@@ -1,0 +1,166 @@
+{
+  "ok": true,
+  "flow": "dialog-media",
+  "results": [
+    {
+      "width": 390,
+      "ok": true,
+      "steps": [
+        {
+          "check": "D1 closed: dialog closed, aria-expanded false, no menu-open",
+          "ok": true,
+          "detail": "{\"open\":false,\"expanded\":\"false\",\"menuOpen\":false,\"bodyOverflow\":\"visible\",\"active\":\"body\",\"inside\":false,\"focusable\":11}"
+        },
+        {
+          "check": "D2 click opens the modal dialog: open, aria-expanded true, menu-open",
+          "ok": true,
+          "detail": "{\"open\":true,\"expanded\":\"true\",\"menuOpen\":true,\"bodyOverflow\":\"hidden\",\"active\":\"button#menu-close\",\"inside\":true,\"focusable\":11}"
+        },
+        {
+          "check": "D3 focus moves to #menu-close",
+          "ok": true,
+          "detail": "button#menu-close"
+        },
+        {
+          "check": "D4 background scroll locked: body overflow hidden while open",
+          "ok": true,
+          "detail": "hidden"
+        },
+        {
+          "check": "D6 eleven focusable items",
+          "ok": true,
+          "detail": "11"
+        },
+        {
+          "check": "D7 Tab x12: five section links, CTA, cv.pdf, three externals, wraps to #menu-close, then the first link",
+          "ok": true,
+          "detail": "a[href=\"#story\"] | a[href=\"#work\"] | a[href=\"#how-i-work\"] | a[href=\"#toolbelt\"] | a[href=\"#contact\"] | a[href=\"#contact\"] | a[href=\"cv.pdf\"] | a[href=\"https://github.com/kennmasing-zuitt\"] | a[href=\"https://www.linkedin.com/in/kennmasing\"] | a[href=\"mailto:kennethmasing@gmail.com\"] | button#menu-close | a[href=\"#story\"]"
+        },
+        {
+          "check": "D7 focus stayed inside #mobile-menu on all 12 presses",
+          "ok": true,
+          "detail": "true,true,true,true,true,true,true,true,true,true,true,true"
+        },
+        {
+          "check": "D8 Shift+Tab from #menu-close wraps to the last link (mailto)",
+          "ok": true,
+          "detail": "a[href=\"mailto:kennethmasing@gmail.com\"]"
+        },
+        {
+          "check": "D9 Escape closes: aria-expanded false, no menu-open, focus on the toggle",
+          "ok": true,
+          "detail": "{\"open\":false,\"expanded\":\"false\",\"menuOpen\":false,\"bodyOverflow\":\"visible\",\"active\":\"button#menu-toggle\",\"inside\":false,\"focusable\":11}"
+        },
+        {
+          "check": "D4 scroll unlocked after close",
+          "ok": true,
+          "detail": "visible"
+        },
+        {
+          "check": "D10 close button: same end state as Escape",
+          "ok": true,
+          "detail": "{\"open\":false,\"expanded\":\"false\",\"menuOpen\":false,\"bodyOverflow\":\"visible\",\"active\":\"button#menu-toggle\",\"inside\":false,\"focusable\":11}"
+        },
+        {
+          "check": "D11 link click closes the dialog, goes to #work, focus on the toggle",
+          "ok": true,
+          "detail": "{\"open\":false,\"expanded\":\"false\",\"menuOpen\":false,\"bodyOverflow\":\"visible\",\"active\":\"button#menu-toggle\",\"inside\":false,\"focusable\":11,\"hash\":\"#work\",\"top\":84}"
+        },
+        {
+          "check": "D13 resize 390 to 1440 closes the open dialog",
+          "ok": true,
+          "detail": "{\"open\":false,\"expanded\":\"false\",\"menuOpen\":false,\"bodyOverflow\":\"visible\",\"active\":\"body\",\"inside\":false,\"focusable\":11}"
+        },
+        {
+          "check": "R1 motion allowed: 5 of 5 keep autoplay, muted, loop, playsinline, poster and source[src], no data-src",
+          "ok": true,
+          "detail": "[[true,true,true,true,\"assets/media/staging-hub.mp4\"],[true,true,true,true,\"assets/media/hollow-hall.mp4\"],[true,true,true,true,\"assets/media/kisetsu-spa.mp4\"],[true,true,true,true,\"assets/media/hiraya.mp4\"],[true,true,true,true,\"assets/media/altmobility.mp4\"]]"
+        },
+        {
+          "check": "R1 the in-view video is playing (offscreen ones stay paused in headless Chrome)",
+          "ok": true
+        },
+        {
+          "check": "R2/R3 reduce at runtime: 5 of 5 without autoplay and source[src], data-src set, paused, no media loaded",
+          "ok": true,
+          "detail": "[[false,null,3,0,true],[false,null,3,0,true],[false,null,3,0,true],[false,null,3,0,true],[false,null,3,0,true]]"
+        },
+        {
+          "check": "R6 allow again at runtime: autoplay and source[src] restored on 5 of 5, in-view video playing",
+          "ok": true,
+          "detail": "[[true,\"assets/media/staging-hub.mp4\",false],[true,\"assets/media/hollow-hall.mp4\",false],[true,\"assets/media/kisetsu-spa.mp4\",false],[true,\"assets/media/hiraya.mp4\",false],[true,\"assets/media/altmobility.mp4\",false]]"
+        },
+        {
+          "check": "R2/R3 reduce at load: 5 of 5 no autoplay, no source[src], data-src set, networkState 3, readyState 0, paused",
+          "ok": true,
+          "detail": "[[false,null,3,0],[false,null,3,0],[false,null,3,0],[false,null,3,0],[false,null,3,0]]"
+        },
+        {
+          "check": "R3 no .mp4 request in the resource timing list",
+          "ok": true,
+          "detail": "0"
+        },
+        {
+          "check": "R4 poster boxes stay displayed",
+          "ok": true,
+          "detail": "true,true,true,true,true,true"
+        }
+      ],
+      "files": [
+        ".verify/evidence/pvue-15/dialog-open-390.png",
+        ".verify/evidence/pvue-15/dialog-after-escape-390.png",
+        ".verify/evidence/pvue-15/motion-allowed-work-390.png",
+        ".verify/evidence/pvue-15/reduced-motion-work-390.png"
+      ]
+    },
+    {
+      "width": 1440,
+      "ok": true,
+      "steps": [
+        {
+          "check": "D13 desktop: mobile header and toggle not rendered, dialog closed",
+          "ok": true,
+          "detail": "{\"toggle\":0,\"header\":\"none\",\"dialogOpen\":false}"
+        },
+        {
+          "check": "R1 motion allowed: 5 of 5 keep autoplay, muted, loop, playsinline, poster and source[src], no data-src",
+          "ok": true,
+          "detail": "[[true,true,true,true,\"assets/media/staging-hub.mp4\"],[true,true,true,true,\"assets/media/hollow-hall.mp4\"],[true,true,true,true,\"assets/media/kisetsu-spa.mp4\"],[true,true,true,true,\"assets/media/hiraya.mp4\"],[true,true,true,true,\"assets/media/altmobility.mp4\"]]"
+        },
+        {
+          "check": "R1 the in-view video is playing (offscreen ones stay paused in headless Chrome)",
+          "ok": true
+        },
+        {
+          "check": "R2/R3 reduce at runtime: 5 of 5 without autoplay and source[src], data-src set, paused, no media loaded",
+          "ok": true,
+          "detail": "[[false,null,3,0,true],[false,null,3,0,true],[false,null,3,0,true],[false,null,3,0,true],[false,null,3,0,true]]"
+        },
+        {
+          "check": "R6 allow again at runtime: autoplay and source[src] restored on 5 of 5, in-view video playing",
+          "ok": true,
+          "detail": "[[true,\"assets/media/staging-hub.mp4\",false],[true,\"assets/media/hollow-hall.mp4\",false],[true,\"assets/media/kisetsu-spa.mp4\",false],[true,\"assets/media/hiraya.mp4\",false],[true,\"assets/media/altmobility.mp4\",false]]"
+        },
+        {
+          "check": "R2/R3 reduce at load: 5 of 5 no autoplay, no source[src], data-src set, networkState 3, readyState 0, paused",
+          "ok": true,
+          "detail": "[[false,null,3,0],[false,null,3,0],[false,null,3,0],[false,null,3,0],[false,null,3,0]]"
+        },
+        {
+          "check": "R3 no .mp4 request in the resource timing list",
+          "ok": true,
+          "detail": "0"
+        },
+        {
+          "check": "R4 poster boxes stay displayed",
+          "ok": true,
+          "detail": "true,true,true,true,true,true"
+        }
+      ],
+      "files": [
+        ".verify/evidence/pvue-15/motion-allowed-work-1440.png",
+        ".verify/evidence/pvue-15/reduced-motion-work-1440.png"
+      ]
+    }
+  ]
+}

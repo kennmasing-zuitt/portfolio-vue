@@ -1,0 +1,114 @@
+{
+  "ok": true,
+  "flow": "anchors",
+  "results": [
+    {
+      "width": 390,
+      "ok": true,
+      "steps": [
+        {
+          "check": "/#story keeps its hash on /",
+          "ok": true,
+          "detail": "/#story"
+        },
+        {
+          "check": "#story exists",
+          "ok": true
+        },
+        {
+          "check": "/#work keeps its hash on /",
+          "ok": true,
+          "detail": "/#work"
+        },
+        {
+          "check": "#work exists",
+          "ok": true
+        },
+        {
+          "check": "/#how-i-work keeps its hash on /",
+          "ok": true,
+          "detail": "/#how-i-work"
+        },
+        {
+          "check": "#how-i-work exists",
+          "ok": true
+        },
+        {
+          "check": "/#toolbelt keeps its hash on /",
+          "ok": true,
+          "detail": "/#toolbelt"
+        },
+        {
+          "check": "#toolbelt exists",
+          "ok": true
+        },
+        {
+          "check": "/#contact keeps its hash on /",
+          "ok": true,
+          "detail": "/#contact"
+        },
+        {
+          "check": "#contact exists",
+          "ok": true
+        }
+      ],
+      "files": [
+        ".verify/evidence/pvue-15/anchor-contact-390.png"
+      ]
+    },
+    {
+      "width": 1440,
+      "ok": true,
+      "steps": [
+        {
+          "check": "/#story keeps its hash on /",
+          "ok": true,
+          "detail": "/#story"
+        },
+        {
+          "check": "#story exists",
+          "ok": true
+        },
+        {
+          "check": "/#work keeps its hash on /",
+          "ok": true,
+          "detail": "/#work"
+        },
+        {
+          "check": "#work exists",
+          "ok": true
+        },
+        {
+          "check": "/#how-i-work keeps its hash on /",
+          "ok": true,
+          "detail": "/#how-i-work"
+        },
+        {
+          "check": "#how-i-work exists",
+          "ok": true
+        },
+        {
+          "check": "/#toolbelt keeps its hash on /",
+          "ok": true,
+          "detail": "/#toolbelt"
+        },
+        {
+          "check": "#toolbelt exists",
+          "ok": true
+        },
+        {
+          "check": "/#contact keeps its hash on /",
+          "ok": true,
+          "detail": "/#contact"
+        },
+        {
+          "check": "#contact exists",
+          "ok": true
+        }
+      ],
+      "files": [
+        ".verify/evidence/pvue-15/anchor-contact-1440.png"
+      ]
+    }
+  ]
+}

@@ -521,6 +521,399 @@ export async function measureMenuOpen(page) {
     };
 }
 
+// ---------- quality proof (PVUE-15) ----------
+
+export const LIVE_ORIGIN = "https://kenneth.masings.com";
+// Hosts a page request may reach besides the preview origin: the Google font services the live site uses.
+export const FONT_HOSTS = ["fonts.googleapis.com", "fonts.gstatic.com"];
+
+// The live head (docs/migration/assets-inventory.md), which index.html carries unchanged.
+export const EXPECTED_META = {
+    lang: "en",
+    title: TITLE,
+    description:
+        "Licensed architect turned full-stack and AI engineer. Business platforms, thoughtful interfaces and AI-agent workflows with human approval at every gate.",
+    canonical: `${LIVE_ORIGIN}/`,
+    ogType: "website",
+    ogTitle: TITLE,
+    ogDescription:
+        "I drew buildings. Now I build software. Explore business platforms, interfaces and human-led AI workflows.",
+    ogUrl: `${LIVE_ORIGIN}/`,
+    ogImage: `${LIVE_ORIGIN}/assets/media/og-image.jpg`,
+    twitterCard: "summary_large_image",
+    themeColor: "#173B6C",
+    icon: "/favicon.svg",
+    appleTouchIcon: "/apple-touch-icon.png",
+};
+
+const FOREIGN_HOST =
+    /(^|\.)(pages\.dev|github\.io|localhost|vercel\.app|netlify\.app)$|^(127\.|0\.0\.0\.0)/;
+
+// Facts read from the head, judged against the live values. `meta.headUrls` are the raw attribute values of
+// every link href and meta content in <head> that is an absolute URL.
+export function checkMeta(meta, expected = EXPECTED_META) {
+    const checks = [];
+    for (const key of Object.keys(expected)) {
+        checks.push(
+            check(
+                `${key} is ${JSON.stringify(expected[key])}`,
+                meta[key] === expected[key],
+                meta[key] ?? "missing",
+            ),
+        );
+    }
+    const hosts = (meta.headUrls ?? []).map((u) => {
+        try {
+            return { url: u, host: new URL(u).host };
+        } catch {
+            return { url: u, host: null };
+        }
+    });
+    const allowed = [new URL(LIVE_ORIGIN).host, ...FONT_HOSTS];
+    const stray = hosts.filter(
+        (h) => !h.host || !allowed.includes(h.host) || FOREIGN_HOST.test(h.host),
+    );
+    checks.push(
+        check(
+            "every absolute URL in <head> is on kenneth.masings.com or the Google font services",
+            stray.length === 0,
+            stray.length ? stray.map((s) => s.url).join(", ") : `${hosts.length} URLs`,
+        ),
+    );
+    const own = ["canonical", "ogUrl", "ogImage"].filter(
+        (k) => !String(meta[k] ?? "").startsWith(`${LIVE_ORIGIN}/`),
+    );
+    checks.push(
+        check(
+            "canonical, og:url and og:image stay on https://kenneth.masings.com/",
+            own.length === 0,
+            own.join(", "),
+        ),
+    );
+    return checks;
+}
+
+// External link outcome. Only a definite "gone" is broken; a block, rate limit, timeout or server error
+// says nothing about the link and is re-checked, never recorded as broken.
+export function classifyExternal({ status = null, error = null, timedOut = false } = {}) {
+    if (timedOut || error || status === null) return "blocked-needs-check";
+    if (status >= 200 && status < 400) return "ok";
+    if (status === 404 || status === 410) return "broken";
+    return "blocked-needs-check";
+}
+
+// Heading levels in document order. One h1, it comes first, and no level is skipped going down.
+export function headingOutline(headings) {
+    const problems = [];
+    const h1 = headings.filter((h) => h.level === 1);
+    if (h1.length === 0) problems.push("no h1");
+    if (h1.length > 1) problems.push(`${h1.length} h1 elements`);
+    if (headings.length && headings[0].level !== 1) problems.push("the first heading is not h1");
+    let previous = 0;
+    for (const h of headings) {
+        if (previous && h.level > previous + 1) {
+            problems.push(`h${previous} is followed by h${h.level} (${h.text})`);
+        }
+        previous = h.level;
+    }
+    return { h1: h1.length, count: headings.length, problems, ok: problems.length === 0 };
+}
+
+// Rows of the "All 50 a[href]" table in content-inventory.md: { zone, href, target, rel, label }.
+export function parseExpectedLinks(markdown) {
+    const start = markdown.indexOf("All 50 `a[href]`");
+    if (start < 0) return [];
+    const rows = [];
+    for (const line of markdown.slice(start).split("\n").slice(2)) {
+        if (!line.startsWith("|")) {
+            if (rows.length) break;
+            continue;
+        }
+        const cells = line
+            .split("|")
+            .slice(1, -1)
+            .map((c) => c.trim());
+        if (!/^\d+$/.test(cells[0])) continue;
+        rows.push({
+            zone: cells[1],
+            href: cells[2],
+            target: cells[5] || null,
+            rel: cells[6] || null,
+            label: cells[4] || null,
+        });
+    }
+    return rows;
+}
+
+// The page's anchors against the live table, in order: href, target, rel and (when the live one has) aria-label.
+export function compareLinks(actual, expected) {
+    const differences = [];
+    if (actual.length !== expected.length)
+        differences.push(
+            `${actual.length} links on the page, ${expected.length} in the live table`,
+        );
+    for (let i = 0; i < Math.min(actual.length, expected.length); i++) {
+        const a = actual[i];
+        const e = expected[i];
+        for (const key of ["href", "target", "rel"]) {
+            if ((a[key] ?? null) !== (e[key] ?? null))
+                differences.push(`#${i + 1} ${key}: ${a[key] ?? null} (live ${e[key] ?? null})`);
+        }
+        if (e.label && a.label !== e.label)
+            differences.push(`#${i + 1} aria-label: ${a.label} (live ${e.label})`);
+        if (a.zone !== e.zone) differences.push(`#${i + 1} zone: ${a.zone} (live ${e.zone})`);
+    }
+    return differences;
+}
+
+// Built-output scan: files that are not index.html, assets/ output or public/ copies, and starter text.
+// "Bootstrap" alone is not starter text: Hiraya and AltMobility list it as a published tech chip.
+export const STARTER_BUILD_TEXT =
+    /--bs-|bootstrap(\.min)?\.(css|js)|vue-router|\bCount:|\bAdd One\b|Hello Vue/;
+export function scanDist(root) {
+    const dist = join(root, "dist");
+    const pub = join(root, "public");
+    const list = (dir) => {
+        const out = [];
+        const walk = (d) => {
+            for (const e of readdirSync(d, { withFileTypes: true })) {
+                const p = join(d, e.name);
+                if (e.isDirectory()) walk(p);
+                else out.push(relative(dir, p));
+            }
+        };
+        if (existsSync(dir)) walk(dir);
+        return out.sort();
+    };
+    const publicFiles = new Set(list(pub));
+    const unexpected = [];
+    const starter = [];
+    const files = list(dist);
+    for (const file of files) {
+        const own = file === "index.html" || /^assets\/index-[\w-]+\.(js|css)$/.test(file);
+        if (!own && !publicFiles.has(file)) unexpected.push(file);
+        if (
+            /\.(html|js|css|svg|json|txt)$/.test(file) &&
+            STARTER_BUILD_TEXT.test(readFileSync(join(dist, file), "utf8"))
+        )
+            starter.push(file);
+    }
+    return { files: files.length, publicFiles: publicFiles.size, unexpected, starter };
+}
+
+// A second DevTools connection that only listens to Network events (the core client drops events).
+async function watchNetwork(state) {
+    const list = await (await fetch(`http://127.0.0.1:${state.chrome.port}/json/list`)).json();
+    const target = list.find((t) => t.type === "page");
+    if (!target) throw new VerifyError("Chrome has no page open.", "Run `down` then `up`.");
+    const ws = new WebSocket(target.webSocketDebuggerUrl);
+    await new Promise((done, fail) => {
+        ws.onopen = done;
+        ws.onerror = () =>
+            fail(new VerifyError("Second DevTools connection failed.", "Run `doctor`."));
+    });
+    const requests = new Map();
+    ws.onmessage = (event) => {
+        const msg = JSON.parse(event.data);
+        const p = msg.params;
+        if (msg.method === "Network.requestWillBeSent") {
+            requests.set(p.requestId, {
+                url: p.request.url,
+                type: p.type ?? null,
+                status: null,
+                failed: null,
+            });
+        } else if (msg.method === "Network.responseReceived") {
+            const r = requests.get(p.requestId);
+            if (r) r.status = p.response.status;
+        } else if (msg.method === "Network.loadingFailed") {
+            const r = requests.get(p.requestId);
+            if (r) r.failed = p.canceled ? `canceled: ${p.errorText}` : p.errorText;
+        }
+    };
+    ws.send(JSON.stringify({ id: 1, method: "Network.enable" }));
+    await sleep(150);
+    return { requests: () => [...requests.values()], stop: () => ws.close() };
+}
+
+// Verdict on the recorded requests: failed local ones, stray hosts, and what was only canceled by a navigation.
+export function judgeRequests(requests, origin) {
+    const host = new URL(origin).host;
+    const seen = requests.filter((r) => /^https?:/.test(r.url));
+    const failed = seen.filter(
+        (r) =>
+            new URL(r.url).host === host &&
+            ((r.status !== null && r.status >= 400) ||
+                (r.failed && !r.failed.startsWith("canceled"))),
+    );
+    const hosts = [...new Set(seen.map((r) => new URL(r.url).host))].sort();
+    const stray = hosts.filter((h) => h !== host && !FONT_HOSTS.includes(h));
+    const canceled = seen.filter((r) => r.failed?.startsWith("canceled")).map((r) => r.url);
+    const external = seen.filter((r) => new URL(r.url).host !== host);
+    const externalFailed = external.filter(
+        (r) =>
+            (r.status !== null && r.status >= 400) ||
+            (r.failed && !r.failed.startsWith("canceled")),
+    );
+    return { total: seen.length, failed, hosts, stray, canceled, externalFailed };
+}
+
+// Page side of the quality flow. Plain data, no verdicts.
+const ZONE = `(a) => a.closest("#mobile-menu") ? "mobile-dialog" : a.closest(".mobile-header") ? "mobile-header"
+    : a.closest(".rail") ? "rail" : a.closest("#top") ? "hero" : a.closest("main") ? "main"
+    : a.closest("footer") ? "footer" : "other"`;
+const NAME = `(el) => {
+    const by = el.getAttribute("aria-labelledby");
+    const ref = by ? by.split(/\\s+/).map((id) => document.getElementById(id)?.textContent ?? "").join(" ") : "";
+    const img = [...el.querySelectorAll("img[alt]")].map((i) => i.getAttribute("alt")).join(" ");
+    return (el.getAttribute("aria-label") || ref || el.textContent || img || el.getAttribute("title") || "")
+        .replace(/\\s+/g, " ").trim();
+}`;
+
+const QUALITY_HEAD = `(() => {
+    const m = (sel, attr = "content") => document.querySelector(sel)?.getAttribute(attr) ?? null;
+    const icon = document.querySelector('link[rel="icon"]');
+    return {
+        lang: document.documentElement.getAttribute("lang"),
+        title: document.title,
+        description: m('meta[name="description"]'),
+        canonical: m('link[rel="canonical"]', "href"),
+        ogType: m('meta[property="og:type"]'),
+        ogTitle: m('meta[property="og:title"]'),
+        ogDescription: m('meta[property="og:description"]'),
+        ogUrl: m('meta[property="og:url"]'),
+        ogImage: m('meta[property="og:image"]'),
+        twitterCard: m('meta[name="twitter:card"]'),
+        themeColor: m('meta[name="theme-color"]'),
+        icon: icon?.getAttribute("href") ?? null,
+        iconType: icon?.getAttribute("type") ?? null,
+        appleTouchIcon: m('link[rel="apple-touch-icon"]', "href"),
+        headUrls: [...document.head.querySelectorAll("link[href], meta[content]")]
+            .map((e) => e.getAttribute("href") ?? e.getAttribute("content"))
+            .filter((v) => /^https?:\\/\\//i.test(v ?? "")),
+        metaNames: [...document.head.querySelectorAll("meta[name], meta[property]")]
+            .map((e) => e.getAttribute("name") ?? e.getAttribute("property")),
+    };
+})()`;
+
+const QUALITY_LINKS = `(() => {
+    const zone = ${ZONE};
+    const name = ${NAME};
+    return [...document.querySelectorAll("a[href]")].map((a) => ({
+        zone: zone(a),
+        href: a.getAttribute("href"),
+        target: a.getAttribute("target"),
+        rel: a.getAttribute("rel"),
+        label: a.getAttribute("aria-label"),
+        name: name(a),
+        visible: a.getClientRects().length > 0,
+    }));
+})()`;
+
+const QUALITY_MEDIA = `(async () => {
+    const height = document.documentElement.scrollHeight;
+    for (let y = 0; y < height; y += Math.round(innerHeight * 0.8)) {
+        scrollTo({ top: y, behavior: "instant" });
+        await new Promise((r) => setTimeout(r, 120));
+    }
+    await new Promise((r) => setTimeout(r, 400));
+    scrollTo({ top: 0, behavior: "instant" });
+    const abs = (u) => (u ? new URL(u, location.href).href : null);
+    const fetched = async (url) => {
+        const res = await fetch(url, { cache: "no-store" });
+        const body = await res.arrayBuffer();
+        return { status: res.status, type: res.headers.get("content-type"), bytes: body.byteLength };
+    };
+    const images = [...document.images].map((i) => ({
+        src: i.getAttribute("src"),
+        alt: i.getAttribute("alt"),
+        width: i.naturalWidth,
+        complete: i.complete,
+        rendered: i.getClientRects().length > 0,
+    }));
+    for (const i of images) Object.assign(i, await fetched(abs(i.src)));
+    const videos = [];
+    for (const v of document.querySelectorAll("video")) {
+        const src = v.currentSrc || v.querySelector("source")?.getAttribute("src") || v.querySelector("source")?.dataset.src;
+        const poster = v.getAttribute("poster");
+        const p = new Image();
+        p.src = poster;
+        await p.decode().catch(() => {});
+        videos.push({
+            src: src ? new URL(src, location.href).pathname : null,
+            poster,
+            posterWidth: p.naturalWidth,
+            videoWidth: v.videoWidth,
+            readyState: v.readyState,
+            video: src ? await fetched(abs(src)).then(({ status, type }) => ({ status, type })) : null,
+            posterFetch: await fetched(abs(poster)).then(({ status, type }) => ({ status, type })),
+        });
+    }
+    return { images, videos };
+})()`;
+
+const QUALITY_FILES = `(async () => {
+    const sha = async (buf) => [...new Uint8Array(await crypto.subtle.digest("SHA-256", buf))]
+        .map((b) => b.toString(16).padStart(2, "0")).join("");
+    const out = {};
+    for (const [key, url] of [["cv", "cv.pdf"], ["favicon", "/favicon.svg"], ["appleTouchIcon", "/apple-touch-icon.png"],
+            ["ogImage", "/assets/media/og-image.jpg"]]) {
+        const res = await fetch(url, { cache: "no-store" });
+        const body = await res.arrayBuffer();
+        out[key] = { url, status: res.status, type: res.headers.get("content-type"), bytes: body.byteLength, sha256: await sha(body) };
+    }
+    const og = new Image();
+    og.src = "/assets/media/og-image.jpg";
+    await og.decode();
+    out.ogImage.size = [og.naturalWidth, og.naturalHeight];
+    return out;
+})()`;
+
+const FOCUS_STOP = `(() => {
+    const el = document.activeElement;
+    const name = ${NAME};
+    const cs = getComputedStyle(el);
+    const r = el.getBoundingClientRect();
+    const all = [...document.querySelectorAll("a[href], button, input, select, textarea, summary, [tabindex]")];
+    return {
+        tag: el.tagName.toLowerCase(),
+        id: el.id || null,
+        href: el.getAttribute("href"),
+        name: name(el),
+        outlineStyle: cs.outlineStyle,
+        outlineWidth: cs.outlineWidth,
+        outlineColor: cs.outlineColor,
+        outlineOffset: cs.outlineOffset,
+        visible: r.width > 0 && r.height > 0 && cs.visibility === "visible" && el.getClientRects().length > 0,
+        inViewport: r.bottom > 0 && r.right > 0 && r.top < innerHeight && r.left < innerWidth,
+        domIndex: all.indexOf(el),
+        body: el === document.body,
+    };
+})()`;
+
+const QUALITY_STRUCTURE = `(() => {
+    const visible = (e) => e.getClientRects().length > 0 && getComputedStyle(e).visibility !== "hidden";
+    const text = (e) => e.textContent.replace(/\\s+/g, " ").trim();
+    const headings = [...document.querySelectorAll("h1, h2, h3, h4, h5, h6")].filter(visible)
+        .map((h) => ({ level: Number(h.tagName[1]), text: text(h), id: h.id || null }));
+    const sections = [...document.querySelectorAll("main#main > section[id], body footer[id], #top")].map((s) => {
+        const by = s.getAttribute("aria-labelledby");
+        const label = by ? document.getElementById(by) : null;
+        return { id: s.id, tag: s.tagName.toLowerCase(), labelledby: by, heading: label ? text(label) : null,
+            headingTag: label?.tagName.toLowerCase() ?? null, ownHeadings: s.querySelectorAll("h1, h2").length };
+    });
+    const images = [...document.images].map((i) => ({
+        src: i.getAttribute("src"),
+        alt: i.getAttribute("alt"),
+        rendered: i.getClientRects().length > 0,
+        inLink: Boolean(i.closest("a")),
+        linkName: i.closest("a")?.getAttribute("aria-label") ?? null,
+        role: i.getAttribute("role"),
+    }));
+    return { headings, sections, images, main: Boolean(document.querySelector("main#main")),
+        skip: document.querySelector("a.skip-link")?.getAttribute("href") ?? null };
+})()`;
+
 // ---------- flows ----------
 
 const flows = {
@@ -2401,6 +2794,533 @@ const flows = {
             return { steps, files: [file] };
         },
     },
+    quality: {
+        about: "Quality proof (PVUE-15): head metadata, links and media, keyboard focus, dialog, headings, image alts, reduced motion, page errors, failed requests, built output.",
+        async run(page, { shot, width, root, state }) {
+            const steps = [];
+            const files = [];
+            const mobile = width < 1024;
+            const REDUCE = [{ name: "prefers-reduced-motion", value: "reduce" }];
+            const walk = `(async () => {
+                const height = document.documentElement.scrollHeight;
+                for (let y = 0; y < height; y += Math.round(innerHeight * 0.8)) {
+                    scrollTo({ top: y, behavior: "instant" });
+                    await new Promise((r) => setTimeout(r, 100));
+                }
+                scrollTo({ top: 0, behavior: "instant" });
+            })()`;
+            const errorsBefore = page.consoleErrors.length;
+            const net = await watchNetwork(state);
+            const data = { width };
+            try {
+                await page.send("Emulation.setEmulatedMedia", { features: [] });
+                await go(page, "/");
+                const origin = await page.run("location.origin");
+
+                // ---- A: metadata ----
+                const head = await page.run(QUALITY_HEAD);
+                const served = await page.run(QUALITY_FILES);
+                const metaSteps = checkMeta(head);
+                metaSteps.push(
+                    check(
+                        "og-image.jpg is 1200x630",
+                        served.ogImage.size.join("x") === "1200x630" &&
+                            served.ogImage.status === 200,
+                        served.ogImage.size.join("x"),
+                    ),
+                    check(
+                        "link[rel=icon] is /favicon.svg, image/svg+xml",
+                        head.icon === "/favicon.svg" && head.iconType === "image/svg+xml",
+                        `${head.icon} ${head.iconType}`,
+                    ),
+                );
+                steps.push(...metaSteps);
+                data.meta = { head, ogImage: served.ogImage, checks: metaSteps };
+
+                // ---- B: links, résumé, icons, media ----
+                const links = await page.run(QUALITY_LINKS);
+                const expected = parseExpectedLinks(
+                    readFileSync(join(root, "docs", "migration", "content-inventory.md"), "utf8"),
+                );
+                const differences = compareLinks(links, expected);
+                steps.push(
+                    check(
+                        `${links.length} anchors match the live table (zone, href, target, rel, aria-label)`,
+                        expected.length === 50 && differences.length === 0,
+                        differences.slice(0, 4).join("; "),
+                    ),
+                );
+                const external = links.filter((l) => /^https?:/i.test(l.href));
+                const unsafe = external.filter(
+                    (l) => l.target !== "_blank" || !/\bnoopener\b/.test(l.rel ?? ""),
+                );
+                steps.push(
+                    check(
+                        `${external.length} external anchors open in a new tab with rel noopener`,
+                        external.length > 0 && unsafe.length === 0,
+                        unsafe.map((l) => l.href).join(", "),
+                    ),
+                );
+                const unnamed = links.filter((l) => !l.name);
+                steps.push(
+                    check(
+                        "every anchor has an accessible name",
+                        unnamed.length === 0,
+                        unnamed.map((l) => l.href).join(", "),
+                    ),
+                );
+                const ids = [
+                    ...new Set(
+                        links.filter((l) => l.href.startsWith("#")).map((l) => l.href.slice(1)),
+                    ),
+                ];
+                const missing = await page.run(
+                    `${JSON.stringify(ids)}.filter((id) => !document.getElementById(id))`,
+                );
+                steps.push(
+                    check(
+                        `${ids.length} in-page targets exist (${ids.join(", ")})`,
+                        missing.length === 0,
+                        missing.join(", "),
+                    ),
+                );
+
+                // Section links: a real click on each visible link of each zone keeps the hash and lands on an existing id.
+                const zones = mobile
+                    ? [["mobile-dialog", "#mobile-menu nav a"]]
+                    : [
+                          ["rail", ".rail nav a"],
+                          ["top-bar", ".hero-top nav a"],
+                      ];
+                const clicks = [];
+                for (const [zone, selector] of zones) {
+                    for (const id of ANCHORS) {
+                        await go(page, "/");
+                        if (mobile) {
+                            await mouseClick(page, "#menu-toggle");
+                            await page.until(
+                                `document.querySelector("#mobile-menu").open`,
+                                "the menu to open",
+                            );
+                        }
+                        const link = `${selector}[href="#${id}"]`;
+                        await page.run(
+                            `document.querySelector(${JSON.stringify(link)}).scrollIntoView({ block: "center", behavior: "instant" })`,
+                        );
+                        await sleep(150);
+                        await mouseClick(page, link);
+                        await page.until(
+                            `location.hash === "#${id}"`,
+                            `#${id} after a click in ${zone}`,
+                        );
+                        clicks.push({
+                            zone,
+                            id,
+                            hash: await page.run("location.hash"),
+                            path: await page.run("location.pathname"),
+                            target: await page.run(
+                                `Boolean(document.getElementById(${JSON.stringify(id)}))`,
+                            ),
+                        });
+                    }
+                }
+                steps.push(
+                    check(
+                        `${clicks.length} section-link clicks (${zones.map((z) => z[0]).join(", ")}) keep the hash on /`,
+                        clicks.every((c) => c.path === "/" && c.hash === `#${c.id}` && c.target),
+                        JSON.stringify(clicks.filter((c) => !c.target || c.path !== "/")),
+                    ),
+                );
+                await go(page, "/");
+
+                const publicDir = join(root, "public");
+                const cv = readFileSync(join(publicDir, "cv.pdf"));
+                steps.push(
+                    check(
+                        "cv.pdf: 200, application/pdf, bytes and sha256 equal public/cv.pdf",
+                        served.cv.status === 200 &&
+                            served.cv.type === "application/pdf" &&
+                            served.cv.bytes === cv.length &&
+                            served.cv.sha256 === createHash("sha256").update(cv).digest("hex"),
+                        `${served.cv.status} ${served.cv.type} ${served.cv.bytes} bytes`,
+                    ),
+                    check(
+                        "/favicon.svg is 200 image/svg+xml and /apple-touch-icon.png is 200 image/png",
+                        served.favicon.status === 200 &&
+                            served.favicon.type === "image/svg+xml" &&
+                            served.appleTouchIcon.status === 200 &&
+                            served.appleTouchIcon.type === "image/png",
+                        `${served.favicon.type}, ${served.appleTouchIcon.type}`,
+                    ),
+                );
+                const media = await page.run(QUALITY_MEDIA);
+                const badImages = media.images.filter(
+                    (i) =>
+                        i.status !== 200 ||
+                        !/^image\//.test(i.type ?? "") ||
+                        (i.rendered && (!i.complete || i.width === 0)),
+                );
+                steps.push(
+                    check(
+                        `${media.images.length} images: HTTP 200, image type, decoded when rendered`,
+                        media.images.length > 0 && badImages.length === 0,
+                        JSON.stringify(badImages),
+                    ),
+                );
+                const badVideos = media.videos.filter(
+                    (v) =>
+                        v.video?.status !== 200 ||
+                        v.video.type !== "video/mp4" ||
+                        v.posterFetch.status !== 200 ||
+                        v.posterWidth === 0 ||
+                        (v.videoWidth === 0 && v.posterWidth === 0),
+                );
+                steps.push(
+                    check(
+                        `${media.videos.length} videos: MP4 and poster HTTP 200, poster decoded`,
+                        media.videos.length === 5 && badVideos.length === 0,
+                        JSON.stringify(badVideos),
+                    ),
+                );
+                data.links = { anchors: links, clicks, differences, files: served, media };
+
+                // ---- C: accessibility ----
+                const a11y = {};
+                await go(page, "/");
+                await page.run(`document.activeElement?.blur(); scrollTo(0, 0)`);
+                const tabbable = await page.run(
+                    `[...document.querySelectorAll("a[href], button")].filter((e) => e.getClientRects().length > 0).length`,
+                );
+                // Tab until focus leaves the document (back on body), at most 60 presses.
+                const stops = [];
+                for (let i = 0; i < 60; i++) {
+                    await pressKey(page, "Tab");
+                    const stop = { stop: i + 1, ...(await page.run(FOCUS_STOP)) };
+                    if (stop.body) break;
+                    stops.push(stop);
+                }
+                const hasOutline = (s) =>
+                    s.outlineStyle !== "none" && parseFloat(s.outlineWidth) > 0;
+                steps.push(
+                    check(
+                        "first Tab stop is the skip link to #main",
+                        stops[0]?.href === "#main",
+                        `${stops[0]?.tag} ${stops[0]?.href}`,
+                    ),
+                    check(
+                        `${stops.length} Tab stops reach every one of the ${tabbable} visible links and buttons, none on a hidden element`,
+                        stops.length === tabbable && stops.every((s) => s.visible),
+                        JSON.stringify(stops.filter((s) => !s.visible).map((s) => s.stop)),
+                    ),
+                    check(
+                        `${stops.length} Tab stops: each has a visible outline (style not none, width > 0)`,
+                        stops.every(hasOutline),
+                        JSON.stringify(
+                            stops.filter((s) => !hasOutline(s)).map((s) => [s.stop, s.name]),
+                        ),
+                    ),
+                    check(
+                        `${stops.length} Tab stops: each has an accessible name`,
+                        stops.every((s) => s.name),
+                        JSON.stringify(stops.filter((s) => !s.name).map((s) => s.stop)),
+                    ),
+                    check(
+                        "Tab order follows DOM order",
+                        stops.every((s, i) => i === 0 || s.domIndex > stops[i - 1].domIndex),
+                        JSON.stringify(
+                            stops
+                                .filter((s, i) => i > 0 && s.domIndex <= stops[i - 1].domIndex)
+                                .map((s) => s.stop),
+                        ),
+                    ),
+                );
+                a11y.keyboard = stops;
+                a11y.focusShots = [];
+                const targets = mobile
+                    ? [
+                          ["menu-button", "#menu-toggle"],
+                          ["project-link", '#work a[target="_blank"]'],
+                      ]
+                    : [
+                          ["rail-link", '.rail nav a[href="#work"]'],
+                          ["project-link", '#work a[target="_blank"]'],
+                      ];
+                for (const [label, selector] of targets) {
+                    // site.css sets scroll-behavior:smooth, so a plain focus() scrolls asynchronously and the
+                    // read and the shot can happen before it lands. Scroll instantly first, then focus without scrolling.
+                    await page.run(`(() => {
+                        const el = document.querySelector(${JSON.stringify(selector)});
+                        el.scrollIntoView({ block: "center", behavior: "instant" });
+                        el.focus({ preventScroll: true });
+                    })()`);
+                    const stop = await page.run(FOCUS_STOP);
+                    const visible = await page.run(
+                        `document.activeElement.matches(":focus-visible")`,
+                    );
+                    const file = await shot(`focus-${label}`);
+                    files.push(file);
+                    a11y.focusShots.push({ label, selector, focusVisible: visible, file, ...stop });
+                    steps.push(
+                        check(
+                            `focus on ${label} shows an outline (${stop.outlineWidth} ${stop.outlineStyle}) and :focus-visible, in the viewport`,
+                            visible && hasOutline(stop) && stop.inViewport === true,
+                            `${stop.outlineStyle} ${stop.outlineWidth} ${stop.outlineColor} inViewport=${stop.inViewport}`,
+                        ),
+                    );
+                }
+
+                if (mobile) {
+                    await go(page, "/");
+                    const attrs = await page.run(`(() => {
+                        const d = document.querySelector("#mobile-menu");
+                        const t = document.querySelector("#menu-toggle");
+                        return { tag: d.tagName.toLowerCase(), role: d.getAttribute("role"), ariaModal: d.getAttribute("aria-modal"),
+                            ariaLabel: d.getAttribute("aria-label"), labelledby: d.getAttribute("aria-labelledby"),
+                            toggleLabel: t.getAttribute("aria-label"), toggleControls: t.getAttribute("aria-controls"),
+                            toggleExpanded: t.getAttribute("aria-expanded"), navLabel: d.querySelector("nav")?.getAttribute("aria-label") };
+                    })()`);
+                    await mouseClick(page, "#menu-toggle");
+                    await page.until(
+                        `document.querySelector("#mobile-menu").open`,
+                        "the menu to open",
+                    );
+                    const opened = await page.run(`(() => {
+                        const d = document.querySelector("#mobile-menu");
+                        return { modal: d.matches(":modal"), inside: d.contains(document.activeElement), active: document.activeElement.id,
+                            expanded: document.querySelector("#menu-toggle").getAttribute("aria-expanded"),
+                            focusable: d.querySelectorAll("a[href], button").length };
+                    })()`);
+                    files.push(await shot("dialog-open"));
+                    const wrap = [];
+                    for (let i = 0; i < opened.focusable; i++) {
+                        await pressKey(page, "Tab");
+                        wrap.push(
+                            await page.run(`(() => ({ inside: document.querySelector("#mobile-menu").contains(document.activeElement),
+                            active: document.activeElement.id || document.activeElement.getAttribute("href") }))()`),
+                        );
+                    }
+                    await pressKey(page, "Escape");
+                    await page.until(
+                        `!document.querySelector("#mobile-menu").open`,
+                        "Escape to close the menu",
+                    );
+                    const closed = await page.run(`(() => ({ active: document.activeElement.id,
+                        expanded: document.querySelector("#menu-toggle").getAttribute("aria-expanded") }))()`);
+                    a11y.dialog = {
+                        attrs,
+                        opened,
+                        wrap,
+                        closed,
+                        // Not a pass/fail step: the live <dialog id="mobile-menu" class="mobile-menu"> has no
+                        // aria-label either, and this port keeps the live markup (reported as a known gap).
+                        accessibleName: attrs.ariaLabel || attrs.labelledby || null,
+                    };
+                    steps.push(
+                        check(
+                            "dialog is a native <dialog> opened with showModal (:modal), toggle has aria-label, aria-controls and aria-expanded",
+                            attrs.tag === "dialog" &&
+                                opened.modal &&
+                                attrs.toggleLabel &&
+                                attrs.toggleControls === "mobile-menu" &&
+                                opened.expanded === "true",
+                            JSON.stringify(attrs),
+                        ),
+                        check(
+                            "focus moves into the dialog on open (close button)",
+                            opened.inside && opened.active === "menu-close",
+                            opened.active,
+                        ),
+                        check(
+                            `Tab wraps: ${opened.focusable} presses stay inside and end on the close button`,
+                            wrap.every((w) => w.inside) && wrap.at(-1).active === "menu-close",
+                            JSON.stringify(wrap.at(-1)),
+                        ),
+                        check(
+                            "Escape closes the dialog and focus returns to the toggle",
+                            closed.active === "menu-toggle" && closed.expanded === "false",
+                            JSON.stringify(closed),
+                        ),
+                    );
+                }
+
+                const structure = await page.run(QUALITY_STRUCTURE);
+                const outline = headingOutline(structure.headings);
+                const unlabelled = structure.sections.filter((s) => !s.heading);
+                steps.push(
+                    check(
+                        `headings: one h1, no skipped level (${outline.count} visible headings)`,
+                        outline.ok,
+                        outline.problems.join("; "),
+                    ),
+                    check(
+                        `${structure.sections.length} sections each labelled by a heading (aria-labelledby)`,
+                        structure.sections.length === 6 && unlabelled.length === 0,
+                        JSON.stringify(unlabelled),
+                    ),
+                    check(
+                        "main#main exists and the skip link targets it",
+                        structure.main && structure.skip === "#main",
+                        String(structure.skip),
+                    ),
+                );
+                const noAlt = structure.images.filter((i) => i.alt === null);
+                const informative = structure.images.filter((i) =>
+                    /assets\/media\//.test(i.src ?? ""),
+                );
+                const emptyInformative = informative.filter((i) => !i.alt);
+                const decorative = structure.images.filter((i) => i.alt === "");
+                steps.push(
+                    check(
+                        `${structure.images.length} images all carry an alt attribute`,
+                        noAlt.length === 0,
+                        JSON.stringify(noAlt.map((i) => i.src)),
+                    ),
+                    check(
+                        `${informative.length} informative images (assets/media) have non-empty alt`,
+                        emptyInformative.length === 0,
+                        JSON.stringify(emptyInformative.map((i) => i.src)),
+                    ),
+                );
+                a11y.headings = structure.headings;
+                a11y.outline = outline;
+                a11y.sections = structure.sections;
+                a11y.images = {
+                    total: structure.images.length,
+                    informative,
+                    decorativeCount: decorative.length,
+                    decorativeInLinks: decorative.filter((i) => i.inLink).length,
+                    exceptions: [...noAlt, ...emptyInformative],
+                };
+
+                // Reduced motion: no autoplay, posters only; then no preference: videos play.
+                const VIDEOS = `[...document.querySelectorAll("video")].map((v) => ({
+                    autoplay: v.hasAttribute("autoplay"), paused: v.paused, poster: v.getAttribute("poster"),
+                    src: v.currentSrc || null, sourceAttr: v.querySelector("source")?.hasAttribute("src") ?? false,
+                    readyState: v.readyState }))`;
+                const reload = async () => {
+                    await page.send("Page.reload");
+                    await sleep(300);
+                    await page.until(`document.readyState === "complete"`, "the page to reload");
+                    await settle(page);
+                };
+                await go(page, "/");
+                await page.send("Emulation.setEmulatedMedia", { features: REDUCE });
+                await reload();
+                await page.run(walk);
+                await sleep(1200);
+                await page.run(`document.getElementById("work").scrollIntoView()`);
+                const reduced = await page.run(VIDEOS);
+                files.push(await shot("reduced-motion-work"));
+                await page.send("Emulation.setEmulatedMedia", { features: [] });
+                await reload();
+                await page.run(walk);
+                await page.run(`document.getElementById("work").scrollIntoView()`);
+                await page
+                    .until(
+                        `[...document.querySelectorAll("video")].some((v) => !v.paused)`,
+                        "a video to play",
+                    )
+                    .catch(() => {});
+                const normal = await page.run(VIDEOS);
+                a11y.reducedMotion = { reduce: reduced, noPreference: normal };
+                steps.push(
+                    check(
+                        `reduce: ${reduced.length} videos, none autoplay, none playing, no loaded source, posters set`,
+                        reduced.length === 5 &&
+                            reduced.every(
+                                (v) =>
+                                    !v.autoplay && v.paused && !v.src && !v.sourceAttr && v.poster,
+                            ),
+                        JSON.stringify(
+                            reduced.filter(
+                                (v) =>
+                                    v.autoplay || !v.paused || v.src || v.sourceAttr || !v.poster,
+                            ),
+                        ),
+                    ),
+                    check(
+                        `no preference: ${normal.filter((v) => !v.paused).length} of ${normal.length} videos playing, all autoplay with a source`,
+                        normal.length === 5 &&
+                            normal.every((v) => v.autoplay && v.src) &&
+                            normal.some((v) => !v.paused),
+                        JSON.stringify(normal.map((v) => [v.autoplay, v.paused, v.readyState])),
+                    ),
+                );
+                data.a11y = a11y;
+
+                // ---- D: errors, failed requests, starter content ----
+                await go(page, "/");
+                await page.run(walk);
+                if (mobile) {
+                    await mouseClick(page, "#menu-toggle");
+                    await page.until(
+                        `document.querySelector("#mobile-menu").open`,
+                        "the menu to open",
+                    );
+                    await mouseClick(page, "#menu-close");
+                    await page.until(
+                        `!document.querySelector("#mobile-menu").open`,
+                        "the menu to close",
+                    );
+                }
+                for (const id of ANCHORS) await go(page, `/#${id}`);
+                await go(page, "/does-not-exist");
+                await page.until(`location.pathname === "/"`, "the unknown path to be replaced");
+                await go(page, "/about#work");
+                await page.until(`location.pathname === "/"`, "/about to be replaced");
+                await sleep(500);
+                const pageErrors = page.consoleErrors.slice(errorsBefore);
+                const verdict = judgeRequests(net.requests(), origin);
+                const dist = scanDist(root);
+                steps.push(
+                    check(
+                        "no uncaught exception or console.error across load, scroll, dialog, every hash and unknown URLs",
+                        pageErrors.length === 0,
+                        pageErrors.slice(0, 3).join(" | "),
+                    ),
+                    check(
+                        `${verdict.total} requests: none failed or >= 400 on the preview origin`,
+                        verdict.total > 0 && verdict.failed.length === 0,
+                        JSON.stringify(verdict.failed),
+                    ),
+                    check(
+                        "request hosts: the preview origin and the Google font services only",
+                        verdict.stray.length === 0,
+                        verdict.hosts.join(", "),
+                    ),
+                    check(
+                        "font service requests succeeded",
+                        verdict.externalFailed.length === 0,
+                        JSON.stringify(verdict.externalFailed),
+                    ),
+                    check(
+                        `dist/ holds only index.html, assets/index-*.js|css and the ${dist.publicFiles} public files (${dist.files} files)`,
+                        dist.files === dist.publicFiles + 3 && dist.unexpected.length === 0,
+                        dist.unexpected.join(", "),
+                    ),
+                    check(
+                        "dist/ has no starter text (bootstrap, vue-router, Count:, Add One, Hello Vue)",
+                        dist.starter.length === 0,
+                        dist.starter.join(", "),
+                    ),
+                );
+                data.errors = {
+                    pageErrors,
+                    requests: verdict.total,
+                    failedLocal: verdict.failed,
+                    hosts: verdict.hosts,
+                    strayHosts: verdict.stray,
+                    canceledByNavigation: verdict.canceled,
+                    externalFailed: verdict.externalFailed,
+                    dist,
+                };
+            } finally {
+                net.stop();
+                await page.send("Emulation.setEmulatedMedia", { features: [] });
+            }
+            return { steps, files, data };
+        },
+    },
 };
 
 async function flowCommand(args, { withPage, root, rel }) {
@@ -2424,7 +3344,7 @@ async function flowCommand(args, { withPage, root, rel }) {
                 const [file] = await page.screenshot(join(dir, `${label}-${width}.png`));
                 return rel(file);
             };
-            const result = await flow.run(page, { shot, width, root });
+            const result = await flow.run(page, { shot, width, root, state });
             results.push({ width, ok: result.steps.every((s) => s.ok), ...result });
         }
         const failures = page.consoleErrors.length;
@@ -2537,7 +3457,7 @@ export default {
     },
 
     help: [
-        "flow --list                        list flows (shell, anchors, assets, layout, hero-story, work, how-toolbelt, nav, dialog-media, parity, unknown-url)",
+        "flow --list                        list flows (shell, anchors, assets, layout, hero-story, work, how-toolbelt, nav, dialog-media, parity, unknown-url, quality)",
         "flow <name> [--width 390,1440]     run a flow at each width; screenshots go to the evidence folder",
         "fit wide                           no horizontal overflow at 1440 and 1920, anchors present",
     ],
