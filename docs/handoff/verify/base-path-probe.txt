@@ -1,0 +1,29 @@
+{
+  "target": "http://localhost:4777/x/",
+  "url": "http://localhost:4777/",
+  "title": "Kenneth Masing: Full-Stack & AI Engineer",
+  "brokenImages": 21,
+  "images": 45,
+  "cvHref": "http://localhost:4777/cv.pdf",
+  "firstVideoPoster": "http://localhost:4777/assets/media/staging-hub-poster.jpg",
+  "failedResponses": [
+    "404 http://localhost:4777/assets/icons/lucide-mail.svg",
+    "404 http://localhost:4777/assets/media/staging-hub-poster.jpg",
+    "404 http://localhost:4777/assets/icons/si-github.svg",
+    "404 http://localhost:4777/assets/icons/si-linkedin.svg",
+    "404 http://localhost:4777/assets/icons/ms-open-in-new.svg",
+    "404 http://localhost:4777/assets/media/hollow-hall-poster.jpg",
+    "404 http://localhost:4777/assets/icons/figma.svg",
+    "404 http://localhost:4777/assets/icons/ms-code.svg",
+    "404 http://localhost:4777/assets/icons/ms-dns.svg",
+    "404 http://localhost:4777/assets/media/hiraya-poster.jpg",
+    "404 http://localhost:4777/assets/media/kisetsu-spa-poster.jpg",
+    "404 http://localhost:4777/assets/media/altmobility-poster.jpg",
+    "404 http://localhost:4777/assets/media/staging-hub.mp4",
+    "404 http://localhost:4777/assets/media/hollow-hall.mp4",
+    "404 http://localhost:4777/assets/media/agentic-loop-diagram.webp",
+    "404 http://localhost:4777/assets/media/hiraya.mp4",
+    "404 http://localhost:4777/assets/media/altmobility.mp4",
+    "404 http://localhost:4777/assets/media/kisetsu-spa.mp4"
+  ]
+}

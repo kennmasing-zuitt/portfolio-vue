@@ -1,0 +1,28 @@
+# PVUE-16 scope, 2026-12-18T18:01:12Z; origin/main = 55ffe68
+
+ README.md                                 |   89 +-
+ docs/handoff/content-and-assets.md        |   35 +
+ docs/handoff/evidence.md                  |   65 +
+ docs/handoff/publishing.md                |   95 +
+ docs/handoff/verify/base-path-build.txt   |   15 +
+ docs/handoff/verify/base-path-probe.txt   |   29 +
+ docs/handoff/verify/checks.txt            |   69 +
+ docs/handoff/verify/clones.txt            |    8 +
+ docs/handoff/verify/doctor.json           |   59 +
+ docs/handoff/verify/fit-wide.json         |   25 +
+ docs/handoff/verify/flow-anchors.json     |  114 +
+ docs/handoff/verify/flow-assets.json      |  152 +
+ docs/handoff/verify/flow-parity.json      |  173 ++
+ docs/handoff/verify/flow-quality.json     | 4592 +++++++++++++++++++++++++++++
+ docs/handoff/verify/flow-unknown-url.json |   58 +
+ docs/handoff/verify/root-probe.txt        |   10 +
+ docs/handoff/verify/scope.txt             |    2 +
+ docs/migration/README.md                  |    1 +
+ src/handoff.test.js                       |  158 +
+ 19 files changed, 5727 insertions(+), 22 deletions(-)
+
+## changed files outside README.md, docs/, src/handoff.test.js (expect none)
+(end)
+
+## .github/workflows
+ci.yml

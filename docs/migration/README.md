@@ -13,6 +13,7 @@ The live site is the authority; the `portfolio-revamp` source at `632236d` was b
 | `screenshots/` | Real renders of the live site (1440 and 390 full page, menu open, rail, footer CTA, reduced motion) and `manifest.json` |
 | `visual-parity.md` | Live vs build at 390, 1024, 1280 and 1600 (PVUE-14): pixels, fonts, spacing, colors, media, navigation, cards, footer, short and menu-open views, differences for Kenneth, re-run commands. Evidence in `screenshots/pvue-14/` |
 | `quality-proof.md` | Production-build quality proof (PVUE-15): install/lint/format/test/build logs, links and media, metadata vs live, keyboard, dialog, headings, alts, reduced motion, page errors, scope. Evidence in `screenshots/pvue-15/` |
+| `docs/handoff/content-and-assets.md`, `docs/handoff/publishing.md`, `docs/handoff/evidence.md` | Handoff (PVUE-16): where content, résumé, media and tokens are maintained; base path, hosting, cutover and rollback checklists (nothing enabled); index of the parity and quality evidence |
 | `capture/` | `capture.mjs`, `compare.mjs` and their raw output: `probe-results.json`, `live-vs-source.json` |
 
 ## Re-capturing

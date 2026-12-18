@@ -1,0 +1,59 @@
+{
+  "ok": true,
+  "project": "portfolio-vue",
+  "base": "http://127.0.0.1:45229/",
+  "revision": "55ffe68+changes:dde2504c",
+  "evidence": ".verify/evidence/pvue-16",
+  "checks": [
+    {
+      "check": "app process 2688730",
+      "ok": true
+    },
+    {
+      "check": "chrome process 2688760",
+      "ok": true
+    },
+    {
+      "check": "app answers",
+      "ok": true,
+      "detail": "http://127.0.0.1:45229/ -> HTTP 200"
+    },
+    {
+      "check": "chrome answers",
+      "ok": true,
+      "detail": "http://127.0.0.1:41527/json/version -> HTTP 200"
+    },
+    {
+      "check": "build matches the source",
+      "ok": true,
+      "detail": "55ffe68+changes:dde2504c"
+    },
+    {
+      "check": "title is the portfolio title",
+      "ok": true,
+      "detail": "Kenneth Masing: Full-Stack & AI Engineer"
+    },
+    {
+      "check": "main#main present",
+      "ok": true
+    },
+    {
+      "check": "anchors in order",
+      "ok": true,
+      "detail": "story,work,how-i-work,toolbelt,contact"
+    },
+    {
+      "check": "skip link targets #main",
+      "ok": true,
+      "detail": "#main"
+    },
+    {
+      "check": "no starter text",
+      "ok": true
+    },
+    {
+      "check": "dist/ matches the build `up` made",
+      "ok": true
+    }
+  ]
+}

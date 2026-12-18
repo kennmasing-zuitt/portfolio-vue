@@ -1,0 +1,173 @@
+{
+  "ok": true,
+  "flow": "parity",
+  "results": [
+    {
+      "width": 390,
+      "ok": true,
+      "steps": [
+        {
+          "check": "P1 390x844: no horizontal overflow at 7 scroll positions",
+          "ok": true,
+          "detail": "0,0,0,0,0,0,0"
+        },
+        {
+          "check": "P1 390x844: no clipped text",
+          "ok": true,
+          "detail": "[]"
+        },
+        {
+          "check": "P1 390x844: no overlapping controls",
+          "ok": true,
+          "detail": "[]"
+        },
+        {
+          "check": "P3 menu open 390x844: no horizontal overflow",
+          "ok": true,
+          "detail": "0"
+        },
+        {
+          "check": "P3 menu open 390x844: dialog fills the viewport",
+          "ok": true,
+          "detail": "{\"x\":0,\"y\":0,\"w\":390,\"h\":844}"
+        },
+        {
+          "check": "P3 menu open 390x844: content fits, or the dialog scrolls (844/844, overflow-y auto)",
+          "ok": true
+        },
+        {
+          "check": "P3 menu open 390x844: every link reachable inside the dialog",
+          "ok": true,
+          "detail": "[]"
+        },
+        {
+          "check": "P3 menu open 390x844: body scroll locked",
+          "ok": true,
+          "detail": "hidden"
+        },
+        {
+          "check": "P3 menu open 390x844: close button inside the viewport",
+          "ok": true
+        },
+        {
+          "check": "P3 menu open 390x844: no clipped text",
+          "ok": true,
+          "detail": "[]"
+        },
+        {
+          "check": "P3 menu open 390x844: no overlapping controls",
+          "ok": true,
+          "detail": "[]"
+        },
+        {
+          "check": "P3 menu open 390x500: no horizontal overflow",
+          "ok": true,
+          "detail": "0"
+        },
+        {
+          "check": "P3 menu open 390x500: dialog fills the viewport",
+          "ok": true,
+          "detail": "{\"x\":0,\"y\":0,\"w\":390,\"h\":500}"
+        },
+        {
+          "check": "P3 menu open 390x500: content fits, or the dialog scrolls (757/500, overflow-y auto)",
+          "ok": true
+        },
+        {
+          "check": "P3 menu open 390x500: every link reachable inside the dialog",
+          "ok": true,
+          "detail": "[]"
+        },
+        {
+          "check": "P3 menu open 390x500: body scroll locked",
+          "ok": true,
+          "detail": "hidden"
+        },
+        {
+          "check": "P3 menu open 390x500: close button inside the viewport",
+          "ok": true
+        },
+        {
+          "check": "P3 menu open 390x500: no clipped text",
+          "ok": true,
+          "detail": "[]"
+        },
+        {
+          "check": "P3 menu open 390x500: no overlapping controls",
+          "ok": true,
+          "detail": "[]"
+        },
+        {
+          "check": "P3 menu open 844x390: no horizontal overflow",
+          "ok": true,
+          "detail": "0"
+        },
+        {
+          "check": "P3 menu open 844x390: dialog fills the viewport",
+          "ok": true,
+          "detail": "{\"x\":0,\"y\":0,\"w\":844,\"h\":390}"
+        },
+        {
+          "check": "P3 menu open 844x390: content fits, or the dialog scrolls (757/390, overflow-y auto)",
+          "ok": true
+        },
+        {
+          "check": "P3 menu open 844x390: every link reachable inside the dialog",
+          "ok": true,
+          "detail": "[]"
+        },
+        {
+          "check": "P3 menu open 844x390: body scroll locked",
+          "ok": true,
+          "detail": "hidden"
+        },
+        {
+          "check": "P3 menu open 844x390: close button inside the viewport",
+          "ok": true
+        },
+        {
+          "check": "P3 menu open 844x390: no clipped text",
+          "ok": true,
+          "detail": "[]"
+        },
+        {
+          "check": "P3 menu open 844x390: no overlapping controls",
+          "ok": true,
+          "detail": "[]"
+        }
+      ],
+      "files": [
+        ".verify/evidence/pvue-16/parity-390.png",
+        ".verify/evidence/pvue-16/parity-menu-open-390x844-390.png",
+        ".verify/evidence/pvue-16/parity-menu-open-390x500-390.png",
+        ".verify/evidence/pvue-16/parity-menu-open-844x390-390.png"
+      ],
+      "notes": []
+    },
+    {
+      "width": 1440,
+      "ok": true,
+      "steps": [
+        {
+          "check": "P1 1440x900: no horizontal overflow at 7 scroll positions",
+          "ok": true,
+          "detail": "0,0,0,0,0,0,0"
+        },
+        {
+          "check": "P1 1440x900: no clipped text",
+          "ok": true,
+          "detail": "[]"
+        },
+        {
+          "check": "P1 1440x900: no overlapping controls",
+          "ok": true,
+          "detail": "[]"
+        }
+      ],
+      "files": [
+        ".verify/evidence/pvue-16/parity-1440.png"
+      ],
+      "notes": []
+    }
+  ]
+}
