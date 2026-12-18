@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "check": "no horizontal overflow at 1440",
+      "ok": true,
+      "detail": "scrollWidth - innerWidth = 0"
+    },
+    {
+      "check": "anchors in order at 1440",
+      "ok": true,
+      "detail": "story,work,how-i-work,toolbelt,contact"
+    },
+    {
+      "check": "no horizontal overflow at 1920",
+      "ok": true,
+      "detail": "scrollWidth - innerWidth = 0"
+    },
+    {
+      "check": "anchors in order at 1920",
+      "ok": true,
+      "detail": "story,work,how-i-work,toolbelt,contact"
+    }
+  ]
+}

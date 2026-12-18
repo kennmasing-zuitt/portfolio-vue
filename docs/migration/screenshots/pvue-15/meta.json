@@ -1,0 +1,346 @@
+{
+  "date": "2026-12-18T17:17:08.544Z",
+  "liveUrl": "https://kenneth.masings.com/",
+  "liveStatus": 200,
+  "live": {
+    "lang": "en",
+    "title": "Kenneth Masing: Full-Stack & AI Engineer",
+    "description": "Licensed architect turned full-stack and AI engineer. Business platforms, thoughtful interfaces and AI-agent workflows with human approval at every gate.",
+    "canonical": "https://kenneth.masings.com/",
+    "ogType": "website",
+    "ogTitle": "Kenneth Masing: Full-Stack & AI Engineer",
+    "ogDescription": "I drew buildings. Now I build software. Explore business platforms, interfaces and human-led AI workflows.",
+    "ogUrl": "https://kenneth.masings.com/",
+    "ogImage": "https://kenneth.masings.com/assets/media/og-image.jpg",
+    "twitterCard": "summary_large_image",
+    "themeColor": "#173B6C",
+    "icon": "favicon.svg",
+    "iconType": "image/svg+xml",
+    "appleTouchIcon": "apple-touch-icon.png",
+    "metaNames": [
+      "viewport",
+      "theme-color",
+      "description",
+      "og:type",
+      "og:title",
+      "og:description",
+      "og:url",
+      "og:image",
+      "twitter:card"
+    ]
+  },
+  "widths": {
+    "390": {
+      "ok": true,
+      "ogImage": {
+        "url": "/assets/media/og-image.jpg",
+        "status": 200,
+        "type": "image/jpeg",
+        "bytes": 152265,
+        "sha256": "d55cba271a2e859b5caebd914a6142bc29e6f5b46e0535b757ec3980d8395196",
+        "size": [
+          1200,
+          630
+        ]
+      },
+      "rows": [
+        {
+          "field": "lang",
+          "build": "en",
+          "live": "en",
+          "same": true,
+          "equivalent": false
+        },
+        {
+          "field": "title",
+          "build": "Kenneth Masing: Full-Stack & AI Engineer",
+          "live": "Kenneth Masing: Full-Stack & AI Engineer",
+          "same": true,
+          "equivalent": false
+        },
+        {
+          "field": "description",
+          "build": "Licensed architect turned full-stack and AI engineer. Business platforms, thoughtful interfaces and AI-agent workflows with human approval at every gate.",
+          "live": "Licensed architect turned full-stack and AI engineer. Business platforms, thoughtful interfaces and AI-agent workflows with human approval at every gate.",
+          "same": true,
+          "equivalent": false
+        },
+        {
+          "field": "canonical",
+          "build": "https://kenneth.masings.com/",
+          "live": "https://kenneth.masings.com/",
+          "same": true,
+          "equivalent": false
+        },
+        {
+          "field": "ogType",
+          "build": "website",
+          "live": "website",
+          "same": true,
+          "equivalent": false
+        },
+        {
+          "field": "ogTitle",
+          "build": "Kenneth Masing: Full-Stack & AI Engineer",
+          "live": "Kenneth Masing: Full-Stack & AI Engineer",
+          "same": true,
+          "equivalent": false
+        },
+        {
+          "field": "ogDescription",
+          "build": "I drew buildings. Now I build software. Explore business platforms, interfaces and human-led AI workflows.",
+          "live": "I drew buildings. Now I build software. Explore business platforms, interfaces and human-led AI workflows.",
+          "same": true,
+          "equivalent": false
+        },
+        {
+          "field": "ogUrl",
+          "build": "https://kenneth.masings.com/",
+          "live": "https://kenneth.masings.com/",
+          "same": true,
+          "equivalent": false
+        },
+        {
+          "field": "ogImage",
+          "build": "https://kenneth.masings.com/assets/media/og-image.jpg",
+          "live": "https://kenneth.masings.com/assets/media/og-image.jpg",
+          "same": true,
+          "equivalent": false
+        },
+        {
+          "field": "twitterCard",
+          "build": "summary_large_image",
+          "live": "summary_large_image",
+          "same": true,
+          "equivalent": false
+        },
+        {
+          "field": "themeColor",
+          "build": "#173B6C",
+          "live": "#173B6C",
+          "same": true,
+          "equivalent": false
+        },
+        {
+          "field": "icon",
+          "build": "/favicon.svg",
+          "live": "favicon.svg",
+          "same": false,
+          "equivalent": true
+        },
+        {
+          "field": "iconType",
+          "build": "image/svg+xml",
+          "live": "image/svg+xml",
+          "same": true,
+          "equivalent": false
+        },
+        {
+          "field": "appleTouchIcon",
+          "build": "/apple-touch-icon.png",
+          "live": "apple-touch-icon.png",
+          "same": false,
+          "equivalent": true
+        }
+      ],
+      "metaNames": {
+        "build": [
+          "description",
+          "og:description",
+          "og:image",
+          "og:title",
+          "og:type",
+          "og:url",
+          "theme-color",
+          "twitter:card",
+          "viewport"
+        ],
+        "live": [
+          "description",
+          "og:description",
+          "og:image",
+          "og:title",
+          "og:type",
+          "og:url",
+          "theme-color",
+          "twitter:card",
+          "viewport"
+        ]
+      },
+      "sameMetaNames": true
+    },
+    "1440": {
+      "ok": true,
+      "ogImage": {
+        "url": "/assets/media/og-image.jpg",
+        "status": 200,
+        "type": "image/jpeg",
+        "bytes": 152265,
+        "sha256": "d55cba271a2e859b5caebd914a6142bc29e6f5b46e0535b757ec3980d8395196",
+        "size": [
+          1200,
+          630
+        ]
+      },
+      "rows": [
+        {
+          "field": "lang",
+          "build": "en",
+          "live": "en",
+          "same": true,
+          "equivalent": false
+        },
+        {
+          "field": "title",
+          "build": "Kenneth Masing: Full-Stack & AI Engineer",
+          "live": "Kenneth Masing: Full-Stack & AI Engineer",
+          "same": true,
+          "equivalent": false
+        },
+        {
+          "field": "description",
+          "build": "Licensed architect turned full-stack and AI engineer. Business platforms, thoughtful interfaces and AI-agent workflows with human approval at every gate.",
+          "live": "Licensed architect turned full-stack and AI engineer. Business platforms, thoughtful interfaces and AI-agent workflows with human approval at every gate.",
+          "same": true,
+          "equivalent": false
+        },
+        {
+          "field": "canonical",
+          "build": "https://kenneth.masings.com/",
+          "live": "https://kenneth.masings.com/",
+          "same": true,
+          "equivalent": false
+        },
+        {
+          "field": "ogType",
+          "build": "website",
+          "live": "website",
+          "same": true,
+          "equivalent": false
+        },
+        {
+          "field": "ogTitle",
+          "build": "Kenneth Masing: Full-Stack & AI Engineer",
+          "live": "Kenneth Masing: Full-Stack & AI Engineer",
+          "same": true,
+          "equivalent": false
+        },
+        {
+          "field": "ogDescription",
+          "build": "I drew buildings. Now I build software. Explore business platforms, interfaces and human-led AI workflows.",
+          "live": "I drew buildings. Now I build software. Explore business platforms, interfaces and human-led AI workflows.",
+          "same": true,
+          "equivalent": false
+        },
+        {
+          "field": "ogUrl",
+          "build": "https://kenneth.masings.com/",
+          "live": "https://kenneth.masings.com/",
+          "same": true,
+          "equivalent": false
+        },
+        {
+          "field": "ogImage",
+          "build": "https://kenneth.masings.com/assets/media/og-image.jpg",
+          "live": "https://kenneth.masings.com/assets/media/og-image.jpg",
+          "same": true,
+          "equivalent": false
+        },
+        {
+          "field": "twitterCard",
+          "build": "summary_large_image",
+          "live": "summary_large_image",
+          "same": true,
+          "equivalent": false
+        },
+        {
+          "field": "themeColor",
+          "build": "#173B6C",
+          "live": "#173B6C",
+          "same": true,
+          "equivalent": false
+        },
+        {
+          "field": "icon",
+          "build": "/favicon.svg",
+          "live": "favicon.svg",
+          "same": false,
+          "equivalent": true
+        },
+        {
+          "field": "iconType",
+          "build": "image/svg+xml",
+          "live": "image/svg+xml",
+          "same": true,
+          "equivalent": false
+        },
+        {
+          "field": "appleTouchIcon",
+          "build": "/apple-touch-icon.png",
+          "live": "apple-touch-icon.png",
+          "same": false,
+          "equivalent": true
+        }
+      ],
+      "metaNames": {
+        "build": [
+          "description",
+          "og:description",
+          "og:image",
+          "og:title",
+          "og:type",
+          "og:url",
+          "theme-color",
+          "twitter:card",
+          "viewport"
+        ],
+        "live": [
+          "description",
+          "og:description",
+          "og:image",
+          "og:title",
+          "og:type",
+          "og:url",
+          "theme-color",
+          "twitter:card",
+          "viewport"
+        ]
+      },
+      "sameMetaNames": true
+    }
+  },
+  "differences": [
+    {
+      "width": 390,
+      "field": "icon",
+      "build": "/favicon.svg",
+      "live": "favicon.svg",
+      "same": false,
+      "equivalent": true
+    },
+    {
+      "width": 390,
+      "field": "appleTouchIcon",
+      "build": "/apple-touch-icon.png",
+      "live": "apple-touch-icon.png",
+      "same": false,
+      "equivalent": true
+    },
+    {
+      "width": 1440,
+      "field": "icon",
+      "build": "/favicon.svg",
+      "live": "favicon.svg",
+      "same": false,
+      "equivalent": true
+    },
+    {
+      "width": 1440,
+      "field": "appleTouchIcon",
+      "build": "/apple-touch-icon.png",
+      "live": "apple-touch-icon.png",
+      "same": false,
+      "equivalent": true
+    }
+  ]
+}

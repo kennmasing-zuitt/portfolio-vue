@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "flow": "unknown-url",
+  "results": [
+    {
+      "width": 390,
+      "ok": true,
+      "steps": [
+        {
+          "check": "/does-not-exist -> /",
+          "ok": true
+        },
+        {
+          "check": "shell still shown",
+          "ok": true
+        },
+        {
+          "check": "/about#work -> /#work",
+          "ok": true,
+          "detail": "/#work"
+        },
+        {
+          "check": "no About page",
+          "ok": true
+        }
+      ],
+      "files": [
+        ".verify/evidence/pvue-15/unknown-url-390.png"
+      ]
+    }
+  ]
+}

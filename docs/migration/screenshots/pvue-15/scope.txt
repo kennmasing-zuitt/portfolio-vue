@@ -1,0 +1,39 @@
+# PVUE-15 scope check, 2026-12-18T17:16:51Z
+
+## git diff --stat origin/main (index, evidence folder excluded; origin/main = f12a05a)
+ AGENTS.md                                |   2 +-
+ docs/migration/README.md                 |   1 +
+ docs/migration/capture/quality-check.mjs | 203 +++++++
+ docs/migration/quality-proof.md          | 146 +++++
+ scripts/verify/project.mjs               | 918 ++++++++++++++++++++++++++++++-
+ src/quality.test.js                      | 410 ++++++++++++++
+ 6 files changed, 1677 insertions(+), 3 deletions(-)
+
+## changed files under public/, src/styles/, .github/, vite.config.js, index.html, package.json, package-lock.json (expect none)
+(end)
+
+## changed files under src/ other than quality.test.js (expect none)
+(end)
+
+## .github/workflows
+ci.yml
+
+## CNAME files (expect none)
+(end)
+
+## base in vite.config.js (expect none)
+(end)
+
+## new dependencies: package.json and package-lock.json diff vs origin/main (expect empty)
+0
+
+## read-only repositories (HEAD and git status --short) before this work
+632236db4d7e55368797aa28e3fbf147753674a8
+4640bda03ffc3d40b89304bb692629150a345055
+
+## after
+632236db4d7e55368797aa28e3fbf147753674a8
+4640bda03ffc3d40b89304bb692629150a345055
+
+## processes left from this checkout after verify down (expect 0)
+0

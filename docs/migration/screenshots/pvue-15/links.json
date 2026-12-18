@@ -1,0 +1,743 @@
+{
+  "date": "2026-12-18T17:17:08.544Z",
+  "mailto": [
+    "mailto:kennethmasing@gmail.com"
+  ],
+  "external": [
+    {
+      "href": "https://github.com/kennmasing-zuitt",
+      "class": "ok",
+      "status": 200,
+      "finalUrl": "https://github.com/kennmasing-zuitt",
+      "linkedOnLive": true,
+      "date": "2026-12-18T17:17:08.700Z",
+      "attempts": [
+        {
+          "method": "HEAD",
+          "ua": "node",
+          "status": 200,
+          "finalUrl": "https://github.com/kennmasing-zuitt",
+          "server": "github.com",
+          "ms": 27
+        }
+      ]
+    },
+    {
+      "href": "https://www.linkedin.com/in/kennmasing",
+      "class": "blocked-by-service",
+      "status": 999,
+      "finalUrl": "https://www.linkedin.com/in/kennmasing",
+      "linkedOnLive": true,
+      "date": "2026-12-18T17:17:11.389Z",
+      "attempts": [
+        {
+          "method": "HEAD",
+          "ua": "node",
+          "status": 999,
+          "finalUrl": "https://www.linkedin.com/in/kennmasing",
+          "server": "cloudflare",
+          "ms": 320
+        },
+        {
+          "method": "GET",
+          "ua": "node",
+          "status": 999,
+          "finalUrl": "https://www.linkedin.com/in/kennmasing",
+          "server": "cloudflare",
+          "ms": 819
+        },
+        {
+          "method": "GET",
+          "ua": "browser",
+          "status": 999,
+          "finalUrl": "https://www.linkedin.com/in/kennmasing",
+          "server": "cloudflare",
+          "ms": 753
+        },
+        {
+          "method": "GET",
+          "ua": "browser",
+          "status": 999,
+          "finalUrl": "https://www.linkedin.com/in/kennmasing",
+          "server": "cloudflare",
+          "ms": 796
+        }
+      ]
+    },
+    {
+      "href": "https://staging-hub.masings.com/",
+      "class": "ok",
+      "status": 200,
+      "finalUrl": "https://staging-hub.masings.com/",
+      "linkedOnLive": true,
+      "date": "2026-12-18T17:17:11.428Z",
+      "attempts": [
+        {
+          "method": "HEAD",
+          "ua": "node",
+          "status": 200,
+          "finalUrl": "https://staging-hub.masings.com/",
+          "server": "nginx/1.30.7",
+          "ms": 39
+        }
+      ]
+    },
+    {
+      "href": "https://www.figma.com/design/Slqy7eXUPG4SayBfH5s7z7",
+      "class": "blocked-by-service",
+      "status": 405,
+      "finalUrl": "https://www.figma.com/design/Slqy7eXUPG4SayBfH5s7z7",
+      "linkedOnLive": true,
+      "date": "2026-12-18T17:17:11.496Z",
+      "attempts": [
+        {
+          "method": "HEAD",
+          "ua": "node",
+          "status": 405,
+          "finalUrl": "https://www.figma.com/design/Slqy7eXUPG4SayBfH5s7z7",
+          "server": "CloudFront",
+          "ms": 25
+        },
+        {
+          "method": "GET",
+          "ua": "node",
+          "status": 405,
+          "finalUrl": "https://www.figma.com/design/Slqy7eXUPG4SayBfH5s7z7",
+          "server": "CloudFront",
+          "ms": 16
+        },
+        {
+          "method": "GET",
+          "ua": "browser",
+          "status": 405,
+          "finalUrl": "https://www.figma.com/design/Slqy7eXUPG4SayBfH5s7z7",
+          "server": "CloudFront",
+          "ms": 19
+        },
+        {
+          "method": "GET",
+          "ua": "browser",
+          "status": 405,
+          "finalUrl": "https://www.figma.com/design/Slqy7eXUPG4SayBfH5s7z7",
+          "server": "CloudFront",
+          "ms": 8
+        }
+      ]
+    },
+    {
+      "href": "https://hollowhall.masings.com/",
+      "class": "ok",
+      "status": 200,
+      "finalUrl": "https://hollowhall.masings.com/",
+      "linkedOnLive": true,
+      "date": "2026-12-18T17:17:11.526Z",
+      "attempts": [
+        {
+          "method": "HEAD",
+          "ua": "node",
+          "status": 200,
+          "finalUrl": "https://hollowhall.masings.com/",
+          "server": "nginx/1.30.7",
+          "ms": 30
+        }
+      ]
+    },
+    {
+      "href": "https://github.com/kennmasing-zuitt/hollow-hall-client",
+      "class": "ok",
+      "status": 200,
+      "finalUrl": "https://github.com/kennmasing-zuitt/hollow-hall-client",
+      "linkedOnLive": true,
+      "date": "2026-12-18T17:17:11.549Z",
+      "attempts": [
+        {
+          "method": "HEAD",
+          "ua": "node",
+          "status": 200,
+          "finalUrl": "https://github.com/kennmasing-zuitt/hollow-hall-client",
+          "server": "github.com",
+          "ms": 22
+        }
+      ]
+    },
+    {
+      "href": "https://github.com/kennmasing-zuitt/event-booking-system-server",
+      "class": "ok",
+      "status": 200,
+      "finalUrl": "https://github.com/kennmasing-zuitt/event-booking-system-server",
+      "linkedOnLive": true,
+      "date": "2026-12-18T17:17:11.575Z",
+      "attempts": [
+        {
+          "method": "HEAD",
+          "ua": "node",
+          "status": 200,
+          "finalUrl": "https://github.com/kennmasing-zuitt/event-booking-system-server",
+          "server": "github.com",
+          "ms": 26
+        }
+      ]
+    },
+    {
+      "href": "https://kisetsuspa.masings.com/",
+      "class": "ok",
+      "status": 200,
+      "finalUrl": "https://kisetsuspa.masings.com/",
+      "linkedOnLive": true,
+      "date": "2026-12-18T17:17:11.600Z",
+      "attempts": [
+        {
+          "method": "HEAD",
+          "ua": "node",
+          "status": 200,
+          "finalUrl": "https://kisetsuspa.masings.com/",
+          "server": "nginx/1.30.7",
+          "ms": 24
+        }
+      ]
+    },
+    {
+      "href": "https://github.com/kennmasing-zuitt/kisetsuspa-web",
+      "class": "ok",
+      "status": 200,
+      "finalUrl": "https://github.com/kennmasing-zuitt/kisetsuspa-web",
+      "linkedOnLive": true,
+      "date": "2026-12-18T17:17:11.621Z",
+      "attempts": [
+        {
+          "method": "HEAD",
+          "ua": "node",
+          "status": 200,
+          "finalUrl": "https://github.com/kennmasing-zuitt/kisetsuspa-web",
+          "server": "github.com",
+          "ms": 21
+        }
+      ]
+    },
+    {
+      "href": "https://www.figma.com/design/rdM885pLqrH995q4N2ArD2",
+      "class": "blocked-by-service",
+      "status": 405,
+      "finalUrl": "https://www.figma.com/design/rdM885pLqrH995q4N2ArD2",
+      "linkedOnLive": true,
+      "date": "2026-12-18T17:17:11.658Z",
+      "attempts": [
+        {
+          "method": "HEAD",
+          "ua": "node",
+          "status": 405,
+          "finalUrl": "https://www.figma.com/design/rdM885pLqrH995q4N2ArD2",
+          "server": "CloudFront",
+          "ms": 7
+        },
+        {
+          "method": "GET",
+          "ua": "node",
+          "status": 405,
+          "finalUrl": "https://www.figma.com/design/rdM885pLqrH995q4N2ArD2",
+          "server": "CloudFront",
+          "ms": 6
+        },
+        {
+          "method": "GET",
+          "ua": "browser",
+          "status": 405,
+          "finalUrl": "https://www.figma.com/design/rdM885pLqrH995q4N2ArD2",
+          "server": "CloudFront",
+          "ms": 16
+        },
+        {
+          "method": "GET",
+          "ua": "browser",
+          "status": 405,
+          "finalUrl": "https://www.figma.com/design/rdM885pLqrH995q4N2ArD2",
+          "server": "CloudFront",
+          "ms": 7
+        }
+      ]
+    },
+    {
+      "href": "https://airline-booking-system.masings.com/",
+      "class": "ok",
+      "status": 200,
+      "finalUrl": "https://airline-booking-system.masings.com/",
+      "linkedOnLive": true,
+      "date": "2026-12-18T17:17:11.680Z",
+      "attempts": [
+        {
+          "method": "HEAD",
+          "ua": "node",
+          "status": 200,
+          "finalUrl": "https://airline-booking-system.masings.com/",
+          "server": "nginx/1.30.7",
+          "ms": 22
+        }
+      ]
+    },
+    {
+      "href": "https://github.com/kennmasing-zuitt/airline-booking-system",
+      "class": "ok",
+      "status": 200,
+      "finalUrl": "https://github.com/kennmasing-zuitt/airline-booking-system",
+      "linkedOnLive": true,
+      "date": "2026-12-18T17:17:11.702Z",
+      "attempts": [
+        {
+          "method": "HEAD",
+          "ua": "node",
+          "status": 200,
+          "finalUrl": "https://github.com/kennmasing-zuitt/airline-booking-system",
+          "server": "github.com",
+          "ms": 22
+        }
+      ]
+    },
+    {
+      "href": "https://altmobility.masings.com/",
+      "class": "ok",
+      "status": 200,
+      "finalUrl": "https://altmobility.masings.com/",
+      "linkedOnLive": true,
+      "date": "2026-12-18T17:17:11.725Z",
+      "attempts": [
+        {
+          "method": "HEAD",
+          "ua": "node",
+          "status": 200,
+          "finalUrl": "https://altmobility.masings.com/",
+          "server": "nginx/1.30.7",
+          "ms": 22
+        }
+      ]
+    },
+    {
+      "href": "https://github.com/kennmasing-zuitt/b40-capstone1-revamp",
+      "class": "ok",
+      "status": 200,
+      "finalUrl": "https://github.com/kennmasing-zuitt/b40-capstone1-revamp",
+      "linkedOnLive": true,
+      "date": "2026-12-18T17:17:11.748Z",
+      "attempts": [
+        {
+          "method": "HEAD",
+          "ua": "node",
+          "status": 200,
+          "finalUrl": "https://github.com/kennmasing-zuitt/b40-capstone1-revamp",
+          "server": "github.com",
+          "ms": 23
+        }
+      ]
+    },
+    {
+      "href": "https://www.figma.com/design/vBz92oszjc6LmBYQ8lDVmv",
+      "class": "blocked-by-service",
+      "status": 405,
+      "finalUrl": "https://www.figma.com/design/vBz92oszjc6LmBYQ8lDVmv",
+      "linkedOnLive": true,
+      "date": "2026-12-18T17:17:11.784Z",
+      "attempts": [
+        {
+          "method": "HEAD",
+          "ua": "node",
+          "status": 405,
+          "finalUrl": "https://www.figma.com/design/vBz92oszjc6LmBYQ8lDVmv",
+          "server": "CloudFront",
+          "ms": 7
+        },
+        {
+          "method": "GET",
+          "ua": "node",
+          "status": 405,
+          "finalUrl": "https://www.figma.com/design/vBz92oszjc6LmBYQ8lDVmv",
+          "server": "CloudFront",
+          "ms": 6
+        },
+        {
+          "method": "GET",
+          "ua": "browser",
+          "status": 405,
+          "finalUrl": "https://www.figma.com/design/vBz92oszjc6LmBYQ8lDVmv",
+          "server": "CloudFront",
+          "ms": 16
+        },
+        {
+          "method": "GET",
+          "ua": "browser",
+          "status": 405,
+          "finalUrl": "https://www.figma.com/design/vBz92oszjc6LmBYQ8lDVmv",
+          "server": "CloudFront",
+          "ms": 7
+        }
+      ]
+    },
+    {
+      "href": "https://github.com/kennmasing-zuitt/portfolio-revamp",
+      "class": "ok",
+      "status": 200,
+      "finalUrl": "https://github.com/kennmasing-zuitt/portfolio-revamp",
+      "linkedOnLive": true,
+      "date": "2026-12-18T17:17:11.808Z",
+      "attempts": [
+        {
+          "method": "HEAD",
+          "ua": "node",
+          "status": 200,
+          "finalUrl": "https://github.com/kennmasing-zuitt/portfolio-revamp",
+          "server": "github.com",
+          "ms": 24
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "ok": 12,
+    "blocked-by-service": 4
+  },
+  "pages": [
+    {
+      "width": 390,
+      "anchors": 50,
+      "differencesFromLiveTable": [],
+      "sectionLinkClicks": [
+        {
+          "zone": "mobile-dialog",
+          "id": "story",
+          "hash": "#story",
+          "path": "/",
+          "target": true
+        },
+        {
+          "zone": "mobile-dialog",
+          "id": "work",
+          "hash": "#work",
+          "path": "/",
+          "target": true
+        },
+        {
+          "zone": "mobile-dialog",
+          "id": "how-i-work",
+          "hash": "#how-i-work",
+          "path": "/",
+          "target": true
+        },
+        {
+          "zone": "mobile-dialog",
+          "id": "toolbelt",
+          "hash": "#toolbelt",
+          "path": "/",
+          "target": true
+        },
+        {
+          "zone": "mobile-dialog",
+          "id": "contact",
+          "hash": "#contact",
+          "path": "/",
+          "target": true
+        }
+      ],
+      "files": {
+        "cv": {
+          "url": "cv.pdf",
+          "status": 200,
+          "type": "application/pdf",
+          "bytes": 10266,
+          "sha256": "ac8a593bc5082b3628fbcb045e6fa2a57e85d125a5dfbbcfd435dbdf8d98adf3"
+        },
+        "favicon": {
+          "url": "/favicon.svg",
+          "status": 200,
+          "type": "image/svg+xml",
+          "bytes": 318,
+          "sha256": "1957902acc3405baaced0912b64f74f95fee25bb4123c9d7b8f0e292671b1c49"
+        },
+        "appleTouchIcon": {
+          "url": "/apple-touch-icon.png",
+          "status": 200,
+          "type": "image/png",
+          "bytes": 2557,
+          "sha256": "f9e9e034cf63ad3fb919d428329600203b9139c9716b2c030bb751d09c8bf0e8"
+        },
+        "ogImage": {
+          "url": "/assets/media/og-image.jpg",
+          "status": 200,
+          "type": "image/jpeg",
+          "bytes": 152265,
+          "sha256": "d55cba271a2e859b5caebd914a6142bc29e6f5b46e0535b757ec3980d8395196",
+          "size": [
+            1200,
+            630
+          ]
+        }
+      },
+      "images": 45,
+      "imageProblems": 0,
+      "videos": [
+        {
+          "src": "/assets/media/staging-hub.mp4",
+          "poster": "assets/media/staging-hub-poster.jpg",
+          "posterWidth": 560,
+          "videoWidth": 560,
+          "readyState": 4,
+          "video": {
+            "status": 200,
+            "type": "video/mp4"
+          },
+          "posterFetch": {
+            "status": 200,
+            "type": "image/jpeg"
+          }
+        },
+        {
+          "src": "/assets/media/hollow-hall.mp4",
+          "poster": "assets/media/hollow-hall-poster.jpg",
+          "posterWidth": 560,
+          "videoWidth": 560,
+          "readyState": 4,
+          "video": {
+            "status": 200,
+            "type": "video/mp4"
+          },
+          "posterFetch": {
+            "status": 200,
+            "type": "image/jpeg"
+          }
+        },
+        {
+          "src": "/assets/media/kisetsu-spa.mp4",
+          "poster": "assets/media/kisetsu-spa-poster.jpg",
+          "posterWidth": 560,
+          "videoWidth": 560,
+          "readyState": 4,
+          "video": {
+            "status": 200,
+            "type": "video/mp4"
+          },
+          "posterFetch": {
+            "status": 200,
+            "type": "image/jpeg"
+          }
+        },
+        {
+          "src": "/assets/media/hiraya.mp4",
+          "poster": "assets/media/hiraya-poster.jpg",
+          "posterWidth": 560,
+          "videoWidth": 560,
+          "readyState": 4,
+          "video": {
+            "status": 200,
+            "type": "video/mp4"
+          },
+          "posterFetch": {
+            "status": 200,
+            "type": "image/jpeg"
+          }
+        },
+        {
+          "src": "/assets/media/altmobility.mp4",
+          "poster": "assets/media/altmobility-poster.jpg",
+          "posterWidth": 560,
+          "videoWidth": 560,
+          "readyState": 4,
+          "video": {
+            "status": 200,
+            "type": "video/mp4"
+          },
+          "posterFetch": {
+            "status": 200,
+            "type": "image/jpeg"
+          }
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "anchors": 50,
+      "differencesFromLiveTable": [],
+      "sectionLinkClicks": [
+        {
+          "zone": "rail",
+          "id": "story",
+          "hash": "#story",
+          "path": "/",
+          "target": true
+        },
+        {
+          "zone": "rail",
+          "id": "work",
+          "hash": "#work",
+          "path": "/",
+          "target": true
+        },
+        {
+          "zone": "rail",
+          "id": "how-i-work",
+          "hash": "#how-i-work",
+          "path": "/",
+          "target": true
+        },
+        {
+          "zone": "rail",
+          "id": "toolbelt",
+          "hash": "#toolbelt",
+          "path": "/",
+          "target": true
+        },
+        {
+          "zone": "rail",
+          "id": "contact",
+          "hash": "#contact",
+          "path": "/",
+          "target": true
+        },
+        {
+          "zone": "top-bar",
+          "id": "story",
+          "hash": "#story",
+          "path": "/",
+          "target": true
+        },
+        {
+          "zone": "top-bar",
+          "id": "work",
+          "hash": "#work",
+          "path": "/",
+          "target": true
+        },
+        {
+          "zone": "top-bar",
+          "id": "how-i-work",
+          "hash": "#how-i-work",
+          "path": "/",
+          "target": true
+        },
+        {
+          "zone": "top-bar",
+          "id": "toolbelt",
+          "hash": "#toolbelt",
+          "path": "/",
+          "target": true
+        },
+        {
+          "zone": "top-bar",
+          "id": "contact",
+          "hash": "#contact",
+          "path": "/",
+          "target": true
+        }
+      ],
+      "files": {
+        "cv": {
+          "url": "cv.pdf",
+          "status": 200,
+          "type": "application/pdf",
+          "bytes": 10266,
+          "sha256": "ac8a593bc5082b3628fbcb045e6fa2a57e85d125a5dfbbcfd435dbdf8d98adf3"
+        },
+        "favicon": {
+          "url": "/favicon.svg",
+          "status": 200,
+          "type": "image/svg+xml",
+          "bytes": 318,
+          "sha256": "1957902acc3405baaced0912b64f74f95fee25bb4123c9d7b8f0e292671b1c49"
+        },
+        "appleTouchIcon": {
+          "url": "/apple-touch-icon.png",
+          "status": 200,
+          "type": "image/png",
+          "bytes": 2557,
+          "sha256": "f9e9e034cf63ad3fb919d428329600203b9139c9716b2c030bb751d09c8bf0e8"
+        },
+        "ogImage": {
+          "url": "/assets/media/og-image.jpg",
+          "status": 200,
+          "type": "image/jpeg",
+          "bytes": 152265,
+          "sha256": "d55cba271a2e859b5caebd914a6142bc29e6f5b46e0535b757ec3980d8395196",
+          "size": [
+            1200,
+            630
+          ]
+        }
+      },
+      "images": 45,
+      "imageProblems": 0,
+      "videos": [
+        {
+          "src": "/assets/media/staging-hub.mp4",
+          "poster": "assets/media/staging-hub-poster.jpg",
+          "posterWidth": 560,
+          "videoWidth": 560,
+          "readyState": 4,
+          "video": {
+            "status": 200,
+            "type": "video/mp4"
+          },
+          "posterFetch": {
+            "status": 200,
+            "type": "image/jpeg"
+          }
+        },
+        {
+          "src": "/assets/media/hollow-hall.mp4",
+          "poster": "assets/media/hollow-hall-poster.jpg",
+          "posterWidth": 560,
+          "videoWidth": 560,
+          "readyState": 4,
+          "video": {
+            "status": 200,
+            "type": "video/mp4"
+          },
+          "posterFetch": {
+            "status": 200,
+            "type": "image/jpeg"
+          }
+        },
+        {
+          "src": "/assets/media/kisetsu-spa.mp4",
+          "poster": "assets/media/kisetsu-spa-poster.jpg",
+          "posterWidth": 560,
+          "videoWidth": 560,
+          "readyState": 4,
+          "video": {
+            "status": 200,
+            "type": "video/mp4"
+          },
+          "posterFetch": {
+            "status": 200,
+            "type": "image/jpeg"
+          }
+        },
+        {
+          "src": "/assets/media/hiraya.mp4",
+          "poster": "assets/media/hiraya-poster.jpg",
+          "posterWidth": 560,
+          "videoWidth": 560,
+          "readyState": 4,
+          "video": {
+            "status": 200,
+            "type": "video/mp4"
+          },
+          "posterFetch": {
+            "status": 200,
+            "type": "image/jpeg"
+          }
+        },
+        {
+          "src": "/assets/media/altmobility.mp4",
+          "poster": "assets/media/altmobility-poster.jpg",
+          "posterWidth": 560,
+          "videoWidth": 560,
+          "readyState": 4,
+          "video": {
+            "status": 200,
+            "type": "video/mp4"
+          },
+          "posterFetch": {
+            "status": 200,
+            "type": "image/jpeg"
+          }
+        }
+      ]
+    }
+  ]
+}

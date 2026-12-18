@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-18T17:17:56.920Z",
+  "files": [
+    {
+      "file": "a11y.json",
+      "bytes": 45047,
+      "sha256": "25e15c9d226eb04a8dd889b4f3ac42314676daabe0106e9d26a2e14e1ccb9390",
+      "time": "2026-12-18T17:17:11.809Z"
+    },
+    {
+      "file": "build.txt",
+      "bytes": 395,
+      "sha256": "72a3a2a28deb74b4f995615723b107873891464454b2f5c06158e89086815902",
+      "time": "2026-12-18T17:17:52.634Z"
+    },
+    {
+      "file": "dialog-open-390.png",
+      "bytes": 32117,
+      "sha256": "c1bfae9bb8e8111be4df99432e634d2283274135dbe8fde72fe4c674ce3d87aa",
+      "time": "2026-12-18T17:17:11.810Z"
+    },
+    {
+      "file": "doctor.json",
+      "bytes": 1222,
+      "sha256": "06129703b29719e9ea3b064726deaff5ba8599083afb8d82d0a4385b6e7a5d29",
+      "time": "2026-12-18T17:12:49.584Z"
+    },
+    {
+      "file": "errors.json",
+      "bytes": 883,
+      "sha256": "4d8bbae3999a55d20ba7a067fa4ec89dc2138185a7a8f40872a602a79c252962",
+      "time": "2026-12-18T17:17:11.809Z"
+    },
+    {
+      "file": "fit-wide.json",
+      "bytes": 551,
+      "sha256": "78e47955202a83c4d5df90edbdc6f0075105ac3ba98d3b7159e632c250b66fcd",
+      "time": "2026-12-18T17:14:17.881Z"
+    },
+    {
+      "file": "flow-anchors.json",
+      "bytes": 2441,
+      "sha256": "8db90199f7574d638b3efa5d628f3181d80a08a6b9b1a28fb863287c1efa1f49",
+      "time": "2026-12-18T17:14:15.840Z"
+    },
+    {
+      "file": "flow-assets.json",
+      "bytes": 2061,
+      "sha256": "2f72798b86e0747a599c5ad63d1af2c1e73108337fbfb59eeeeecfdcea15d6cb",
+      "time": "2026-12-18T17:14:04.106Z"
+    },
+    {
+      "file": "flow-dialog-media.json",
+      "bytes": 7893,
+      "sha256": "1aa82ad47b788ad75164e2c4896f3c90deb2fda3db2173f759cac80173a7b101",
+      "time": "2026-12-18T17:14:01.798Z"
+    },
+    {
+      "file": "flow-quality.json",
+      "bytes": 146887,
+      "sha256": "598d5529c8b074f0b1cced04ed3e70064f980a731a4eb485fe6d3b9139d1d3c4",
+      "time": "2026-12-18T17:13:48.854Z"
+    },
+    {
+      "file": "flow-unknown-url.json",
+      "bytes": 578,
+      "sha256": "d1a414fe9cdeb7f938d4329895db88b1782332d6d52623ce2b7059f3820f3086",
+      "time": "2026-12-18T17:14:06.372Z"
+    },
+    {
+      "file": "focus-menu-button-390.png",
+      "bytes": 58605,
+      "sha256": "8d7e54b77c2149d6b1e8063d1d25f8b8d3646b7029f2fc534c86ee3d0259686f",
+      "time": "2026-12-18T17:17:11.811Z"
+    },
+    {
+      "file": "focus-project-link-1440.png",
+      "bytes": 181868,
+      "sha256": "eadbf1bbb00847c23c1b7f1f307d6c76dbb5a163774130d373807287019daad9",
+      "time": "2026-12-18T17:17:11.811Z"
+    },
+    {
+      "file": "focus-project-link-390.png",
+      "bytes": 35862,
+      "sha256": "8106cbebad8894f93f96babb335e923bfe7861968431dd9337c0fc11640b315b",
+      "time": "2026-12-18T17:17:11.812Z"
+    },
+    {
+      "file": "focus-rail-link-1440.png",
+      "bytes": 111630,
+      "sha256": "83c6c0187f5983401e4faa7c21b36816cfc4856f7ade769819ef7779dff10ee2",
+      "time": "2026-12-18T17:17:11.812Z"
+    },
+    {
+      "file": "format-check.txt",
+      "bytes": 131,
+      "sha256": "135f04a6b78c8f5c8330780d96d6d7f886d44d6bad0176a41ac43ac66266aae1",
+      "time": "2026-12-18T17:17:26.693Z"
+    },
+    {
+      "file": "links.json",
+      "bytes": 19970,
+      "sha256": "0fbea47aab6bb07f1bf83133ca38e4c8e0494410c073944476a806fac8b5381f",
+      "time": "2026-12-18T17:17:11.808Z"
+    },
+    {
+      "file": "lint.txt",
+      "bytes": 47,
+      "sha256": "a2756d021091042153ef5bad92c65066d839ff3ecff40fb4e1c70fb5ce45a161",
+      "time": "2026-12-18T17:17:22.652Z"
+    },
+    {
+      "file": "meta.json",
+      "bytes": 10010,
+      "sha256": "ce038c3a2e6f0b46a230e1429b3433553f2fb8a5df2f19dfd0206d3f2b3e6c7a",
+      "time": "2026-12-18T17:17:08.671Z"
+    },
+    {
+      "file": "npm-ci.txt",
+      "bytes": 551,
+      "sha256": "79b8a8f6fd325405c591854416d58c9858ac0472d3901d9fced10f433833e4db",
+      "time": "2026-12-18T17:17:17.246Z"
+    },
+    {
+      "file": "reduced-motion-work-1440.png",
+      "bytes": 380764,
+      "sha256": "66ba1836adada57522135357f14405abb32cb6b10c5258901deba21f4efc11a0",
+      "time": "2026-12-18T17:17:11.813Z"
+    },
+    {
+      "file": "reduced-motion-work-390.png",
+      "bytes": 90911,
+      "sha256": "3cdb077c50cd198d2096ba5c939ffa65ad3bfbe9d9ee472f1bb0d36137adccf4",
+      "time": "2026-12-18T17:17:11.814Z"
+    },
+    {
+      "file": "scope.txt",
+      "bytes": 1275,
+      "sha256": "013fa2ad1f1dd7053bd35e1920312874fc6d872c483f2f27b0cc244a7248bdff",
+      "time": "2026-12-18T17:16:51.816Z"
+    },
+    {
+      "file": "test.txt",
+      "bytes": 578,
+      "sha256": "57e1302bc2aa10896a6d20b44158ed19d6afeb5e3ef34960da058a036b1a1c35",
+      "time": "2026-12-18T17:17:51.131Z"
+    }
+  ]
+}
