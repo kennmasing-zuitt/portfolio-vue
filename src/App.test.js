@@ -19,7 +19,8 @@ describe("App shell", () => {
     it("has no Hollow Hall starter content and no page links", () => {
         const wrapper = mount(App);
         const text = wrapper.text();
-        for (const word of ["Hollow Hall", "Count", "Add One", "About"]) {
+        // "Hollow Hall" is a published Work card since PVUE-8, so only the starter's own text is checked.
+        for (const word of ["Count", "Add One", "About"]) {
             expect(text).not.toContain(word);
         }
         expect(wrapper.find('a[href="/about"]').exists()).toBe(false);

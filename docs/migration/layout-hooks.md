@@ -19,6 +19,7 @@ skip link, `header.mobile-header`, `dialog#mobile-menu`, `section#top.hero`, `di
 | `SideRail.vue` | prop `current` (section id or null) sets `aria-current="true"` on that rail link only; prop `ctaHidden` sets `visibility:hidden` and `tabindex=-1` on "Let's build"; exposes `root`, `links` (rail section links), `cta` (PVUE-11) |
 | `SiteFooter.vue` | exposes `root` and `cta` (the "Email me" link, the element the rail CTA watches) (PVUE-11) |
 | `HeroSection.vue`, `TopBar.vue` | expose `root` |
+| `WorkSection.vue` | exposes `root` and `videos()` (every `<video>` in DOM order, 5); prop `posterOnly` (Boolean, default false) renders live's reduced-motion end state (no `autoplay`, `data-src` instead of `src`); `ProjectMedia.vue` exposes `video` (PVUE-8, for PVUE-11 and PVUE-12) |
 
 Defaults reproduce the live pre-script state: no `aria-current`, CTA visible. `src/shell/siteLinks.js` is the one source
 for the five section links, the CV, email, GitHub, LinkedIn, Figma and source links, and the social icons, so the rail,

@@ -20,7 +20,8 @@ import {
 // Section anchors that exist in the shell, in page order (main > four sections, then footer).
 export const ANCHORS = ["story", "work", "how-i-work", "toolbelt", "contact"];
 const TITLE = "Kenneth Masing: Full-Stack & AI Engineer";
-const STARTER_TEXT = /Hollow Hall|Count:|Add One|About/;
+// "Hollow Hall" is a published Work card since PVUE-8, so it no longer marks the starter.
+const STARTER_TEXT = /Count:|Add One|About/;
 
 // ---------- build record: what is in dist/, not only which source built it ----------
 
@@ -666,6 +667,376 @@ const flows = {
             return { steps, files };
         },
     },
+    work: {
+        about: "Work (PVUE-8): six cards in order, 13 links, posters and MP4s served, reduced-motion emulation, grid and footers per width.",
+        async run(page, { shot, width }) {
+            await go(page, "/");
+            const steps = [];
+            const f = await page.run(`(async () => {
+                const all = (sel, root = document) => [...root.querySelectorAll(sel)];
+                const work = document.querySelector("#work");
+                const cards = all("article.project", work);
+                const rect = (el) => {
+                    const r = el.getBoundingClientRect();
+                    return { x: Math.round(r.x), top: Math.round(r.top + scrollY),
+                        w: Math.round(r.width), h: Math.round(r.height),
+                        bottom: Math.round(r.bottom + scrollY) };
+                };
+                const media = cards.map((c) => c.querySelector(".project-media > video, .project-media > img"));
+                const videos = all("video", work);
+                const heads = [];
+                const urls = [
+                    ...videos.map((v) => v.getAttribute("poster")),
+                    ...videos.map((v) => v.querySelector("source").getAttribute("src")),
+                    "assets/media/agentic-loop-diagram.webp",
+                    "assets/media/agentic-loop-diagram-full.png",
+                ];
+                for (const url of urls) {
+                    const res = await fetch("/" + url, { cache: "no-store" });
+                    const body = await res.arrayBuffer();
+                    heads.push({ url, status: res.status, type: res.headers.get("content-type"), bytes: body.byteLength });
+                }
+                const decoded = [];
+                for (const v of videos) {
+                    const img = new Image();
+                    img.src = v.poster;
+                    await img.decode();
+                    decoded.push({ poster: v.poster.split("/").pop(), w: img.naturalWidth,
+                        h: img.naturalHeight, current: v.currentSrc !== undefined });
+                }
+                return {
+                    section: { id: work?.id, labelledby: work?.getAttribute("aria-labelledby"),
+                        h2: work?.querySelector("h2#work-heading")?.textContent,
+                        meta: work?.querySelector(".section-top > p.meta")?.textContent,
+                        children: all(":scope > *", work).map((e) => e.tagName.toLowerCase() + "." + [...e.classList].join(".")),
+                        groups: all("p.work-group", work).map((p) => p.textContent) },
+                    cards: cards.map((c) => ({
+                        display: getComputedStyle(c).display,
+                        visible: c.getClientRects().length > 0,
+                        featured: c.classList.contains("featured"),
+                        meta: c.querySelector(".meta").textContent,
+                        title: c.querySelector("h3").textContent,
+                        description: c.querySelector(".description").textContent.trim(),
+                        delivery: c.querySelector(".delivery")?.textContent ?? null,
+                        chips: all("ul.chips > li", c).map((li) => li.textContent),
+                        status: c.querySelector(".project-footer > p.status").textContent,
+                        box: rect(c),
+                        footer: rect(c.querySelector(".project-footer")),
+                        links: rect(c.querySelector(".project-links")),
+                        linksInFooter: Boolean(c.querySelector(".project-footer > .project-links")),
+                    })),
+                    links: all("a.link-tile", work).map((a) => ({
+                        label: a.getAttribute("aria-label"), href: a.getAttribute("href"),
+                        target: a.getAttribute("target"), rel: a.getAttribute("rel"),
+                        icon: a.querySelector("img").getAttribute("src"),
+                        alt: a.querySelector("img").getAttribute("alt"),
+                        size: [a.querySelector("img").width, a.querySelector("img").height],
+                    })),
+                    media: media.map((m) => ({
+                        tag: m.tagName.toLowerCase(), width: m.getAttribute("width"),
+                        height: m.getAttribute("height"), alt: m.getAttribute("alt"),
+                        loading: m.getAttribute("loading"),
+                        poster: m.getAttribute("poster"),
+                        src: m.querySelector?.("source")?.getAttribute("src") ?? m.getAttribute("src"),
+                        type: m.querySelector?.("source")?.getAttribute("type") ?? null,
+                        attrs: m.tagName === "VIDEO"
+                            ? ["autoplay", "muted", "loop", "playsinline"].filter((a) => m.hasAttribute(a))
+                            : null,
+                        preload: m.getAttribute("preload"), ariaHidden: m.getAttribute("aria-hidden"),
+                        muted: m.muted,
+                    })),
+                    heads, decoded,
+                    sections: all("article.project", work).length,
+                    hiddenAttr: all("[hidden]", work).length,
+                    overflow: document.documentElement.scrollWidth - window.innerWidth,
+                };
+            })()`);
+
+            const names = [
+                "Masing's Business Platform",
+                "Agentic Loop",
+                "Hollow Hall",
+                "Kisetsu Spa",
+                "Hiraya",
+                "AltMobility",
+            ];
+            steps.push(
+                check(
+                    "section id, labelledby, h2, meta, child order",
+                    f.section.id === "work" &&
+                        f.section.labelledby === "work-heading" &&
+                        f.section.h2 === "Selected work" &&
+                        f.section.meta === "98 ticketed PRs shipped" &&
+                        JSON.stringify(f.section.children) ===
+                            JSON.stringify([
+                                "div.section-top",
+                                "article.project.featured",
+                                "p.label.work-group",
+                                "div.project-row.two",
+                                "p.label.work-group",
+                                "div.project-row.three",
+                            ]) &&
+                        JSON.stringify(f.section.groups) ===
+                            JSON.stringify(["In progress", "Client & early work"]),
+                    JSON.stringify(f.section),
+                ),
+                check(
+                    "six cards in order with published text",
+                    JSON.stringify(f.cards.map((c) => c.title)) === JSON.stringify(names) &&
+                        JSON.stringify(f.cards.map((c) => c.meta)) ===
+                            JSON.stringify([
+                                "_01 \u00a0 2026 \u2013 now",
+                                "_02 \u00a0 2026",
+                                "_03 \u00a0 2026",
+                                "_04 \u00a0 2026",
+                                "_05 \u00a0 2026",
+                                "_06 \u00a0 2019",
+                            ]) &&
+                        JSON.stringify(f.cards.map((c) => c.status)) ===
+                            JSON.stringify([
+                                "Live in 3 branches",
+                                "In progress",
+                                "Build ongoing",
+                                "Live",
+                                "Live",
+                                "Live",
+                            ]) &&
+                        JSON.stringify(f.cards.map((c) => c.chips.join(", "))) ===
+                            JSON.stringify([
+                                "Next.js, GraphQL, Terraform",
+                                "LangGraph, Claude API, Postgres",
+                                "Vue.js, Express, TypeScript",
+                                "HTML, CSS, Figma",
+                                "HTML, CSS, Bootstrap 5",
+                                "HTML, Sass, Bootstrap",
+                            ]) &&
+                        f.cards[0].delivery === "6 DAYSPOS MVP to production" &&
+                        f.cards.slice(1).every((c) => c.delivery === null) &&
+                        f.cards[0].description ===
+                            "Staff app, GraphQL API and booking site, deployed per client with one command." &&
+                        f.cards[3].description ===
+                            "Client site built from the owner's Figma design.",
+                    JSON.stringify(f.cards.map((c) => [c.title, c.meta, c.status])),
+                ),
+                check(
+                    "all six cards displayed, none hidden",
+                    f.cards.length === 6 &&
+                        f.sections === 6 &&
+                        f.hiddenAttr === 0 &&
+                        f.cards.every((c) => c.display !== "none" && c.visible),
+                    f.cards.map((c) => c.display).join(","),
+                ),
+                check(
+                    "13 links: label, href, target, rel, icon",
+                    f.links.length === 13 &&
+                        f.links.every(
+                            (l) =>
+                                l.target === "_blank" &&
+                                l.rel === "noopener" &&
+                                l.alt === "" &&
+                                l.size[0] === 24 &&
+                                l.size[1] === 24,
+                        ) &&
+                        JSON.stringify(f.links.map((l) => l.href)) ===
+                            JSON.stringify([
+                                "https://staging-hub.masings.com/",
+                                "assets/media/agentic-loop-diagram-full.png",
+                                "https://www.figma.com/design/Slqy7eXUPG4SayBfH5s7z7",
+                                "https://hollowhall.masings.com/",
+                                "https://github.com/kennmasing-zuitt/hollow-hall-client",
+                                "https://github.com/kennmasing-zuitt/event-booking-system-server",
+                                "https://kisetsuspa.masings.com/",
+                                "https://github.com/kennmasing-zuitt/kisetsuspa-web",
+                                "https://www.figma.com/design/rdM885pLqrH995q4N2ArD2",
+                                "https://airline-booking-system.masings.com/",
+                                "https://github.com/kennmasing-zuitt/airline-booking-system",
+                                "https://altmobility.masings.com/",
+                                "https://github.com/kennmasing-zuitt/b40-capstone1-revamp",
+                            ]) &&
+                        JSON.stringify(f.links.map((l) => l.label)) ===
+                            JSON.stringify([
+                                "Inspect demo (login on request): Masing's Business Platform",
+                                "Full diagram: Agentic Loop",
+                                "Figma design: Hollow Hall",
+                                "Inspect demo: Hollow Hall",
+                                "Client source code: Hollow Hall",
+                                "Server source code: Hollow Hall",
+                                "Inspect demo: Kisetsu Spa",
+                                "Source code: Kisetsu Spa",
+                                "Figma design: Hiraya",
+                                "Inspect demo: Hiraya",
+                                "Source code: Hiraya",
+                                "Inspect demo: AltMobility",
+                                "Source code: AltMobility",
+                            ]),
+                    JSON.stringify(f.links.map((l) => [l.label, l.href])),
+                ),
+            );
+
+            // Media: attributes, then what the server returns for each file.
+            const posters = ["staging-hub", "hollow-hall", "kisetsu-spa", "hiraya", "altmobility"];
+            const videoMedia = f.media.filter((m) => m.tag === "video");
+            steps.push(
+                check(
+                    "poster and source per card, video attributes",
+                    videoMedia.length === 5 &&
+                        videoMedia.every(
+                            (m, i) =>
+                                m.poster === `assets/media/${posters[i]}-poster.jpg` &&
+                                m.src === `assets/media/${posters[i]}.mp4` &&
+                                m.type === "video/mp4" &&
+                                m.attrs.join() === "autoplay,muted,loop,playsinline" &&
+                                m.preload === "metadata" &&
+                                m.ariaHidden === "true" &&
+                                m.width === "560" &&
+                                m.height === (posters[i] === "hiraya" ? "307" : "364"),
+                        ) &&
+                        f.media[1].tag === "img" &&
+                        f.media[1].src === "assets/media/agentic-loop-diagram.webp" &&
+                        f.media[1].alt === "Agentic Loop multi-agent architecture diagram" &&
+                        f.media[1].width === "1600" &&
+                        f.media[1].height === "1000" &&
+                        f.media[1].loading === "lazy",
+                    JSON.stringify(f.media),
+                ),
+                check(
+                    "posters 200 image/jpeg, MP4s 200 video/mp4, webp and full PNG 200",
+                    f.heads.length === 12 &&
+                        f.heads.every((h, i) => {
+                            const want =
+                                i < 5
+                                    ? "image/jpeg"
+                                    : i < 10
+                                      ? "video/mp4"
+                                      : i === 10
+                                        ? "image/webp"
+                                        : "image/png";
+                            return h.status === 200 && h.type === want && h.bytes > 0;
+                        }),
+                    JSON.stringify(f.heads.map((h) => [h.url, h.status, h.type, h.bytes])),
+                ),
+                check(
+                    "poster decoded (non-zero size, expected file)",
+                    f.decoded.length === 5 &&
+                        f.decoded.every(
+                            (d, i) =>
+                                d.poster === `${posters[i]}-poster.jpg` && d.w === 560 && d.h > 0,
+                        ),
+                    JSON.stringify(f.decoded),
+                ),
+            );
+
+            // Grid per width (content-inventory.md, "Hidden and visible cards").
+            const want = {
+                390: {
+                    w: [350, 350, 350, 350, 350, 350],
+                    x: [20, 20, 20, 20, 20, 20],
+                    first: "flex",
+                },
+                768: {
+                    w: [688, 332, 332, 213, 213, 213],
+                    x: [40, 40, 396, 40, 277, 515],
+                    first: "grid",
+                },
+                1024: {
+                    w: [680, 328, 328, 330, 330, 330],
+                    x: [312, 312, 664, 312, 662, 312],
+                    first: "grid",
+                },
+                1440: {
+                    w: [960, 468, 468, 304, 304, 304],
+                    x: [400, 400, 892, 400, 728, 1056],
+                    first: "grid",
+                },
+            }[width];
+            if (want) {
+                steps.push(
+                    check(
+                        `card widths and left offsets at ${width}`,
+                        JSON.stringify(f.cards.map((c) => c.box.w)) === JSON.stringify(want.w) &&
+                            JSON.stringify(f.cards.map((c) => c.box.x)) === JSON.stringify(want.x),
+                        JSON.stringify(f.cards.map((c) => [c.box.w, c.box.x])),
+                    ),
+                    check(
+                        `card display at ${width}: ${want.first} then flex`,
+                        f.cards[0].display === want.first &&
+                            f.cards.slice(1).every((c) => c.display === "flex"),
+                        f.cards.map((c) => c.display).join(","),
+                    ),
+                );
+            }
+            const rows = new Map();
+            for (const c of f.cards) rows.set(c.box.top, [...(rows.get(c.box.top) ?? []), c]);
+            steps.push(
+                check(
+                    "cards in one row have equal height and aligned footers",
+                    [...rows.values()].every(
+                        (row) =>
+                            row.every((c) => c.box.h === row[0].box.h) &&
+                            row.every((c) => c.footer.bottom === row[0].footer.bottom),
+                    ),
+                    JSON.stringify(
+                        [...rows.values()].map((r) => r.map((c) => [c.box.h, c.footer.bottom])),
+                    ),
+                ),
+                check(
+                    "each .project-links is inside its footer and card",
+                    f.cards.every(
+                        (c) =>
+                            c.linksInFooter &&
+                            c.links.top >= c.footer.top &&
+                            c.links.bottom <= c.footer.bottom &&
+                            c.links.x >= c.box.x &&
+                            c.links.x + c.links.w <= c.box.x + c.box.w &&
+                            c.footer.bottom <= c.box.bottom,
+                    ),
+                ),
+                check(
+                    "no horizontal overflow",
+                    f.overflow <= 0,
+                    `scrollWidth - innerWidth = ${f.overflow}`,
+                ),
+            );
+
+            // Reduced motion: the poster boxes stay, CSS turns animation off (the data-src
+            // script behaviour is PVUE-12).
+            await page.send("Emulation.setEmulatedMedia", {
+                features: [{ name: "prefers-reduced-motion", value: "reduce" }],
+            });
+            const rm = await page.run(`(() => ({
+                matches: matchMedia("(prefers-reduced-motion: reduce)").matches,
+                scrollBehavior: getComputedStyle(document.documentElement).scrollBehavior,
+                boxes: [...document.querySelectorAll("#work .project-media")].map((m) => {
+                    const r = m.getBoundingClientRect();
+                    return { display: getComputedStyle(m).display, visibility: getComputedStyle(m).visibility,
+                        w: Math.round(r.width), h: Math.round(r.height) };
+                }),
+                posters: [...document.querySelectorAll("#work video")].map((v) => v.getAttribute("poster")),
+            }))()`);
+            steps.push(
+                check(
+                    "reduced motion emulation: posters stay displayed, scroll-behavior auto",
+                    rm.matches &&
+                        rm.scrollBehavior === "auto" &&
+                        rm.posters.length === 5 &&
+                        rm.boxes.length === 6 &&
+                        rm.boxes.every(
+                            (b) =>
+                                b.display !== "none" &&
+                                b.visibility === "visible" &&
+                                b.w > 0 &&
+                                b.h > 0,
+                        ),
+                    JSON.stringify(rm),
+                ),
+            );
+            const files = [];
+            await page.run(`document.querySelector("#work").scrollIntoView()`);
+            files.push(await shot("work"));
+            await page.send("Emulation.setEmulatedMedia", { features: [] });
+            return { steps, files };
+        },
+    },
     "unknown-url": {
         about: "Opens /does-not-exist and /about#work: replaced with / (known hash kept), shell still shown.",
         async run(page, { shot }) {
@@ -836,7 +1207,7 @@ export default {
     },
 
     help: [
-        "flow --list                        list flows (shell, anchors, assets, layout, hero-story, unknown-url)",
+        "flow --list                        list flows (shell, anchors, assets, layout, hero-story, work, unknown-url)",
         "flow <name> [--width 390,1440]     run a flow at each width; screenshots go to the evidence folder",
         "fit wide                           no horizontal overflow at 1440 and 1920, anchors present",
     ],

@@ -1,0 +1,298 @@
+{
+  "ok": true,
+  "flow": "work",
+  "results": [
+    {
+      "width": 390,
+      "ok": true,
+      "steps": [
+        {
+          "check": "section id, labelledby, h2, meta, child order",
+          "ok": true,
+          "detail": "{\"id\":\"work\",\"labelledby\":\"work-heading\",\"h2\":\"Selected work\",\"meta\":\"98 ticketed PRs shipped\",\"children\":[\"div.section-top\",\"article.project.featured\",\"p.label.work-group\",\"div.project-row.two\",\"p.label.work-group\",\"div.project-row.three\"],\"groups\":[\"In progress\",\"Client & early work\"]}"
+        },
+        {
+          "check": "six cards in order with published text",
+          "ok": true,
+          "detail": "[[\"Masing's Business Platform\",\"_01   2026 – now\",\"Live in 3 branches\"],[\"Agentic Loop\",\"_02   2026\",\"In progress\"],[\"Hollow Hall\",\"_03   2026\",\"Build ongoing\"],[\"Kisetsu Spa\",\"_04   2026\",\"Live\"],[\"Hiraya\",\"_05   2026\",\"Live\"],[\"AltMobility\",\"_06   2019\",\"Live\"]]"
+        },
+        {
+          "check": "all six cards displayed, none hidden",
+          "ok": true,
+          "detail": "flex,flex,flex,flex,flex,flex"
+        },
+        {
+          "check": "13 links: label, href, target, rel, icon",
+          "ok": true,
+          "detail": "[[\"Inspect demo (login on request): Masing's Business Platform\",\"https://staging-hub.masings.com/\"],[\"Full diagram: Agentic Loop\",\"assets/media/agentic-loop-diagram-full.png\"],[\"Figma design: Hollow Hall\",\"https://www.figma.com/design/Slqy7eXUPG4SayBfH5s7z7\"],[\"Inspect demo: Hollow Hall\",\"https://hollowhall.masings.com/\"],[\"Client source code: Hollow Hall\",\"https://github.com/kennmasing-zuitt/hollow-hall-client\"],[\"Server source code: Hollow Hall\",\"https://github.com/kennmasing-zuitt/event-booking-system-server\"],[\"Inspect demo: Kisetsu Spa\",\"https://kisetsuspa.masings.com/\"],[\"Source code: Kisetsu Spa\",\"https://github.com/kennmasing-zuitt/kisetsuspa-web\"],[\"Figma design: Hiraya\",\"https://www.figma.com/design/rdM885pLqrH995q4N2ArD2\"],[\"Inspect demo: Hiraya\",\"https://airline-booking-system.masings.com/\"],[\"Source code: Hiraya\",\"https://github.com/kennmasing-zuitt/airline-booking-system\"],[\"Inspect demo: AltMobility\",\"https://altmobility.masings.com/\"],[\"Source code: AltMobility\",\"https://github.com/kennmasing-zuitt/b40-capstone1-revamp\"]]"
+        },
+        {
+          "check": "poster and source per card, video attributes",
+          "ok": true,
+          "detail": "[{\"tag\":\"video\",\"width\":\"560\",\"height\":\"364\",\"alt\":null,\"loading\":null,\"poster\":\"assets/media/staging-hub-poster.jpg\",\"src\":\"assets/media/staging-hub.mp4\",\"type\":\"video/mp4\",\"attrs\":[\"autoplay\",\"muted\",\"loop\",\"playsinline\"],\"preload\":\"metadata\",\"ariaHidden\":\"true\",\"muted\":true},{\"tag\":\"img\",\"width\":\"1600\",\"height\":\"1000\",\"alt\":\"Agentic Loop multi-agent architecture diagram\",\"loading\":\"lazy\",\"poster\":null,\"src\":\"assets/media/agentic-loop-diagram.webp\",\"type\":null,\"attrs\":null,\"preload\":null,\"ariaHidden\":null},{\"tag\":\"video\",\"width\":\"560\",\"height\":\"364\",\"alt\":null,\"loading\":null,\"poster\":\"assets/media/hollow-hall-poster.jpg\",\"src\":\"assets/media/hollow-hall.mp4\",\"type\":\"video/mp4\",\"attrs\":[\"autoplay\",\"muted\",\"loop\",\"playsinline\"],\"preload\":\"metadata\",\"ariaHidden\":\"true\",\"muted\":true},{\"tag\":\"video\",\"width\":\"560\",\"height\":\"364\",\"alt\":null,\"loading\":null,\"poster\":\"assets/media/kisetsu-spa-poster.jpg\",\"src\":\"assets/media/kisetsu-spa.mp4\",\"type\":\"video/mp4\",\"attrs\":[\"autoplay\",\"muted\",\"loop\",\"playsinline\"],\"preload\":\"metadata\",\"ariaHidden\":\"true\",\"muted\":true},{\"tag\":\"video\",\"width\":\"560\",\"height\":\"307\",\"alt\":null,\"loading\":null,\"poster\":\"assets/media/hiraya-poster.jpg\",\"src\":\"assets/media/hiraya.mp4\",\"type\":\"video/mp4\",\"attrs\":[\"autoplay\",\"muted\",\"loop\",\"playsinline\"],\"preload\":\"metadata\",\"ariaHidden\":\"true\",\"muted\":true},{\"tag\":\"video\",\"width\":\"560\",\"height\":\"364\",\"alt\":null,\"loading\":null,\"poster\":\"assets/media/altmobility-poster.jpg\",\"src\":\"assets/media/altmobility.mp4\",\"type\":\"video/mp4\",\"attrs\":[\"autoplay\",\"muted\",\"loop\",\"playsinline\"],\"preload\":\"metadata\",\"ariaHidden\":\"true\",\"muted\":true}]"
+        },
+        {
+          "check": "posters 200 image/jpeg, MP4s 200 video/mp4, webp and full PNG 200",
+          "ok": true,
+          "detail": "[[\"assets/media/staging-hub-poster.jpg\",200,\"image/jpeg\",44291],[\"assets/media/hollow-hall-poster.jpg\",200,\"image/jpeg\",42129],[\"assets/media/kisetsu-spa-poster.jpg\",200,\"image/jpeg\",73916],[\"assets/media/hiraya-poster.jpg\",200,\"image/jpeg\",38006],[\"assets/media/altmobility-poster.jpg\",200,\"image/jpeg\",40630],[\"assets/media/staging-hub.mp4\",200,\"video/mp4\",127267],[\"assets/media/hollow-hall.mp4\",200,\"video/mp4\",355619],[\"assets/media/kisetsu-spa.mp4\",200,\"video/mp4\",130279],[\"assets/media/hiraya.mp4\",200,\"video/mp4\",168200],[\"assets/media/altmobility.mp4\",200,\"video/mp4\",194324],[\"assets/media/agentic-loop-diagram.webp\",200,\"image/webp\",67328],[\"assets/media/agentic-loop-diagram-full.png\",200,\"image/png\",224852]]"
+        },
+        {
+          "check": "poster decoded (non-zero size, expected file)",
+          "ok": true,
+          "detail": "[{\"poster\":\"staging-hub-poster.jpg\",\"w\":560,\"h\":364,\"current\":true},{\"poster\":\"hollow-hall-poster.jpg\",\"w\":560,\"h\":364,\"current\":true},{\"poster\":\"kisetsu-spa-poster.jpg\",\"w\":560,\"h\":364,\"current\":true},{\"poster\":\"hiraya-poster.jpg\",\"w\":560,\"h\":307,\"current\":true},{\"poster\":\"altmobility-poster.jpg\",\"w\":560,\"h\":364,\"current\":true}]"
+        },
+        {
+          "check": "card widths and left offsets at 390",
+          "ok": true,
+          "detail": "[[350,20],[350,20],[350,20],[350,20],[350,20],[350,20]]"
+        },
+        {
+          "check": "card display at 390: flex then flex",
+          "ok": true,
+          "detail": "flex,flex,flex,flex,flex,flex"
+        },
+        {
+          "check": "cards in one row have equal height and aligned footers",
+          "ok": true,
+          "detail": "[[[585,2595]],[[521,3222]],[[521,3767]],[[479,4352]],[[479,4855]],[[479,5358]]]"
+        },
+        {
+          "check": "each .project-links is inside its footer and card",
+          "ok": true
+        },
+        {
+          "check": "no horizontal overflow",
+          "ok": true,
+          "detail": "scrollWidth - innerWidth = 0"
+        },
+        {
+          "check": "reduced motion emulation: posters stay displayed, scroll-behavior auto",
+          "ok": true,
+          "detail": "{\"matches\":true,\"scrollBehavior\":\"auto\",\"boxes\":[{\"display\":\"block\",\"visibility\":\"visible\",\"w\":314,\"h\":204},{\"display\":\"block\",\"visibility\":\"visible\",\"w\":314,\"h\":204},{\"display\":\"block\",\"visibility\":\"visible\",\"w\":314,\"h\":204},{\"display\":\"block\",\"visibility\":\"visible\",\"w\":314,\"h\":204},{\"display\":\"block\",\"visibility\":\"visible\",\"w\":314,\"h\":204},{\"display\":\"block\",\"visibility\":\"visible\",\"w\":314,\"h\":204}],\"posters\":[\"assets/media/staging-hub-poster.jpg\",\"assets/media/hollow-hall-poster.jpg\",\"assets/media/kisetsu-spa-poster.jpg\",\"assets/media/hiraya-poster.jpg\",\"assets/media/altmobility-poster.jpg\"]}"
+        }
+      ],
+      "files": [
+        ".verify/evidence/pvue-8/work-390.png"
+      ]
+    },
+    {
+      "width": 768,
+      "ok": true,
+      "steps": [
+        {
+          "check": "section id, labelledby, h2, meta, child order",
+          "ok": true,
+          "detail": "{\"id\":\"work\",\"labelledby\":\"work-heading\",\"h2\":\"Selected work\",\"meta\":\"98 ticketed PRs shipped\",\"children\":[\"div.section-top\",\"article.project.featured\",\"p.label.work-group\",\"div.project-row.two\",\"p.label.work-group\",\"div.project-row.three\"],\"groups\":[\"In progress\",\"Client & early work\"]}"
+        },
+        {
+          "check": "six cards in order with published text",
+          "ok": true,
+          "detail": "[[\"Masing's Business Platform\",\"_01   2026 – now\",\"Live in 3 branches\"],[\"Agentic Loop\",\"_02   2026\",\"In progress\"],[\"Hollow Hall\",\"_03   2026\",\"Build ongoing\"],[\"Kisetsu Spa\",\"_04   2026\",\"Live\"],[\"Hiraya\",\"_05   2026\",\"Live\"],[\"AltMobility\",\"_06   2019\",\"Live\"]]"
+        },
+        {
+          "check": "all six cards displayed, none hidden",
+          "ok": true,
+          "detail": "grid,flex,flex,flex,flex,flex"
+        },
+        {
+          "check": "13 links: label, href, target, rel, icon",
+          "ok": true,
+          "detail": "[[\"Inspect demo (login on request): Masing's Business Platform\",\"https://staging-hub.masings.com/\"],[\"Full diagram: Agentic Loop\",\"assets/media/agentic-loop-diagram-full.png\"],[\"Figma design: Hollow Hall\",\"https://www.figma.com/design/Slqy7eXUPG4SayBfH5s7z7\"],[\"Inspect demo: Hollow Hall\",\"https://hollowhall.masings.com/\"],[\"Client source code: Hollow Hall\",\"https://github.com/kennmasing-zuitt/hollow-hall-client\"],[\"Server source code: Hollow Hall\",\"https://github.com/kennmasing-zuitt/event-booking-system-server\"],[\"Inspect demo: Kisetsu Spa\",\"https://kisetsuspa.masings.com/\"],[\"Source code: Kisetsu Spa\",\"https://github.com/kennmasing-zuitt/kisetsuspa-web\"],[\"Figma design: Hiraya\",\"https://www.figma.com/design/rdM885pLqrH995q4N2ArD2\"],[\"Inspect demo: Hiraya\",\"https://airline-booking-system.masings.com/\"],[\"Source code: Hiraya\",\"https://github.com/kennmasing-zuitt/airline-booking-system\"],[\"Inspect demo: AltMobility\",\"https://altmobility.masings.com/\"],[\"Source code: AltMobility\",\"https://github.com/kennmasing-zuitt/b40-capstone1-revamp\"]]"
+        },
+        {
+          "check": "poster and source per card, video attributes",
+          "ok": true,
+          "detail": "[{\"tag\":\"video\",\"width\":\"560\",\"height\":\"364\",\"alt\":null,\"loading\":null,\"poster\":\"assets/media/staging-hub-poster.jpg\",\"src\":\"assets/media/staging-hub.mp4\",\"type\":\"video/mp4\",\"attrs\":[\"autoplay\",\"muted\",\"loop\",\"playsinline\"],\"preload\":\"metadata\",\"ariaHidden\":\"true\",\"muted\":true},{\"tag\":\"img\",\"width\":\"1600\",\"height\":\"1000\",\"alt\":\"Agentic Loop multi-agent architecture diagram\",\"loading\":\"lazy\",\"poster\":null,\"src\":\"assets/media/agentic-loop-diagram.webp\",\"type\":null,\"attrs\":null,\"preload\":null,\"ariaHidden\":null},{\"tag\":\"video\",\"width\":\"560\",\"height\":\"364\",\"alt\":null,\"loading\":null,\"poster\":\"assets/media/hollow-hall-poster.jpg\",\"src\":\"assets/media/hollow-hall.mp4\",\"type\":\"video/mp4\",\"attrs\":[\"autoplay\",\"muted\",\"loop\",\"playsinline\"],\"preload\":\"metadata\",\"ariaHidden\":\"true\",\"muted\":true},{\"tag\":\"video\",\"width\":\"560\",\"height\":\"364\",\"alt\":null,\"loading\":null,\"poster\":\"assets/media/kisetsu-spa-poster.jpg\",\"src\":\"assets/media/kisetsu-spa.mp4\",\"type\":\"video/mp4\",\"attrs\":[\"autoplay\",\"muted\",\"loop\",\"playsinline\"],\"preload\":\"metadata\",\"ariaHidden\":\"true\",\"muted\":true},{\"tag\":\"video\",\"width\":\"560\",\"height\":\"307\",\"alt\":null,\"loading\":null,\"poster\":\"assets/media/hiraya-poster.jpg\",\"src\":\"assets/media/hiraya.mp4\",\"type\":\"video/mp4\",\"attrs\":[\"autoplay\",\"muted\",\"loop\",\"playsinline\"],\"preload\":\"metadata\",\"ariaHidden\":\"true\",\"muted\":true},{\"tag\":\"video\",\"width\":\"560\",\"height\":\"364\",\"alt\":null,\"loading\":null,\"poster\":\"assets/media/altmobility-poster.jpg\",\"src\":\"assets/media/altmobility.mp4\",\"type\":\"video/mp4\",\"attrs\":[\"autoplay\",\"muted\",\"loop\",\"playsinline\"],\"preload\":\"metadata\",\"ariaHidden\":\"true\",\"muted\":true}]"
+        },
+        {
+          "check": "posters 200 image/jpeg, MP4s 200 video/mp4, webp and full PNG 200",
+          "ok": true,
+          "detail": "[[\"assets/media/staging-hub-poster.jpg\",200,\"image/jpeg\",44291],[\"assets/media/hollow-hall-poster.jpg\",200,\"image/jpeg\",42129],[\"assets/media/kisetsu-spa-poster.jpg\",200,\"image/jpeg\",73916],[\"assets/media/hiraya-poster.jpg\",200,\"image/jpeg\",38006],[\"assets/media/altmobility-poster.jpg\",200,\"image/jpeg\",40630],[\"assets/media/staging-hub.mp4\",200,\"video/mp4\",127267],[\"assets/media/hollow-hall.mp4\",200,\"video/mp4\",355619],[\"assets/media/kisetsu-spa.mp4\",200,\"video/mp4\",130279],[\"assets/media/hiraya.mp4\",200,\"video/mp4\",168200],[\"assets/media/altmobility.mp4\",200,\"video/mp4\",194324],[\"assets/media/agentic-loop-diagram.webp\",200,\"image/webp\",67328],[\"assets/media/agentic-loop-diagram-full.png\",200,\"image/png\",224852]]"
+        },
+        {
+          "check": "poster decoded (non-zero size, expected file)",
+          "ok": true,
+          "detail": "[{\"poster\":\"staging-hub-poster.jpg\",\"w\":560,\"h\":364,\"current\":true},{\"poster\":\"hollow-hall-poster.jpg\",\"w\":560,\"h\":364,\"current\":true},{\"poster\":\"kisetsu-spa-poster.jpg\",\"w\":560,\"h\":364,\"current\":true},{\"poster\":\"hiraya-poster.jpg\",\"w\":560,\"h\":307,\"current\":true},{\"poster\":\"altmobility-poster.jpg\",\"w\":560,\"h\":364,\"current\":true}]"
+        },
+        {
+          "check": "card widths and left offsets at 768",
+          "ok": true,
+          "detail": "[[688,40],[332,40],[332,396],[213,40],[213,277],[213,515]]"
+        },
+        {
+          "check": "card display at 768: grid then flex",
+          "ok": true,
+          "detail": "grid,flex,flex,flex,flex,flex"
+        },
+        {
+          "check": "cards in one row have equal height and aligned footers",
+          "ok": true,
+          "detail": "[[[492,2249]],[[498,2853],[498,2853]],[[421,3384],[421,3384],[421,3384]]]"
+        },
+        {
+          "check": "each .project-links is inside its footer and card",
+          "ok": true
+        },
+        {
+          "check": "no horizontal overflow",
+          "ok": true,
+          "detail": "scrollWidth - innerWidth = 0"
+        },
+        {
+          "check": "reduced motion emulation: posters stay displayed, scroll-behavior auto",
+          "ok": true,
+          "detail": "{\"matches\":true,\"scrollBehavior\":\"auto\",\"boxes\":[{\"display\":\"block\",\"visibility\":\"visible\",\"w\":381,\"h\":440},{\"display\":\"block\",\"visibility\":\"visible\",\"w\":280,\"h\":182},{\"display\":\"block\",\"visibility\":\"visible\",\"w\":280,\"h\":182},{\"display\":\"block\",\"visibility\":\"visible\",\"w\":169,\"h\":110},{\"display\":\"block\",\"visibility\":\"visible\",\"w\":169,\"h\":110},{\"display\":\"block\",\"visibility\":\"visible\",\"w\":169,\"h\":110}],\"posters\":[\"assets/media/staging-hub-poster.jpg\",\"assets/media/hollow-hall-poster.jpg\",\"assets/media/kisetsu-spa-poster.jpg\",\"assets/media/hiraya-poster.jpg\",\"assets/media/altmobility-poster.jpg\"]}"
+        }
+      ],
+      "files": [
+        ".verify/evidence/pvue-8/work-768.png"
+      ]
+    },
+    {
+      "width": 1024,
+      "ok": true,
+      "steps": [
+        {
+          "check": "section id, labelledby, h2, meta, child order",
+          "ok": true,
+          "detail": "{\"id\":\"work\",\"labelledby\":\"work-heading\",\"h2\":\"Selected work\",\"meta\":\"98 ticketed PRs shipped\",\"children\":[\"div.section-top\",\"article.project.featured\",\"p.label.work-group\",\"div.project-row.two\",\"p.label.work-group\",\"div.project-row.three\"],\"groups\":[\"In progress\",\"Client & early work\"]}"
+        },
+        {
+          "check": "six cards in order with published text",
+          "ok": true,
+          "detail": "[[\"Masing's Business Platform\",\"_01   2026 – now\",\"Live in 3 branches\"],[\"Agentic Loop\",\"_02   2026\",\"In progress\"],[\"Hollow Hall\",\"_03   2026\",\"Build ongoing\"],[\"Kisetsu Spa\",\"_04   2026\",\"Live\"],[\"Hiraya\",\"_05   2026\",\"Live\"],[\"AltMobility\",\"_06   2019\",\"Live\"]]"
+        },
+        {
+          "check": "all six cards displayed, none hidden",
+          "ok": true,
+          "detail": "grid,flex,flex,flex,flex,flex"
+        },
+        {
+          "check": "13 links: label, href, target, rel, icon",
+          "ok": true,
+          "detail": "[[\"Inspect demo (login on request): Masing's Business Platform\",\"https://staging-hub.masings.com/\"],[\"Full diagram: Agentic Loop\",\"assets/media/agentic-loop-diagram-full.png\"],[\"Figma design: Hollow Hall\",\"https://www.figma.com/design/Slqy7eXUPG4SayBfH5s7z7\"],[\"Inspect demo: Hollow Hall\",\"https://hollowhall.masings.com/\"],[\"Client source code: Hollow Hall\",\"https://github.com/kennmasing-zuitt/hollow-hall-client\"],[\"Server source code: Hollow Hall\",\"https://github.com/kennmasing-zuitt/event-booking-system-server\"],[\"Inspect demo: Kisetsu Spa\",\"https://kisetsuspa.masings.com/\"],[\"Source code: Kisetsu Spa\",\"https://github.com/kennmasing-zuitt/kisetsuspa-web\"],[\"Figma design: Hiraya\",\"https://www.figma.com/design/rdM885pLqrH995q4N2ArD2\"],[\"Inspect demo: Hiraya\",\"https://airline-booking-system.masings.com/\"],[\"Source code: Hiraya\",\"https://github.com/kennmasing-zuitt/airline-booking-system\"],[\"Inspect demo: AltMobility\",\"https://altmobility.masings.com/\"],[\"Source code: AltMobility\",\"https://github.com/kennmasing-zuitt/b40-capstone1-revamp\"]]"
+        },
+        {
+          "check": "poster and source per card, video attributes",
+          "ok": true,
+          "detail": "[{\"tag\":\"video\",\"width\":\"560\",\"height\":\"364\",\"alt\":null,\"loading\":null,\"poster\":\"assets/media/staging-hub-poster.jpg\",\"src\":\"assets/media/staging-hub.mp4\",\"type\":\"video/mp4\",\"attrs\":[\"autoplay\",\"muted\",\"loop\",\"playsinline\"],\"preload\":\"metadata\",\"ariaHidden\":\"true\",\"muted\":true},{\"tag\":\"img\",\"width\":\"1600\",\"height\":\"1000\",\"alt\":\"Agentic Loop multi-agent architecture diagram\",\"loading\":\"lazy\",\"poster\":null,\"src\":\"assets/media/agentic-loop-diagram.webp\",\"type\":null,\"attrs\":null,\"preload\":null,\"ariaHidden\":null},{\"tag\":\"video\",\"width\":\"560\",\"height\":\"364\",\"alt\":null,\"loading\":null,\"poster\":\"assets/media/hollow-hall-poster.jpg\",\"src\":\"assets/media/hollow-hall.mp4\",\"type\":\"video/mp4\",\"attrs\":[\"autoplay\",\"muted\",\"loop\",\"playsinline\"],\"preload\":\"metadata\",\"ariaHidden\":\"true\",\"muted\":true},{\"tag\":\"video\",\"width\":\"560\",\"height\":\"364\",\"alt\":null,\"loading\":null,\"poster\":\"assets/media/kisetsu-spa-poster.jpg\",\"src\":\"assets/media/kisetsu-spa.mp4\",\"type\":\"video/mp4\",\"attrs\":[\"autoplay\",\"muted\",\"loop\",\"playsinline\"],\"preload\":\"metadata\",\"ariaHidden\":\"true\",\"muted\":true},{\"tag\":\"video\",\"width\":\"560\",\"height\":\"307\",\"alt\":null,\"loading\":null,\"poster\":\"assets/media/hiraya-poster.jpg\",\"src\":\"assets/media/hiraya.mp4\",\"type\":\"video/mp4\",\"attrs\":[\"autoplay\",\"muted\",\"loop\",\"playsinline\"],\"preload\":\"metadata\",\"ariaHidden\":\"true\",\"muted\":true},{\"tag\":\"video\",\"width\":\"560\",\"height\":\"364\",\"alt\":null,\"loading\":null,\"poster\":\"assets/media/altmobility-poster.jpg\",\"src\":\"assets/media/altmobility.mp4\",\"type\":\"video/mp4\",\"attrs\":[\"autoplay\",\"muted\",\"loop\",\"playsinline\"],\"preload\":\"metadata\",\"ariaHidden\":\"true\",\"muted\":true}]"
+        },
+        {
+          "check": "posters 200 image/jpeg, MP4s 200 video/mp4, webp and full PNG 200",
+          "ok": true,
+          "detail": "[[\"assets/media/staging-hub-poster.jpg\",200,\"image/jpeg\",44291],[\"assets/media/hollow-hall-poster.jpg\",200,\"image/jpeg\",42129],[\"assets/media/kisetsu-spa-poster.jpg\",200,\"image/jpeg\",73916],[\"assets/media/hiraya-poster.jpg\",200,\"image/jpeg\",38006],[\"assets/media/altmobility-poster.jpg\",200,\"image/jpeg\",40630],[\"assets/media/staging-hub.mp4\",200,\"video/mp4\",127267],[\"assets/media/hollow-hall.mp4\",200,\"video/mp4\",355619],[\"assets/media/kisetsu-spa.mp4\",200,\"video/mp4\",130279],[\"assets/media/hiraya.mp4\",200,\"video/mp4\",168200],[\"assets/media/altmobility.mp4\",200,\"video/mp4\",194324],[\"assets/media/agentic-loop-diagram.webp\",200,\"image/webp\",67328],[\"assets/media/agentic-loop-diagram-full.png\",200,\"image/png\",224852]]"
+        },
+        {
+          "check": "poster decoded (non-zero size, expected file)",
+          "ok": true,
+          "detail": "[{\"poster\":\"staging-hub-poster.jpg\",\"w\":560,\"h\":364,\"current\":true},{\"poster\":\"hollow-hall-poster.jpg\",\"w\":560,\"h\":364,\"current\":true},{\"poster\":\"kisetsu-spa-poster.jpg\",\"w\":560,\"h\":364,\"current\":true},{\"poster\":\"hiraya-poster.jpg\",\"w\":560,\"h\":307,\"current\":true},{\"poster\":\"altmobility-poster.jpg\",\"w\":560,\"h\":364,\"current\":true}]"
+        },
+        {
+          "check": "card widths and left offsets at 1024",
+          "ok": true,
+          "detail": "[[680,312],[328,312],[328,664],[330,312],[330,662],[330,312]]"
+        },
+        {
+          "check": "card display at 1024: grid then flex",
+          "ok": true,
+          "detail": "grid,flex,flex,flex,flex,flex"
+        },
+        {
+          "check": "cards in one row have equal height and aligned footers",
+          "ok": true,
+          "detail": "[[[376,2225]],[[485,2817],[485,2817]],[[440,3367],[440,3367]],[[461,3848]]]"
+        },
+        {
+          "check": "each .project-links is inside its footer and card",
+          "ok": true
+        },
+        {
+          "check": "no horizontal overflow",
+          "ok": true,
+          "detail": "scrollWidth - innerWidth = 0"
+        },
+        {
+          "check": "reduced motion emulation: posters stay displayed, scroll-behavior auto",
+          "ok": true,
+          "detail": "{\"matches\":true,\"scrollBehavior\":\"auto\",\"boxes\":[{\"display\":\"block\",\"visibility\":\"visible\",\"w\":311,\"h\":336},{\"display\":\"block\",\"visibility\":\"visible\",\"w\":288,\"h\":187},{\"display\":\"block\",\"visibility\":\"visible\",\"w\":288,\"h\":187},{\"display\":\"block\",\"visibility\":\"visible\",\"w\":298,\"h\":194},{\"display\":\"block\",\"visibility\":\"visible\",\"w\":298,\"h\":194},{\"display\":\"block\",\"visibility\":\"visible\",\"w\":298,\"h\":194}],\"posters\":[\"assets/media/staging-hub-poster.jpg\",\"assets/media/hollow-hall-poster.jpg\",\"assets/media/kisetsu-spa-poster.jpg\",\"assets/media/hiraya-poster.jpg\",\"assets/media/altmobility-poster.jpg\"]}"
+        }
+      ],
+      "files": [
+        ".verify/evidence/pvue-8/work-1024.png"
+      ]
+    },
+    {
+      "width": 1440,
+      "ok": true,
+      "steps": [
+        {
+          "check": "section id, labelledby, h2, meta, child order",
+          "ok": true,
+          "detail": "{\"id\":\"work\",\"labelledby\":\"work-heading\",\"h2\":\"Selected work\",\"meta\":\"98 ticketed PRs shipped\",\"children\":[\"div.section-top\",\"article.project.featured\",\"p.label.work-group\",\"div.project-row.two\",\"p.label.work-group\",\"div.project-row.three\"],\"groups\":[\"In progress\",\"Client & early work\"]}"
+        },
+        {
+          "check": "six cards in order with published text",
+          "ok": true,
+          "detail": "[[\"Masing's Business Platform\",\"_01   2026 – now\",\"Live in 3 branches\"],[\"Agentic Loop\",\"_02   2026\",\"In progress\"],[\"Hollow Hall\",\"_03   2026\",\"Build ongoing\"],[\"Kisetsu Spa\",\"_04   2026\",\"Live\"],[\"Hiraya\",\"_05   2026\",\"Live\"],[\"AltMobility\",\"_06   2019\",\"Live\"]]"
+        },
+        {
+          "check": "all six cards displayed, none hidden",
+          "ok": true,
+          "detail": "grid,flex,flex,flex,flex,flex"
+        },
+        {
+          "check": "13 links: label, href, target, rel, icon",
+          "ok": true,
+          "detail": "[[\"Inspect demo (login on request): Masing's Business Platform\",\"https://staging-hub.masings.com/\"],[\"Full diagram: Agentic Loop\",\"assets/media/agentic-loop-diagram-full.png\"],[\"Figma design: Hollow Hall\",\"https://www.figma.com/design/Slqy7eXUPG4SayBfH5s7z7\"],[\"Inspect demo: Hollow Hall\",\"https://hollowhall.masings.com/\"],[\"Client source code: Hollow Hall\",\"https://github.com/kennmasing-zuitt/hollow-hall-client\"],[\"Server source code: Hollow Hall\",\"https://github.com/kennmasing-zuitt/event-booking-system-server\"],[\"Inspect demo: Kisetsu Spa\",\"https://kisetsuspa.masings.com/\"],[\"Source code: Kisetsu Spa\",\"https://github.com/kennmasing-zuitt/kisetsuspa-web\"],[\"Figma design: Hiraya\",\"https://www.figma.com/design/rdM885pLqrH995q4N2ArD2\"],[\"Inspect demo: Hiraya\",\"https://airline-booking-system.masings.com/\"],[\"Source code: Hiraya\",\"https://github.com/kennmasing-zuitt/airline-booking-system\"],[\"Inspect demo: AltMobility\",\"https://altmobility.masings.com/\"],[\"Source code: AltMobility\",\"https://github.com/kennmasing-zuitt/b40-capstone1-revamp\"]]"
+        },
+        {
+          "check": "poster and source per card, video attributes",
+          "ok": true,
+          "detail": "[{\"tag\":\"video\",\"width\":\"560\",\"height\":\"364\",\"alt\":null,\"loading\":null,\"poster\":\"assets/media/staging-hub-poster.jpg\",\"src\":\"assets/media/staging-hub.mp4\",\"type\":\"video/mp4\",\"attrs\":[\"autoplay\",\"muted\",\"loop\",\"playsinline\"],\"preload\":\"metadata\",\"ariaHidden\":\"true\",\"muted\":true},{\"tag\":\"img\",\"width\":\"1600\",\"height\":\"1000\",\"alt\":\"Agentic Loop multi-agent architecture diagram\",\"loading\":\"lazy\",\"poster\":null,\"src\":\"assets/media/agentic-loop-diagram.webp\",\"type\":null,\"attrs\":null,\"preload\":null,\"ariaHidden\":null},{\"tag\":\"video\",\"width\":\"560\",\"height\":\"364\",\"alt\":null,\"loading\":null,\"poster\":\"assets/media/hollow-hall-poster.jpg\",\"src\":\"assets/media/hollow-hall.mp4\",\"type\":\"video/mp4\",\"attrs\":[\"autoplay\",\"muted\",\"loop\",\"playsinline\"],\"preload\":\"metadata\",\"ariaHidden\":\"true\",\"muted\":true},{\"tag\":\"video\",\"width\":\"560\",\"height\":\"364\",\"alt\":null,\"loading\":null,\"poster\":\"assets/media/kisetsu-spa-poster.jpg\",\"src\":\"assets/media/kisetsu-spa.mp4\",\"type\":\"video/mp4\",\"attrs\":[\"autoplay\",\"muted\",\"loop\",\"playsinline\"],\"preload\":\"metadata\",\"ariaHidden\":\"true\",\"muted\":true},{\"tag\":\"video\",\"width\":\"560\",\"height\":\"307\",\"alt\":null,\"loading\":null,\"poster\":\"assets/media/hiraya-poster.jpg\",\"src\":\"assets/media/hiraya.mp4\",\"type\":\"video/mp4\",\"attrs\":[\"autoplay\",\"muted\",\"loop\",\"playsinline\"],\"preload\":\"metadata\",\"ariaHidden\":\"true\",\"muted\":true},{\"tag\":\"video\",\"width\":\"560\",\"height\":\"364\",\"alt\":null,\"loading\":null,\"poster\":\"assets/media/altmobility-poster.jpg\",\"src\":\"assets/media/altmobility.mp4\",\"type\":\"video/mp4\",\"attrs\":[\"autoplay\",\"muted\",\"loop\",\"playsinline\"],\"preload\":\"metadata\",\"ariaHidden\":\"true\",\"muted\":true}]"
+        },
+        {
+          "check": "posters 200 image/jpeg, MP4s 200 video/mp4, webp and full PNG 200",
+          "ok": true,
+          "detail": "[[\"assets/media/staging-hub-poster.jpg\",200,\"image/jpeg\",44291],[\"assets/media/hollow-hall-poster.jpg\",200,\"image/jpeg\",42129],[\"assets/media/kisetsu-spa-poster.jpg\",200,\"image/jpeg\",73916],[\"assets/media/hiraya-poster.jpg\",200,\"image/jpeg\",38006],[\"assets/media/altmobility-poster.jpg\",200,\"image/jpeg\",40630],[\"assets/media/staging-hub.mp4\",200,\"video/mp4\",127267],[\"assets/media/hollow-hall.mp4\",200,\"video/mp4\",355619],[\"assets/media/kisetsu-spa.mp4\",200,\"video/mp4\",130279],[\"assets/media/hiraya.mp4\",200,\"video/mp4\",168200],[\"assets/media/altmobility.mp4\",200,\"video/mp4\",194324],[\"assets/media/agentic-loop-diagram.webp\",200,\"image/webp\",67328],[\"assets/media/agentic-loop-diagram-full.png\",200,\"image/png\",224852]]"
+        },
+        {
+          "check": "poster decoded (non-zero size, expected file)",
+          "ok": true,
+          "detail": "[{\"poster\":\"staging-hub-poster.jpg\",\"w\":560,\"h\":364,\"current\":true},{\"poster\":\"hollow-hall-poster.jpg\",\"w\":560,\"h\":364,\"current\":true},{\"poster\":\"kisetsu-spa-poster.jpg\",\"w\":560,\"h\":364,\"current\":true},{\"poster\":\"hiraya-poster.jpg\",\"w\":560,\"h\":307,\"current\":true},{\"poster\":\"altmobility-poster.jpg\",\"w\":560,\"h\":364,\"current\":true}]"
+        },
+        {
+          "check": "card widths and left offsets at 1440",
+          "ok": true,
+          "detail": "[[960,400],[468,400],[468,892],[304,400],[304,728],[304,1056]]"
+        },
+        {
+          "check": "card display at 1440: grid then flex",
+          "ok": true,
+          "detail": "grid,flex,flex,flex,flex,flex"
+        },
+        {
+          "check": "cards in one row have equal height and aligned footers",
+          "ok": true,
+          "detail": "[[[416,2161]],[[565,2833],[565,2833]],[[450,3393],[450,3393],[450,3393]]]"
+        },
+        {
+          "check": "each .project-links is inside its footer and card",
+          "ok": true
+        },
+        {
+          "check": "no horizontal overflow",
+          "ok": true,
+          "detail": "scrollWidth - innerWidth = 0"
+        },
+        {
+          "check": "reduced motion emulation: posters stay displayed, scroll-behavior auto",
+          "ok": true,
+          "detail": "{\"matches\":true,\"scrollBehavior\":\"auto\",\"boxes\":[{\"display\":\"block\",\"visibility\":\"visible\",\"w\":550,\"h\":364},{\"display\":\"block\",\"visibility\":\"visible\",\"w\":416,\"h\":270},{\"display\":\"block\",\"visibility\":\"visible\",\"w\":416,\"h\":270},{\"display\":\"block\",\"visibility\":\"visible\",\"w\":260,\"h\":169},{\"display\":\"block\",\"visibility\":\"visible\",\"w\":260,\"h\":169},{\"display\":\"block\",\"visibility\":\"visible\",\"w\":260,\"h\":169}],\"posters\":[\"assets/media/staging-hub-poster.jpg\",\"assets/media/hollow-hall-poster.jpg\",\"assets/media/kisetsu-spa-poster.jpg\",\"assets/media/hiraya-poster.jpg\",\"assets/media/altmobility-poster.jpg\"]}"
+        }
+      ],
+      "files": [
+        ".verify/evidence/pvue-8/work-1440.png"
+      ]
+    }
+  ]
+}
