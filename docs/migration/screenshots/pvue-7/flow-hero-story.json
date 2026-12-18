@@ -1,0 +1,402 @@
+{
+  "ok": true,
+  "flow": "hero-story",
+  "results": [
+    {
+      "width": 390,
+      "ok": true,
+      "steps": [
+        {
+          "check": "published ids present",
+          "ok": true
+        },
+        {
+          "check": "h1 is I drew / buildings.",
+          "ok": true,
+          "detail": "I drew<br>buildings."
+        },
+        {
+          "check": "statement reads Now I build SOFTWARE",
+          "ok": true,
+          "detail": "Now I build SOFTWARE"
+        },
+        {
+          "check": "SOFTWARE is set in Silkscreen",
+          "ok": true,
+          "detail": "Silkscreen, sans-serif"
+        },
+        {
+          "check": "label and years line",
+          "ok": true,
+          "detail": "Licensed architect turned full-stack & AI engineer5+ yrs shipping production software"
+        },
+        {
+          "check": "two Resume links: top bar and licence block, new tab, noopener",
+          "ok": true,
+          "detail": "[{\"text\":\"Resume\",\"inTopBar\":true,\"target\":\"_blank\",\"rel\":\"noopener\",\"display\":\"inline-flex\",\"visible\":false},{\"text\":\"Resume\",\"inTopBar\":false,\"target\":\"_blank\",\"rel\":\"noopener\",\"display\":\"flex\",\"visible\":true}]"
+        },
+        {
+          "check": "top-bar Resume hidden at 390",
+          "ok": true,
+          "detail": "{\"text\":\"Resume\",\"inTopBar\":true,\"target\":\"_blank\",\"rel\":\"noopener\",\"display\":\"inline-flex\",\"visible\":false}"
+        },
+        {
+          "check": "licence Resume shown at 390",
+          "ok": true,
+          "detail": "{\"text\":\"Resume\",\"inTopBar\":false,\"target\":\"_blank\",\"rel\":\"noopener\",\"display\":\"flex\",\"visible\":true}"
+        },
+        {
+          "check": ".dimension is aria-hidden and hidden at 390",
+          "ok": true,
+          "detail": "{\"aria\":\"true\",\"display\":\"none\"}"
+        },
+        {
+          "check": "title block: four pairs, location on two lines",
+          "ok": true,
+          "detail": "[{\"dt\":\"Drawn\",\"dd\":\"2015 · PRC\",\"br\":0},{\"dt\":\"Built\",\"dd\":\"2026 · TS + AI\",\"br\":0},{\"dt\":\"Sheet\",\"dd\":\"01 / 05\",\"br\":0},{\"dt\":\"Location\",\"dd\":\"Metro Manila, PHUTC+8 · Remote / Hybrid\",\"br\":1}]"
+        },
+        {
+          "check": "story heading",
+          "ok": true,
+          "detail": "Story"
+        },
+        {
+          "check": "timeline: five rows in order, U+2019 in Masing’s",
+          "ok": true,
+          "detail": "[[\"2013\",\"BS Architecture, UST\",\"Top of class\"],[\"2015\",\"Licensed architect\",\"PRC\"],[\"2019\",\"Zuitt bootcamp\",\"Full-stack\"],[\"2021\",\"Theoria Medical\",\"Developer to tech lead\"],[\"2026\",\"Masing’s + Agentic Loop\",\"Platform + AI agents\"]]"
+        },
+        {
+          "check": "experience heading, label, subtitle",
+          "ok": true,
+          "detail": "{\"labelledby\":\"experience-theoria\",\"label\":\"Experience · 2021 – 2025\",\"title\":\"Theoria Medical\",\"subtitle\":\"Developer to tech lead · ChartEasy, a clinical charting web app\",\"cols\":[{\"heading\":\"Led\",\"items\":3},{\"heading\":\"Shipped\",\"items\":2},{\"heading\":\"Ran\",\"items\":2}]}"
+        },
+        {
+          "check": "experience columns Led 3, Shipped 2, Ran 2",
+          "ok": true,
+          "detail": "[{\"heading\":\"Led\",\"items\":3},{\"heading\":\"Shipped\",\"items\":2},{\"heading\":\"Ran\",\"items\":2}]"
+        },
+        {
+          "check": "story has no links",
+          "ok": true,
+          "detail": "0"
+        },
+        {
+          "check": "chibi sprite absent at 390",
+          "ok": true,
+          "detail": "{\"content\":\"none\",\"display\":\"inline\",\"image\":\"none\",\"width\":\"auto\",\"height\":\"auto\"}"
+        },
+        {
+          "check": "chibi PNG served as image/png",
+          "ok": true,
+          "detail": "{\"status\":200,\"type\":\"image/png\",\"bytes\":3687}"
+        },
+        {
+          "check": "no horizontal overflow",
+          "ok": true,
+          "detail": "scrollWidth - innerWidth = 0"
+        }
+      ],
+      "files": [
+        ".verify/evidence/pvue-7/hero-390.png",
+        ".verify/evidence/pvue-7/story-390.png"
+      ]
+    },
+    {
+      "width": 768,
+      "ok": true,
+      "steps": [
+        {
+          "check": "published ids present",
+          "ok": true
+        },
+        {
+          "check": "h1 is I drew / buildings.",
+          "ok": true,
+          "detail": "I drew<br>buildings."
+        },
+        {
+          "check": "statement reads Now I build SOFTWARE",
+          "ok": true,
+          "detail": "Now I build SOFTWARE"
+        },
+        {
+          "check": "SOFTWARE is set in Silkscreen",
+          "ok": true,
+          "detail": "Silkscreen, sans-serif"
+        },
+        {
+          "check": "label and years line",
+          "ok": true,
+          "detail": "Licensed architect turned full-stack & AI engineer5+ yrs shipping production software"
+        },
+        {
+          "check": "two Resume links: top bar and licence block, new tab, noopener",
+          "ok": true,
+          "detail": "[{\"text\":\"Resume\",\"inTopBar\":true,\"target\":\"_blank\",\"rel\":\"noopener\",\"display\":\"inline-flex\",\"visible\":false},{\"text\":\"Resume\",\"inTopBar\":false,\"target\":\"_blank\",\"rel\":\"noopener\",\"display\":\"none\",\"visible\":false}]"
+        },
+        {
+          "check": "top-bar Resume hidden at 768",
+          "ok": true,
+          "detail": "{\"text\":\"Resume\",\"inTopBar\":true,\"target\":\"_blank\",\"rel\":\"noopener\",\"display\":\"inline-flex\",\"visible\":false}"
+        },
+        {
+          "check": "licence Resume hidden at 768",
+          "ok": true,
+          "detail": "{\"text\":\"Resume\",\"inTopBar\":false,\"target\":\"_blank\",\"rel\":\"noopener\",\"display\":\"none\",\"visible\":false}"
+        },
+        {
+          "check": ".dimension is aria-hidden and shown at 768",
+          "ok": true,
+          "detail": "{\"aria\":\"true\",\"display\":\"block\"}"
+        },
+        {
+          "check": "title block: four pairs, location on two lines",
+          "ok": true,
+          "detail": "[{\"dt\":\"Drawn\",\"dd\":\"2015 · PRC\",\"br\":0},{\"dt\":\"Built\",\"dd\":\"2026 · TS + AI\",\"br\":0},{\"dt\":\"Sheet\",\"dd\":\"01 / 05\",\"br\":0},{\"dt\":\"Location\",\"dd\":\"Metro Manila, PHUTC+8 · Remote / Hybrid\",\"br\":1}]"
+        },
+        {
+          "check": "story heading",
+          "ok": true,
+          "detail": "Story"
+        },
+        {
+          "check": "timeline: five rows in order, U+2019 in Masing’s",
+          "ok": true,
+          "detail": "[[\"2013\",\"BS Architecture, UST\",\"Top of class\"],[\"2015\",\"Licensed architect\",\"PRC\"],[\"2019\",\"Zuitt bootcamp\",\"Full-stack\"],[\"2021\",\"Theoria Medical\",\"Developer to tech lead\"],[\"2026\",\"Masing’s + Agentic Loop\",\"Platform + AI agents\"]]"
+        },
+        {
+          "check": "experience heading, label, subtitle",
+          "ok": true,
+          "detail": "{\"labelledby\":\"experience-theoria\",\"label\":\"Experience · 2021 – 2025\",\"title\":\"Theoria Medical\",\"subtitle\":\"Developer to tech lead · ChartEasy, a clinical charting web app\",\"cols\":[{\"heading\":\"Led\",\"items\":3},{\"heading\":\"Shipped\",\"items\":2},{\"heading\":\"Ran\",\"items\":2}]}"
+        },
+        {
+          "check": "experience columns Led 3, Shipped 2, Ran 2",
+          "ok": true,
+          "detail": "[{\"heading\":\"Led\",\"items\":3},{\"heading\":\"Shipped\",\"items\":2},{\"heading\":\"Ran\",\"items\":2}]"
+        },
+        {
+          "check": "story has no links",
+          "ok": true,
+          "detail": "0"
+        },
+        {
+          "check": "chibi sprite absent at 768",
+          "ok": true,
+          "detail": "{\"content\":\"none\",\"display\":\"inline\",\"image\":\"none\",\"width\":\"auto\",\"height\":\"auto\"}"
+        },
+        {
+          "check": "chibi PNG served as image/png",
+          "ok": true,
+          "detail": "{\"status\":200,\"type\":\"image/png\",\"bytes\":3687}"
+        },
+        {
+          "check": "no horizontal overflow",
+          "ok": true,
+          "detail": "scrollWidth - innerWidth = 0"
+        }
+      ],
+      "files": [
+        ".verify/evidence/pvue-7/hero-768.png",
+        ".verify/evidence/pvue-7/story-768.png"
+      ]
+    },
+    {
+      "width": 1024,
+      "ok": true,
+      "steps": [
+        {
+          "check": "published ids present",
+          "ok": true
+        },
+        {
+          "check": "h1 is I drew / buildings.",
+          "ok": true,
+          "detail": "I drew<br>buildings."
+        },
+        {
+          "check": "statement reads Now I build SOFTWARE",
+          "ok": true,
+          "detail": "Now I build SOFTWARE"
+        },
+        {
+          "check": "SOFTWARE is set in Silkscreen",
+          "ok": true,
+          "detail": "Silkscreen, sans-serif"
+        },
+        {
+          "check": "label and years line",
+          "ok": true,
+          "detail": "Licensed architect turned full-stack & AI engineer5+ yrs shipping production software"
+        },
+        {
+          "check": "two Resume links: top bar and licence block, new tab, noopener",
+          "ok": true,
+          "detail": "[{\"text\":\"Resume\",\"inTopBar\":true,\"target\":\"_blank\",\"rel\":\"noopener\",\"display\":\"flex\",\"visible\":true},{\"text\":\"Resume\",\"inTopBar\":false,\"target\":\"_blank\",\"rel\":\"noopener\",\"display\":\"none\",\"visible\":false}]"
+        },
+        {
+          "check": "top-bar Resume shown at 1024",
+          "ok": true,
+          "detail": "{\"text\":\"Resume\",\"inTopBar\":true,\"target\":\"_blank\",\"rel\":\"noopener\",\"display\":\"flex\",\"visible\":true}"
+        },
+        {
+          "check": "licence Resume hidden at 1024",
+          "ok": true,
+          "detail": "{\"text\":\"Resume\",\"inTopBar\":false,\"target\":\"_blank\",\"rel\":\"noopener\",\"display\":\"none\",\"visible\":false}"
+        },
+        {
+          "check": ".dimension is aria-hidden and shown at 1024",
+          "ok": true,
+          "detail": "{\"aria\":\"true\",\"display\":\"block\"}"
+        },
+        {
+          "check": "title block: four pairs, location on two lines",
+          "ok": true,
+          "detail": "[{\"dt\":\"Drawn\",\"dd\":\"2015 · PRC\",\"br\":0},{\"dt\":\"Built\",\"dd\":\"2026 · TS + AI\",\"br\":0},{\"dt\":\"Sheet\",\"dd\":\"01 / 05\",\"br\":0},{\"dt\":\"Location\",\"dd\":\"Metro Manila, PHUTC+8 · Remote / Hybrid\",\"br\":1}]"
+        },
+        {
+          "check": "story heading",
+          "ok": true,
+          "detail": "Story"
+        },
+        {
+          "check": "timeline: five rows in order, U+2019 in Masing’s",
+          "ok": true,
+          "detail": "[[\"2013\",\"BS Architecture, UST\",\"Top of class\"],[\"2015\",\"Licensed architect\",\"PRC\"],[\"2019\",\"Zuitt bootcamp\",\"Full-stack\"],[\"2021\",\"Theoria Medical\",\"Developer to tech lead\"],[\"2026\",\"Masing’s + Agentic Loop\",\"Platform + AI agents\"]]"
+        },
+        {
+          "check": "experience heading, label, subtitle",
+          "ok": true,
+          "detail": "{\"labelledby\":\"experience-theoria\",\"label\":\"Experience · 2021 – 2025\",\"title\":\"Theoria Medical\",\"subtitle\":\"Developer to tech lead · ChartEasy, a clinical charting web app\",\"cols\":[{\"heading\":\"Led\",\"items\":3},{\"heading\":\"Shipped\",\"items\":2},{\"heading\":\"Ran\",\"items\":2}]}"
+        },
+        {
+          "check": "experience columns Led 3, Shipped 2, Ran 2",
+          "ok": true,
+          "detail": "[{\"heading\":\"Led\",\"items\":3},{\"heading\":\"Shipped\",\"items\":2},{\"heading\":\"Ran\",\"items\":2}]"
+        },
+        {
+          "check": "story has no links",
+          "ok": true,
+          "detail": "0"
+        },
+        {
+          "check": "chibi sprite drawn at 1024",
+          "ok": true,
+          "detail": "{\"content\":\"\\\"\\\"\",\"display\":\"block\",\"image\":\"url(\\\"http://127.0.0.1:43367/assets/media/kenneth-chibi.png\\\")\",\"width\":\"107.562px\",\"height\":\"147.547px\"}"
+        },
+        {
+          "check": "chibi PNG served as image/png",
+          "ok": true,
+          "detail": "{\"status\":200,\"type\":\"image/png\",\"bytes\":3687}"
+        },
+        {
+          "check": "no horizontal overflow",
+          "ok": true,
+          "detail": "scrollWidth - innerWidth = 0"
+        }
+      ],
+      "files": [
+        ".verify/evidence/pvue-7/hero-1024.png",
+        ".verify/evidence/pvue-7/story-1024.png"
+      ]
+    },
+    {
+      "width": 1440,
+      "ok": true,
+      "steps": [
+        {
+          "check": "published ids present",
+          "ok": true
+        },
+        {
+          "check": "h1 is I drew / buildings.",
+          "ok": true,
+          "detail": "I drew<br>buildings."
+        },
+        {
+          "check": "statement reads Now I build SOFTWARE",
+          "ok": true,
+          "detail": "Now I build SOFTWARE"
+        },
+        {
+          "check": "SOFTWARE is set in Silkscreen",
+          "ok": true,
+          "detail": "Silkscreen, sans-serif"
+        },
+        {
+          "check": "label and years line",
+          "ok": true,
+          "detail": "Licensed architect turned full-stack & AI engineer5+ yrs shipping production software"
+        },
+        {
+          "check": "two Resume links: top bar and licence block, new tab, noopener",
+          "ok": true,
+          "detail": "[{\"text\":\"Resume\",\"inTopBar\":true,\"target\":\"_blank\",\"rel\":\"noopener\",\"display\":\"flex\",\"visible\":true},{\"text\":\"Resume\",\"inTopBar\":false,\"target\":\"_blank\",\"rel\":\"noopener\",\"display\":\"none\",\"visible\":false}]"
+        },
+        {
+          "check": "top-bar Resume shown at 1440",
+          "ok": true,
+          "detail": "{\"text\":\"Resume\",\"inTopBar\":true,\"target\":\"_blank\",\"rel\":\"noopener\",\"display\":\"flex\",\"visible\":true}"
+        },
+        {
+          "check": "licence Resume hidden at 1440",
+          "ok": true,
+          "detail": "{\"text\":\"Resume\",\"inTopBar\":false,\"target\":\"_blank\",\"rel\":\"noopener\",\"display\":\"none\",\"visible\":false}"
+        },
+        {
+          "check": ".dimension is aria-hidden and shown at 1440",
+          "ok": true,
+          "detail": "{\"aria\":\"true\",\"display\":\"block\"}"
+        },
+        {
+          "check": "title block: four pairs, location on two lines",
+          "ok": true,
+          "detail": "[{\"dt\":\"Drawn\",\"dd\":\"2015 · PRC\",\"br\":0},{\"dt\":\"Built\",\"dd\":\"2026 · TS + AI\",\"br\":0},{\"dt\":\"Sheet\",\"dd\":\"01 / 05\",\"br\":0},{\"dt\":\"Location\",\"dd\":\"Metro Manila, PHUTC+8 · Remote / Hybrid\",\"br\":1}]"
+        },
+        {
+          "check": "story heading",
+          "ok": true,
+          "detail": "Story"
+        },
+        {
+          "check": "timeline: five rows in order, U+2019 in Masing’s",
+          "ok": true,
+          "detail": "[[\"2013\",\"BS Architecture, UST\",\"Top of class\"],[\"2015\",\"Licensed architect\",\"PRC\"],[\"2019\",\"Zuitt bootcamp\",\"Full-stack\"],[\"2021\",\"Theoria Medical\",\"Developer to tech lead\"],[\"2026\",\"Masing’s + Agentic Loop\",\"Platform + AI agents\"]]"
+        },
+        {
+          "check": "experience heading, label, subtitle",
+          "ok": true,
+          "detail": "{\"labelledby\":\"experience-theoria\",\"label\":\"Experience · 2021 – 2025\",\"title\":\"Theoria Medical\",\"subtitle\":\"Developer to tech lead · ChartEasy, a clinical charting web app\",\"cols\":[{\"heading\":\"Led\",\"items\":3},{\"heading\":\"Shipped\",\"items\":2},{\"heading\":\"Ran\",\"items\":2}]}"
+        },
+        {
+          "check": "experience columns Led 3, Shipped 2, Ran 2",
+          "ok": true,
+          "detail": "[{\"heading\":\"Led\",\"items\":3},{\"heading\":\"Shipped\",\"items\":2},{\"heading\":\"Ran\",\"items\":2}]"
+        },
+        {
+          "check": "story has no links",
+          "ok": true,
+          "detail": "0"
+        },
+        {
+          "check": "chibi sprite drawn at 1440",
+          "ok": true,
+          "detail": "{\"content\":\"\\\"\\\"\",\"display\":\"block\",\"image\":\"url(\\\"http://127.0.0.1:43367/assets/media/kenneth-chibi.png\\\")\",\"width\":\"107.562px\",\"height\":\"147.547px\"}"
+        },
+        {
+          "check": "chibi PNG served as image/png",
+          "ok": true,
+          "detail": "{\"status\":200,\"type\":\"image/png\",\"bytes\":3687}"
+        },
+        {
+          "check": "no horizontal overflow",
+          "ok": true,
+          "detail": "scrollWidth - innerWidth = 0"
+        }
+      ],
+      "files": [
+        ".verify/evidence/pvue-7/hero-1440.png",
+        ".verify/evidence/pvue-7/story-1440.png"
+      ]
+    }
+  ]
+}

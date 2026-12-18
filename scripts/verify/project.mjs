@@ -356,7 +356,7 @@ const flows = {
                         controls: toggle.getAttribute("aria-controls"),
                     },
                     close: document.querySelector("#menu-close")?.getAttribute("aria-label") ?? null,
-                    landmarks: ["header", "aside", "main", "footer", "dialog"].map(
+                    landmarks: ["header.mobile-header", "aside", "main", "footer", "dialog"].map(
                         (t) => document.querySelectorAll(t).length),
                     hrefs: [...document.querySelectorAll("a[href]")].map((a) => a.getAttribute("href")),
                     badBlank: [...document.querySelectorAll("a[target=_blank]")]
@@ -453,6 +453,216 @@ const flows = {
                 files.push(await shot(`layout-menu-open-${width}`));
                 await page.run(`document.querySelector("#mobile-menu").close()`);
             }
+            return { steps, files };
+        },
+    },
+    "hero-story": {
+        about: "Hero and Story (PVUE-7): copy, links, title block, timeline, experience, chibi per width, no overflow.",
+        async run(page, { shot, width }) {
+            await go(page, "/");
+            const steps = [];
+            const f = await page.run(`(async () => {
+                const squash = (el) => el.textContent.replace(/\\s+/g, " ").trim();
+                const all = (sel, root = document) => [...root.querySelectorAll(sel)];
+                const style = (el, prop) => getComputedStyle(el)[prop];
+                const h1 = document.querySelector("#top h1#hero-heading");
+                const statement = document.querySelector("#top .hero-statement");
+                const label = document.querySelector("#top .hero-licence p.label");
+                const years = label?.querySelector(".hero-years");
+                const resumes = all("#top a[href='cv.pdf']").map((a) => ({
+                    text: a.textContent.trim(),
+                    inTopBar: Boolean(a.closest(".hero-top")),
+                    target: a.getAttribute("target"),
+                    rel: a.getAttribute("rel"),
+                    display: style(a, "display"),
+                    visible: a.getClientRects().length > 0,
+                }));
+                const dimension = document.querySelector("#top .dimension");
+                const block = all("#top dl.title-block > div").map((d) => ({
+                    dt: d.querySelector("dt").textContent,
+                    dd: d.querySelector("dd").textContent,
+                    br: d.querySelectorAll("dd br").length,
+                }));
+                const timeline = all("#story ol.timeline > li").map((li) => [
+                    li.querySelector(".year").textContent,
+                    li.querySelector("h3").textContent,
+                    li.querySelector("p").textContent,
+                ]);
+                const article = document.querySelector("#story article.experience");
+                const cols = all(".experience-cols > div", article).map((d) => ({
+                    heading: d.querySelector("h4").textContent,
+                    items: d.querySelectorAll("li").length,
+                }));
+                const after = getComputedStyle(h1, "::after");
+                const chibi = {
+                    content: after.content,
+                    display: after.display,
+                    image: after.backgroundImage,
+                    width: after.width,
+                    height: after.height,
+                };
+                const res = await fetch("/assets/media/kenneth-chibi.png", { cache: "no-store" });
+                const type = res.headers.get("content-type");
+                const bytes = (await res.arrayBuffer()).byteLength;
+                return {
+                    ids: ["top", "hero-heading", "story", "story-heading", "experience-theoria"]
+                        .filter((id) => !document.getElementById(id)),
+                    h1: h1.innerHTML,
+                    statement: squash(statement),
+                    statementFont: style(statement.querySelector("span"), "fontFamily"),
+                    label: squash(label),
+                    years: years?.textContent,
+                    resumes,
+                    dimension: dimension && {
+                        aria: dimension.getAttribute("aria-hidden"),
+                        display: style(dimension, "display"),
+                    },
+                    block,
+                    timeline,
+                    experience: {
+                        labelledby: article.getAttribute("aria-labelledby"),
+                        label: article.querySelector(".experience-head .label").textContent,
+                        title: article.querySelector("h3").textContent,
+                        subtitle: article.querySelector("h3 + p").textContent,
+                        cols,
+                    },
+                    storyLinks: all("#story a[href]").length,
+                    storyHeading: document.querySelector("#story > h2.label")?.textContent,
+                    chibi,
+                    chibiFile: { status: res.status, type, bytes },
+                    overflow: document.documentElement.scrollWidth - window.innerWidth,
+                };
+            })()`);
+            const resumeShown = (r) => r.visible && r.display !== "none";
+            const topBar = f.resumes.find((r) => r.inTopBar);
+            const licence = f.resumes.find((r) => !r.inTopBar);
+            const wantTop = width >= 1024;
+            const wantLicence = width <= 767;
+            steps.push(
+                check("published ids present", f.ids.length === 0, f.ids.join(",")),
+                check("h1 is I drew / buildings.", f.h1 === "I drew<br>buildings.", f.h1),
+                check(
+                    "statement reads Now I build SOFTWARE",
+                    f.statement === "Now I build SOFTWARE",
+                    f.statement,
+                ),
+                check(
+                    "SOFTWARE is set in Silkscreen",
+                    f.statementFont.startsWith("Silkscreen"),
+                    f.statementFont,
+                ),
+                check(
+                    "label and years line",
+                    f.label ===
+                        "Licensed architect turned full-stack & AI engineer5+ yrs shipping production software" &&
+                        f.years === "5+ yrs shipping production software",
+                    f.label,
+                ),
+                check(
+                    "two Resume links: top bar and licence block, new tab, noopener",
+                    f.resumes.length === 2 &&
+                        Boolean(topBar) &&
+                        Boolean(licence) &&
+                        f.resumes.every(
+                            (r) =>
+                                r.text === "Resume" &&
+                                r.target === "_blank" &&
+                                r.rel === "noopener",
+                        ),
+                    JSON.stringify(f.resumes),
+                ),
+                check(
+                    `top-bar Resume ${wantTop ? "shown" : "hidden"} at ${width}`,
+                    Boolean(topBar) && resumeShown(topBar) === wantTop,
+                    JSON.stringify(topBar),
+                ),
+                check(
+                    `licence Resume ${wantLicence ? "shown" : "hidden"} at ${width}`,
+                    Boolean(licence) && resumeShown(licence) === wantLicence,
+                    JSON.stringify(licence),
+                ),
+                check(
+                    `.dimension is aria-hidden and ${width <= 767 ? "hidden" : "shown"} at ${width}`,
+                    f.dimension?.aria === "true" &&
+                        (f.dimension.display === "none") === width <= 767,
+                    JSON.stringify(f.dimension),
+                ),
+                check(
+                    "title block: four pairs, location on two lines",
+                    JSON.stringify(f.block) ===
+                        JSON.stringify([
+                            { dt: "Drawn", dd: "2015 · PRC", br: 0 },
+                            { dt: "Built", dd: "2026 · TS + AI", br: 0 },
+                            { dt: "Sheet", dd: "01 / 05", br: 0 },
+                            {
+                                dt: "Location",
+                                dd: "Metro Manila, PHUTC+8 · Remote / Hybrid",
+                                br: 1,
+                            },
+                        ]),
+                    JSON.stringify(f.block),
+                ),
+                check("story heading", f.storyHeading === "Story", f.storyHeading),
+                check(
+                    "timeline: five rows in order, U+2019 in Masing’s",
+                    JSON.stringify(f.timeline) ===
+                        JSON.stringify([
+                            ["2013", "BS Architecture, UST", "Top of class"],
+                            ["2015", "Licensed architect", "PRC"],
+                            ["2019", "Zuitt bootcamp", "Full-stack"],
+                            ["2021", "Theoria Medical", "Developer to tech lead"],
+                            ["2026", "Masing\u2019s + Agentic Loop", "Platform + AI agents"],
+                        ]),
+                    JSON.stringify(f.timeline),
+                ),
+                check(
+                    "experience heading, label, subtitle",
+                    f.experience.labelledby === "experience-theoria" &&
+                        f.experience.label === "Experience · 2021 \u2013 2025" &&
+                        f.experience.title === "Theoria Medical" &&
+                        f.experience.subtitle ===
+                            "Developer to tech lead · ChartEasy, a clinical charting web app",
+                    JSON.stringify(f.experience),
+                ),
+                check(
+                    "experience columns Led 3, Shipped 2, Ran 2",
+                    JSON.stringify(f.experience.cols) ===
+                        JSON.stringify([
+                            { heading: "Led", items: 3 },
+                            { heading: "Shipped", items: 2 },
+                            { heading: "Ran", items: 2 },
+                        ]),
+                    JSON.stringify(f.experience.cols),
+                ),
+                check("story has no links", f.storyLinks === 0, String(f.storyLinks)),
+            );
+            const chibiOn = width >= 1024;
+            steps.push(
+                check(
+                    `chibi sprite ${chibiOn ? "drawn" : "absent"} at ${width}`,
+                    chibiOn
+                        ? f.chibi.content !== "none" &&
+                              f.chibi.image.includes("/assets/media/kenneth-chibi.png") &&
+                              f.chibi.display !== "none"
+                        : f.chibi.content === "none" || f.chibi.content === "normal",
+                    JSON.stringify(f.chibi),
+                ),
+                check(
+                    "chibi PNG served as image/png",
+                    f.chibiFile.status === 200 &&
+                        /image\/png/.test(f.chibiFile.type ?? "") &&
+                        f.chibiFile.bytes > 0,
+                    JSON.stringify(f.chibiFile),
+                ),
+                check(
+                    "no horizontal overflow",
+                    f.overflow <= 0,
+                    `scrollWidth - innerWidth = ${f.overflow}`,
+                ),
+            );
+            const files = [await shot("hero")];
+            await page.run(`document.querySelector("#story").scrollIntoView()`);
+            files.push(await shot("story"));
             return { steps, files };
         },
     },
@@ -626,7 +836,7 @@ export default {
     },
 
     help: [
-        "flow --list                        list flows (shell, anchors, assets, layout, unknown-url)",
+        "flow --list                        list flows (shell, anchors, assets, layout, hero-story, unknown-url)",
         "flow <name> [--width 390,1440]     run a flow at each width; screenshots go to the evidence folder",
         "fit wide                           no horizontal overflow at 1440 and 1920, anchors present",
     ],

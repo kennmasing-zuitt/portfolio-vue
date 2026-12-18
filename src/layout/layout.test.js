@@ -39,7 +39,12 @@ const TABLES = {
         ["LinkedIn", ...LINKEDIN],
         ["Email", ...MAIL],
     ],
-    "section#top": [["Kenneth Masing", "#top", ...NONE], ...sectionRows(false), ["Resume", ...CV]],
+    "section#top": [
+        ["Kenneth Masing", "#top", ...NONE],
+        ...sectionRows(false),
+        ["Resume", ...CV],
+        ["Resume", ...CV],
+    ],
     "aside.rail": [
         ["KennethMarvinMasing", "#top", ...NONE],
         ...sectionRows(true),
@@ -128,7 +133,7 @@ describe("shared layout links", () => {
             expect(a.getAttribute("rel"), a.textContent).toBe("noopener");
         }
         expect(shell.filter((a) => a.getAttribute("href").startsWith("mailto:"))).toHaveLength(3);
-        expect(shell.filter((a) => a.getAttribute("href") === "cv.pdf")).toHaveLength(4);
+        expect(shell.filter((a) => a.getAttribute("href") === "cv.pdf")).toHaveLength(5);
         wrapper.unmount();
     });
 
