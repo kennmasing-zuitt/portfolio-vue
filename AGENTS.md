@@ -100,7 +100,7 @@ headless Chrome (needs a Chromium under `~/.cache/ms-playwright` or `CHROME_BIN`
     npm run verify -- up --label <name>      build, serve, open Chrome; evidence in .verify/evidence/<name>/
     npm run verify -- doctor                 processes, build freshness, shell checks
     npm run verify -- eval "<js>"            run JavaScript in the page
-    npm run verify -- flow --list            flows: shell, anchors, assets, layout, hero-story, work, how-toolbelt, unknown-url
+    npm run verify -- flow --list            flows: shell, anchors, assets, layout, hero-story, work, how-toolbelt, nav, unknown-url
     npm run verify -- flow <name> --width 390,1440
     npm run verify -- fit wide               no horizontal overflow at 1440 and 1920, anchors present
     npm run verify -- down                   stop what `up` started (evidence is kept)

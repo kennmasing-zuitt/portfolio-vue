@@ -1,0 +1,3552 @@
+{
+  "sourceCommit": "632236db4d7e55368797aa28e3fbf147753674a8",
+  "sourceStatus": "clean",
+  "build": "http://127.0.0.1:36425/",
+  "revision": "b297ca5+changes:cc72efcc",
+  "note": "'source' is portfolio-revamp/site served on loopback (identical to live per docs/migration/reference-snapshot.md); no request is made to kenneth.masings.com.",
+  "widths": {
+    "390": [
+      {
+        "row": "hashLoad #top",
+        "same": true,
+        "source": {
+          "scrollY": 0,
+          "top": 64,
+          "hash": "#top"
+        },
+        "build": {
+          "scrollY": 0,
+          "top": 64,
+          "hash": "#top"
+        }
+      },
+      {
+        "row": "hashLoad #story",
+        "same": true,
+        "source": {
+          "scrollY": 752,
+          "top": 84.4,
+          "hash": "#story"
+        },
+        "build": {
+          "scrollY": 752,
+          "top": 84.4,
+          "hash": "#story"
+        }
+      },
+      {
+        "row": "hashLoad #work",
+        "same": true,
+        "source": {
+          "scrollY": 1905,
+          "top": 83.9,
+          "hash": "#work"
+        },
+        "build": {
+          "scrollY": 1905,
+          "top": 83.9,
+          "hash": "#work"
+        }
+      },
+      {
+        "row": "hashLoad #how-i-work",
+        "same": true,
+        "source": {
+          "scrollY": 5356,
+          "top": 84.3,
+          "hash": "#how-i-work"
+        },
+        "build": {
+          "scrollY": 5356,
+          "top": 84.3,
+          "hash": "#how-i-work"
+        }
+      },
+      {
+        "row": "hashLoad #toolbelt",
+        "same": true,
+        "source": {
+          "scrollY": 6758,
+          "top": 84.4,
+          "hash": "#toolbelt"
+        },
+        "build": {
+          "scrollY": 6758,
+          "top": 84.4,
+          "hash": "#toolbelt"
+        }
+      },
+      {
+        "row": "hashLoad #contact",
+        "same": true,
+        "source": {
+          "scrollY": 8045,
+          "top": 168.9,
+          "hash": "#contact"
+        },
+        "build": {
+          "scrollY": 8045,
+          "top": 168.9,
+          "hash": "#contact"
+        }
+      },
+      {
+        "row": "setHash #top",
+        "same": true,
+        "source": {
+          "scrollY": 0,
+          "top": 64,
+          "hash": "#top"
+        },
+        "build": {
+          "scrollY": 0,
+          "top": 64,
+          "hash": "#top"
+        }
+      },
+      {
+        "row": "setHash #story",
+        "same": true,
+        "source": {
+          "scrollY": 752,
+          "top": 84.4,
+          "hash": "#story"
+        },
+        "build": {
+          "scrollY": 752,
+          "top": 84.4,
+          "hash": "#story"
+        }
+      },
+      {
+        "row": "setHash #work",
+        "same": true,
+        "source": {
+          "scrollY": 1905,
+          "top": 83.9,
+          "hash": "#work"
+        },
+        "build": {
+          "scrollY": 1905,
+          "top": 83.9,
+          "hash": "#work"
+        }
+      },
+      {
+        "row": "setHash #how-i-work",
+        "same": true,
+        "source": {
+          "scrollY": 5356,
+          "top": 84.3,
+          "hash": "#how-i-work"
+        },
+        "build": {
+          "scrollY": 5356,
+          "top": 84.3,
+          "hash": "#how-i-work"
+        }
+      },
+      {
+        "row": "setHash #toolbelt",
+        "same": true,
+        "source": {
+          "scrollY": 6758,
+          "top": 84.4,
+          "hash": "#toolbelt"
+        },
+        "build": {
+          "scrollY": 6758,
+          "top": 84.4,
+          "hash": "#toolbelt"
+        }
+      },
+      {
+        "row": "setHash #contact",
+        "same": true,
+        "source": {
+          "scrollY": 8045,
+          "top": 168.9,
+          "hash": "#contact"
+        },
+        "build": {
+          "scrollY": 8045,
+          "top": 168.9,
+          "hash": "#contact"
+        }
+      },
+      {
+        "row": "current top (scrollY 0)",
+        "same": true,
+        "source": {
+          "scrollY": 0,
+          "current": [
+            "#story"
+          ],
+          "currentAttributes": 1,
+          "ctaInline": "",
+          "ctaTabIndex": 0
+        },
+        "build": {
+          "scrollY": 0,
+          "current": [
+            "#story"
+          ],
+          "currentAttributes": 1,
+          "ctaInline": "",
+          "ctaTabIndex": 0
+        }
+      },
+      {
+        "row": "current #story top at 100px",
+        "same": true,
+        "source": {
+          "scrollY": 736,
+          "current": [
+            "#story"
+          ],
+          "currentAttributes": 1,
+          "ctaInline": "",
+          "ctaTabIndex": 0
+        },
+        "build": {
+          "scrollY": 736,
+          "current": [
+            "#story"
+          ],
+          "currentAttributes": 1,
+          "ctaInline": "",
+          "ctaTabIndex": 0
+        }
+      },
+      {
+        "row": "current #work top at 100px",
+        "same": true,
+        "source": {
+          "scrollY": 1889,
+          "current": [
+            "#work"
+          ],
+          "currentAttributes": 1,
+          "ctaInline": "",
+          "ctaTabIndex": 0
+        },
+        "build": {
+          "scrollY": 1889,
+          "current": [
+            "#work"
+          ],
+          "currentAttributes": 1,
+          "ctaInline": "",
+          "ctaTabIndex": 0
+        }
+      },
+      {
+        "row": "current #how-i-work top at 100px",
+        "same": true,
+        "source": {
+          "scrollY": 5340,
+          "current": [
+            "#how-i-work"
+          ],
+          "currentAttributes": 1,
+          "ctaInline": "",
+          "ctaTabIndex": 0
+        },
+        "build": {
+          "scrollY": 5340,
+          "current": [
+            "#how-i-work"
+          ],
+          "currentAttributes": 1,
+          "ctaInline": "",
+          "ctaTabIndex": 0
+        }
+      },
+      {
+        "row": "current #toolbelt top at 100px",
+        "same": true,
+        "source": {
+          "scrollY": 6742,
+          "current": [
+            "#toolbelt"
+          ],
+          "currentAttributes": 1,
+          "ctaInline": "",
+          "ctaTabIndex": 0
+        },
+        "build": {
+          "scrollY": 6742,
+          "current": [
+            "#toolbelt"
+          ],
+          "currentAttributes": 1,
+          "ctaInline": "",
+          "ctaTabIndex": 0
+        }
+      },
+      {
+        "row": "current #contact top at 100px",
+        "same": true,
+        "source": {
+          "scrollY": 8045,
+          "current": [
+            "#contact"
+          ],
+          "currentAttributes": 1,
+          "ctaInline": "hidden",
+          "ctaTabIndex": -1
+        },
+        "build": {
+          "scrollY": 8045,
+          "current": [
+            "#contact"
+          ],
+          "currentAttributes": 1,
+          "ctaInline": "hidden",
+          "ctaTabIndex": -1
+        }
+      },
+      {
+        "row": "current #work top 6px above the line",
+        "same": true,
+        "source": {
+          "scrollY": 1700,
+          "current": [
+            "#work"
+          ],
+          "currentAttributes": 1,
+          "ctaInline": "",
+          "ctaTabIndex": 0
+        },
+        "build": {
+          "scrollY": 1700,
+          "current": [
+            "#work"
+          ],
+          "currentAttributes": 1,
+          "ctaInline": "",
+          "ctaTabIndex": 0
+        }
+      },
+      {
+        "row": "current #work top 6px below the line",
+        "same": true,
+        "source": {
+          "scrollY": 1688,
+          "current": [
+            "#story"
+          ],
+          "currentAttributes": 1,
+          "ctaInline": "",
+          "ctaTabIndex": 0
+        },
+        "build": {
+          "scrollY": 1688,
+          "current": [
+            "#story"
+          ],
+          "currentAttributes": 1,
+          "ctaInline": "",
+          "ctaTabIndex": 0
+        }
+      },
+      {
+        "row": "current bottom of the page",
+        "same": true,
+        "source": {
+          "scrollY": 8045,
+          "current": [
+            "#contact"
+          ],
+          "currentAttributes": 1,
+          "ctaInline": "hidden",
+          "ctaTabIndex": -1
+        },
+        "build": {
+          "scrollY": 8045,
+          "current": [
+            "#contact"
+          ],
+          "currentAttributes": 1,
+          "ctaInline": "hidden",
+          "ctaTabIndex": -1
+        }
+      },
+      {
+        "row": "sweep 0",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 100",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 200",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 300",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 400",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 500",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 600",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 700",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 800",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 900",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 1000",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 1100",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 1200",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 1300",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 1400",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 1500",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 1600",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 1700",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 1800",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 1900",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 2000",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 2100",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 2200",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 2300",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 2400",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 2500",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 2600",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 2700",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 2800",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 2900",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 3000",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 3100",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 3200",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 3300",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 3400",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 3500",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 3600",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 3700",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 3800",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 3900",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 4000",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 4100",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 4200",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 4300",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 4400",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 4500",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 4600",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 4700",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 4800",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 4900",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 5000",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 5100",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 5200",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 5300",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 5400",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 5500",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 5600",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 5700",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 5800",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 5900",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 6000",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 6100",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 6200",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 6300",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 6400",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 6500",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 6600",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 6700",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 6800",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 6900",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 7000",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 7100",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 7200",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 7300",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 7400",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 7500",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 7600",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 7700",
+        "same": true,
+        "source": {
+          "ctaInline": "hidden",
+          "ctaComputed": "hidden",
+          "ctaTabIndex": -1,
+          "footerCtaInView": true,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "hidden",
+          "ctaComputed": "hidden",
+          "ctaTabIndex": -1,
+          "footerCtaInView": true,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 7800",
+        "same": true,
+        "source": {
+          "ctaInline": "hidden",
+          "ctaComputed": "hidden",
+          "ctaTabIndex": -1,
+          "footerCtaInView": true,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "hidden",
+          "ctaComputed": "hidden",
+          "ctaTabIndex": -1,
+          "footerCtaInView": true,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 7900",
+        "same": true,
+        "source": {
+          "ctaInline": "hidden",
+          "ctaComputed": "hidden",
+          "ctaTabIndex": -1,
+          "footerCtaInView": true,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "hidden",
+          "ctaComputed": "hidden",
+          "ctaTabIndex": -1,
+          "footerCtaInView": true,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 8000",
+        "same": true,
+        "source": {
+          "ctaInline": "hidden",
+          "ctaComputed": "hidden",
+          "ctaTabIndex": -1,
+          "footerCtaInView": true,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "hidden",
+          "ctaComputed": "hidden",
+          "ctaTabIndex": -1,
+          "footerCtaInView": true,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "sweep 8045",
+        "same": true,
+        "source": {
+          "ctaInline": "hidden",
+          "ctaComputed": "hidden",
+          "ctaTabIndex": -1,
+          "footerCtaInView": true,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        },
+        "build": {
+          "ctaInline": "hidden",
+          "ctaComputed": "hidden",
+          "ctaTabIndex": -1,
+          "footerCtaInView": true,
+          "footerCtaTabIndex": 0,
+          "focusable": null
+        }
+      },
+      {
+        "row": "layout",
+        "same": true,
+        "source": {
+          "pageTops": {
+            "top": 64,
+            "story": 836.4,
+            "work": 1988.9,
+            "how-i-work": 5440.3,
+            "toolbelt": 6842.4,
+            "contact": 8213.9
+          },
+          "maxScroll": 8045,
+          "displayed": false
+        },
+        "build": {
+          "pageTops": {
+            "top": 64,
+            "story": 836.4,
+            "work": 1988.9,
+            "how-i-work": 5440.3,
+            "toolbelt": 6842.4,
+            "contact": 8213.9
+          },
+          "maxScroll": 8045,
+          "displayed": false
+        }
+      }
+    ],
+    "1440": [
+      {
+        "row": "hashLoad #top",
+        "same": true,
+        "source": {
+          "scrollY": 0,
+          "top": 0,
+          "hash": "#top"
+        },
+        "build": {
+          "scrollY": 0,
+          "top": 0,
+          "hash": "#top"
+        }
+      },
+      {
+        "row": "hashLoad #story",
+        "same": true,
+        "source": {
+          "scrollY": 900,
+          "top": 0,
+          "hash": "#story"
+        },
+        "build": {
+          "scrollY": 900,
+          "top": 0,
+          "hash": "#story"
+        }
+      },
+      {
+        "row": "hashLoad #work",
+        "same": true,
+        "source": {
+          "scrollY": 1722,
+          "top": 0.1,
+          "hash": "#work"
+        },
+        "build": {
+          "scrollY": 1722,
+          "top": 0.1,
+          "hash": "#work"
+        }
+      },
+      {
+        "row": "hashLoad #how-i-work",
+        "same": true,
+        "source": {
+          "scrollY": 3535,
+          "top": 1.5,
+          "hash": "#how-i-work"
+        },
+        "build": {
+          "scrollY": 3535,
+          "top": 1.5,
+          "hash": "#how-i-work"
+        }
+      },
+      {
+        "row": "hashLoad #toolbelt",
+        "same": true,
+        "source": {
+          "scrollY": 4435,
+          "top": 1.5,
+          "hash": "#toolbelt"
+        },
+        "build": {
+          "scrollY": 4435,
+          "top": 1.5,
+          "hash": "#toolbelt"
+        }
+      },
+      {
+        "row": "hashLoad #contact",
+        "same": true,
+        "source": {
+          "scrollY": 5057,
+          "top": 341,
+          "hash": "#contact"
+        },
+        "build": {
+          "scrollY": 5057,
+          "top": 341,
+          "hash": "#contact"
+        }
+      },
+      {
+        "row": "setHash #top",
+        "same": true,
+        "source": {
+          "scrollY": 0,
+          "top": 0,
+          "hash": "#top"
+        },
+        "build": {
+          "scrollY": 0,
+          "top": 0,
+          "hash": "#top"
+        }
+      },
+      {
+        "row": "setHash #story",
+        "same": true,
+        "source": {
+          "scrollY": 900,
+          "top": 0,
+          "hash": "#story"
+        },
+        "build": {
+          "scrollY": 900,
+          "top": 0,
+          "hash": "#story"
+        }
+      },
+      {
+        "row": "setHash #work",
+        "same": true,
+        "source": {
+          "scrollY": 1722,
+          "top": 0.1,
+          "hash": "#work"
+        },
+        "build": {
+          "scrollY": 1722,
+          "top": 0.1,
+          "hash": "#work"
+        }
+      },
+      {
+        "row": "setHash #how-i-work",
+        "same": true,
+        "source": {
+          "scrollY": 3535,
+          "top": 1.5,
+          "hash": "#how-i-work"
+        },
+        "build": {
+          "scrollY": 3535,
+          "top": 1.5,
+          "hash": "#how-i-work"
+        }
+      },
+      {
+        "row": "setHash #toolbelt",
+        "same": true,
+        "source": {
+          "scrollY": 4435,
+          "top": 1.5,
+          "hash": "#toolbelt"
+        },
+        "build": {
+          "scrollY": 4435,
+          "top": 1.5,
+          "hash": "#toolbelt"
+        }
+      },
+      {
+        "row": "setHash #contact",
+        "same": true,
+        "source": {
+          "scrollY": 5057,
+          "top": 341,
+          "hash": "#contact"
+        },
+        "build": {
+          "scrollY": 5057,
+          "top": 341,
+          "hash": "#contact"
+        }
+      },
+      {
+        "row": "railClick #story",
+        "same": true,
+        "source": {
+          "scrollY": 900,
+          "top": 0,
+          "hash": "#story"
+        },
+        "build": {
+          "scrollY": 900,
+          "top": 0,
+          "hash": "#story"
+        }
+      },
+      {
+        "row": "railClick #work",
+        "same": true,
+        "source": {
+          "scrollY": 1722,
+          "top": 0.1,
+          "hash": "#work"
+        },
+        "build": {
+          "scrollY": 1722,
+          "top": 0.1,
+          "hash": "#work"
+        }
+      },
+      {
+        "row": "railClick #how-i-work",
+        "same": true,
+        "source": {
+          "scrollY": 3535,
+          "top": 1.5,
+          "hash": "#how-i-work"
+        },
+        "build": {
+          "scrollY": 3535,
+          "top": 1.5,
+          "hash": "#how-i-work"
+        }
+      },
+      {
+        "row": "railClick #toolbelt",
+        "same": true,
+        "source": {
+          "scrollY": 4435,
+          "top": 1.5,
+          "hash": "#toolbelt"
+        },
+        "build": {
+          "scrollY": 4435,
+          "top": 1.5,
+          "hash": "#toolbelt"
+        }
+      },
+      {
+        "row": "railClick #contact",
+        "same": true,
+        "source": {
+          "scrollY": 5057,
+          "top": 341,
+          "hash": "#contact"
+        },
+        "build": {
+          "scrollY": 5057,
+          "top": 341,
+          "hash": "#contact"
+        }
+      },
+      {
+        "row": "current top (scrollY 0)",
+        "same": true,
+        "source": {
+          "scrollY": 0,
+          "current": [
+            "#story"
+          ],
+          "currentAttributes": 1,
+          "ctaInline": "",
+          "ctaTabIndex": 0
+        },
+        "build": {
+          "scrollY": 0,
+          "current": [
+            "#story"
+          ],
+          "currentAttributes": 1,
+          "ctaInline": "",
+          "ctaTabIndex": 0
+        }
+      },
+      {
+        "row": "current #story top at 100px",
+        "same": true,
+        "source": {
+          "scrollY": 800,
+          "current": [
+            "#story"
+          ],
+          "currentAttributes": 1,
+          "ctaInline": "",
+          "ctaTabIndex": 0
+        },
+        "build": {
+          "scrollY": 800,
+          "current": [
+            "#story"
+          ],
+          "currentAttributes": 1,
+          "ctaInline": "",
+          "ctaTabIndex": 0
+        }
+      },
+      {
+        "row": "current #work top at 100px",
+        "same": true,
+        "source": {
+          "scrollY": 1622,
+          "current": [
+            "#work"
+          ],
+          "currentAttributes": 1,
+          "ctaInline": "",
+          "ctaTabIndex": 0
+        },
+        "build": {
+          "scrollY": 1622,
+          "current": [
+            "#work"
+          ],
+          "currentAttributes": 1,
+          "ctaInline": "",
+          "ctaTabIndex": 0
+        }
+      },
+      {
+        "row": "current #how-i-work top at 100px",
+        "same": true,
+        "source": {
+          "scrollY": 3435,
+          "current": [
+            "#how-i-work"
+          ],
+          "currentAttributes": 1,
+          "ctaInline": "",
+          "ctaTabIndex": 0
+        },
+        "build": {
+          "scrollY": 3435,
+          "current": [
+            "#how-i-work"
+          ],
+          "currentAttributes": 1,
+          "ctaInline": "",
+          "ctaTabIndex": 0
+        }
+      },
+      {
+        "row": "current #toolbelt top at 100px",
+        "same": true,
+        "source": {
+          "scrollY": 4335,
+          "current": [
+            "#toolbelt"
+          ],
+          "currentAttributes": 1,
+          "ctaInline": "",
+          "ctaTabIndex": 0
+        },
+        "build": {
+          "scrollY": 4335,
+          "current": [
+            "#toolbelt"
+          ],
+          "currentAttributes": 1,
+          "ctaInline": "",
+          "ctaTabIndex": 0
+        }
+      },
+      {
+        "row": "current #contact top at 100px",
+        "same": true,
+        "source": {
+          "scrollY": 5058,
+          "current": [
+            "#toolbelt"
+          ],
+          "currentAttributes": 1,
+          "ctaInline": "hidden",
+          "ctaTabIndex": -1
+        },
+        "build": {
+          "scrollY": 5058,
+          "current": [
+            "#toolbelt"
+          ],
+          "currentAttributes": 1,
+          "ctaInline": "hidden",
+          "ctaTabIndex": -1
+        }
+      },
+      {
+        "row": "current #work top 6px above the line",
+        "same": true,
+        "source": {
+          "scrollY": 1413,
+          "current": [
+            "#work"
+          ],
+          "currentAttributes": 1,
+          "ctaInline": "",
+          "ctaTabIndex": 0
+        },
+        "build": {
+          "scrollY": 1413,
+          "current": [
+            "#work"
+          ],
+          "currentAttributes": 1,
+          "ctaInline": "",
+          "ctaTabIndex": 0
+        }
+      },
+      {
+        "row": "current #work top 6px below the line",
+        "same": true,
+        "source": {
+          "scrollY": 1401,
+          "current": [
+            "#story"
+          ],
+          "currentAttributes": 1,
+          "ctaInline": "",
+          "ctaTabIndex": 0
+        },
+        "build": {
+          "scrollY": 1401,
+          "current": [
+            "#story"
+          ],
+          "currentAttributes": 1,
+          "ctaInline": "",
+          "ctaTabIndex": 0
+        }
+      },
+      {
+        "row": "current bottom of the page",
+        "same": true,
+        "source": {
+          "scrollY": 5058,
+          "current": [
+            "#toolbelt"
+          ],
+          "currentAttributes": 1,
+          "ctaInline": "hidden",
+          "ctaTabIndex": -1
+        },
+        "build": {
+          "scrollY": 5058,
+          "current": [
+            "#toolbelt"
+          ],
+          "currentAttributes": 1,
+          "ctaInline": "hidden",
+          "ctaTabIndex": -1
+        }
+      },
+      {
+        "row": "sweep 0",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 100",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 200",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 300",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 400",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 500",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 600",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 700",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 800",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 900",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 1000",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 1100",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 1200",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 1300",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 1400",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 1500",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 1600",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 1700",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 1800",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 1900",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 2000",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 2100",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 2200",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 2300",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 2400",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 2500",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 2600",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 2700",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 2800",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 2900",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 3000",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 3100",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 3200",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 3300",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 3400",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 3500",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 3600",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 3700",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 3800",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 3900",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 4000",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 4100",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 4200",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 4300",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 4400",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 4500",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 4600",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 4700",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 4800",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 4900",
+        "same": true,
+        "source": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        },
+        "build": {
+          "ctaInline": "",
+          "ctaComputed": "visible",
+          "ctaTabIndex": 0,
+          "footerCtaInView": false,
+          "footerCtaTabIndex": 0,
+          "focusable": true
+        }
+      },
+      {
+        "row": "sweep 5000",
+        "same": true,
+        "source": {
+          "ctaInline": "hidden",
+          "ctaComputed": "hidden",
+          "ctaTabIndex": -1,
+          "footerCtaInView": true,
+          "footerCtaTabIndex": 0,
+          "focusable": false
+        },
+        "build": {
+          "ctaInline": "hidden",
+          "ctaComputed": "hidden",
+          "ctaTabIndex": -1,
+          "footerCtaInView": true,
+          "footerCtaTabIndex": 0,
+          "focusable": false
+        }
+      },
+      {
+        "row": "sweep 5058",
+        "same": true,
+        "source": {
+          "ctaInline": "hidden",
+          "ctaComputed": "hidden",
+          "ctaTabIndex": -1,
+          "footerCtaInView": true,
+          "footerCtaTabIndex": 0,
+          "focusable": false
+        },
+        "build": {
+          "ctaInline": "hidden",
+          "ctaComputed": "hidden",
+          "ctaTabIndex": -1,
+          "footerCtaInView": true,
+          "footerCtaTabIndex": 0,
+          "focusable": false
+        }
+      },
+      {
+        "row": "layout",
+        "same": true,
+        "source": {
+          "pageTops": {
+            "top": 0,
+            "story": 900,
+            "work": 1722.1,
+            "how-i-work": 3535.4,
+            "toolbelt": 4435.4,
+            "contact": 5397
+          },
+          "maxScroll": 5057,
+          "displayed": true
+        },
+        "build": {
+          "pageTops": {
+            "top": 0,
+            "story": 900,
+            "work": 1722.1,
+            "how-i-work": 3535.4,
+            "toolbelt": 4435.4,
+            "contact": 5397
+          },
+          "maxScroll": 5057,
+          "displayed": true
+        }
+      }
+    ]
+  },
+  "differences": 0
+}

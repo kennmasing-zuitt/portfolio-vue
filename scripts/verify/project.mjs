@@ -148,6 +148,152 @@ function shellChecks(f) {
     ];
 }
 
+// ---------- scroll and CTA measurements (PVUE-11) ----------
+// One implementation for the `nav` flow and for docs/migration/capture/nav-compare.mjs, so the build and
+// the live reference (the read-only source served locally) are measured by the same code.
+
+const NAV_IDS = ["top", ...ANCHORS];
+
+// Waits until scrollY has not moved for 8 frames (or 4 s), then returns it.
+const SCROLL_STABLE = `new Promise((done) => {
+    let last = -1, same = 0;
+    const start = Date.now();
+    (function frame() {
+        same = scrollY === last ? same + 1 : 0;
+        last = scrollY;
+        if (same >= 8 || Date.now() - start > 4000) done(Math.round(scrollY));
+        else requestAnimationFrame(frame);
+    })();
+})`;
+
+const NAV_READ = `(() => {
+    const ids = ${JSON.stringify(NAV_IDS)};
+    const top = (id) => Math.round(document.getElementById(id).getBoundingClientRect().top * 10) / 10;
+    return {
+        scrollY: Math.round(scrollY),
+        maxScroll: document.documentElement.scrollHeight - innerHeight,
+        hash: location.hash,
+        tops: Object.fromEntries(ids.map((id) => [id, top(id)])),
+    };
+})()`;
+
+// Scroll sweeps run inside the page: instant scrolls (the page has scroll-behavior: smooth) and two frames
+// per step so the scroll listener has run before anything is read.
+const NAV_SWEEPS = `(async () => {
+    const ids = ${JSON.stringify(NAV_IDS)};
+    const frames = () => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+    const links = [...document.querySelectorAll(".rail nav a")];
+    const rail = document.querySelector(".rail .primary");
+    const footerCta = document.querySelector(".footer .primary");
+    const displayed = getComputedStyle(document.querySelector(".rail")).display !== "none";
+    const maxScroll = () => document.documentElement.scrollHeight - innerHeight;
+    const to = async (y) => {
+        scrollTo({ top: y, behavior: "instant" });
+        await frames();
+    };
+    const state = () => {
+        const f = footerCta.getBoundingClientRect();
+        return {
+            scrollY: Math.round(scrollY),
+            current: links.filter((a) => a.getAttribute("aria-current") === "true").map((a) => a.getAttribute("href")),
+            currentAttributes: links.filter((a) => a.hasAttribute("aria-current")).length,
+            otherCurrent: document.querySelectorAll('[aria-current]:not(.rail nav a)').length,
+            ctaInline: rail.style.visibility,
+            ctaComputed: getComputedStyle(rail).visibility,
+            ctaTabIndex: rail.tabIndex,
+            footerCtaInView: f.top < innerHeight && f.bottom > 0,
+            footerCtaTabIndex: footerCta.tabIndex,
+        };
+    };
+    await to(0);
+    const pageTops = Object.fromEntries(ids.map((id) => [id, Math.round((document.getElementById(id).getBoundingClientRect().top + scrollY) * 10) / 10]));
+    const line = innerHeight * 0.35;
+    const out = { innerHeight, line, maxScroll: maxScroll(), displayed, pageTops, current: [], sweep: [] };
+
+    await to(0);
+    out.current.push({ at: "top (scrollY 0)", ...state() });
+    for (const id of ${JSON.stringify(ANCHORS)}) {
+        await to(Math.min(pageTops[id] - 100, maxScroll()));
+        out.current.push({ at: "#" + id + " top at 100px", ...state() });
+    }
+    // Boundary pair around Work: top 6px above the line, then 6px below it.
+    await to(pageTops.work - (line - 6));
+    out.current.push({ at: "#work top 6px above the line", ...state() });
+    await to(pageTops.work - (line + 6));
+    out.current.push({ at: "#work top 6px below the line", ...state() });
+    await to(maxScroll());
+    out.current.push({ at: "bottom of the page", ...state() });
+
+    // Footer CTA sweep in steps of 100px, ending at the bottom; focus is tried on the rail CTA at every step.
+    const steps = [];
+    for (let y = 0; y < maxScroll(); y += 100) steps.push(y);
+    steps.push(maxScroll());
+    for (const y of steps) {
+        await to(y);
+        const s = state();
+        let focusable = null;
+        if (displayed) {
+            const before = document.activeElement;
+            rail.focus({ preventScroll: true });
+            focusable = document.activeElement === rail;
+            if (focusable) rail.blur();
+            else if (before && before !== document.activeElement) before.focus({ preventScroll: true });
+        }
+        out.sweep.push({
+            scrollY: s.scrollY,
+            ctaInline: s.ctaInline,
+            ctaComputed: s.ctaComputed,
+            ctaTabIndex: s.ctaTabIndex,
+            footerCtaInView: s.footerCtaInView,
+            footerCtaTabIndex: s.footerCtaTabIndex,
+            focusable,
+        });
+    }
+    await to(0);
+    return out;
+})()`;
+
+// Direct hash loads, `location.hash` assignment and (when the rail is shown) rail link clicks, plus the sweeps.
+// `origin` is the site root (the build, or the source served read-only); every load is a real load.
+export async function measureNav(page, origin, { settleFn = settle } = {}) {
+    const load = async (path) => {
+        await page.navigate("about:blank");
+        await page.navigate(new URL(path, origin).href);
+        await settleFn(page);
+    };
+    const read = async () => {
+        await page.run(SCROLL_STABLE);
+        return page.run(NAV_READ);
+    };
+    await load("/");
+    const sweeps = await page.run(NAV_SWEEPS);
+    const out = { ...sweeps, hashLoad: {}, setHash: {}, railClick: {} };
+    for (const id of NAV_IDS) {
+        await load(`/#${id}`);
+        out.hashLoad[id] = await read();
+    }
+    for (const id of NAV_IDS) {
+        await load("/");
+        await page.run(`location.hash = ${JSON.stringify(id)}`);
+        out.setHash[id] = await read();
+    }
+    if (out.displayed) {
+        for (const id of ANCHORS) {
+            await load("/");
+            await page.run(`document.querySelector('.rail nav a[href="#${id}"]').click()`);
+            out.railClick[id] = await read();
+        }
+    }
+    return out;
+}
+
+// Where a hash target should land: its page top minus the scroll padding, clamped to the scrollable range.
+function expectedTop(data, id, padding) {
+    const wanted = data.pageTops[id] - padding;
+    const y = Math.min(Math.max(wanted, 0), data.maxScroll);
+    return data.pageTops[id] - y;
+}
+
 // ---------- flows ----------
 
 const flows = {
@@ -1347,6 +1493,166 @@ const flows = {
             return { steps, files };
         },
     },
+    nav: {
+        about: "Scroll and CTA wiring (PVUE-11): hash targets with header clearance, rail aria-current at section offsets, rail CTA hidden while the footer CTA shows, resize.",
+        async run(page, { shot, width }) {
+            const steps = [];
+            const files = [];
+            const origin = await page.run("location.origin");
+            const padding = width < 1024 ? 84 : 0;
+            const data = await measureNav(page, origin);
+
+            // AC1: every hash target, three ways in.
+            for (const [method, byId] of [
+                ["direct load", data.hashLoad],
+                ["location.hash", data.setHash],
+                ["rail link click", data.railClick],
+            ]) {
+                for (const [id, got] of Object.entries(byId)) {
+                    const want = expectedTop(data, id, padding);
+                    const top = got.tops[id];
+                    steps.push(
+                        check(
+                            `${method} #${id}: top ${want}px +-2 (scroll padding ${padding}px)`,
+                            Math.abs(top - want) <= 2 && got.hash === `#${id}`,
+                            `top ${top}, scrollY ${got.scrollY}/${got.maxScroll}, hash ${got.hash}`,
+                        ),
+                    );
+                    if (width < 1024 && got.scrollY > 0 && got.scrollY < got.maxScroll - 1) {
+                        steps.push(
+                            check(
+                                `${method} #${id}: below the 64px header`,
+                                top >= 64,
+                                `top ${top}`,
+                            ),
+                        );
+                    }
+                }
+            }
+            if (!data.displayed) {
+                steps.push(check("rail hidden below 1024px, so no rail clicks", width < 1024));
+            }
+
+            // AC2: one current rail link, the last section whose top is at or above 35% of the viewport.
+            const wanted = (row) => {
+                let id = ANCHORS[0];
+                for (const a of ANCHORS) {
+                    if (data.pageTops[a] - row.scrollY <= data.line) id = a;
+                }
+                return `#${id}`;
+            };
+            for (const row of data.current) {
+                steps.push(
+                    check(
+                        `current at ${row.at} (scrollY ${row.scrollY}): ${wanted(row)}`,
+                        row.current.length === 1 &&
+                            row.current[0] === wanted(row) &&
+                            row.currentAttributes === 1 &&
+                            row.otherCurrent === 0,
+                        `${row.current.join(",")}, ${row.currentAttributes} attributes`,
+                    ),
+                );
+            }
+            const rowAt = (at) => data.current.find((r) => r.at === at);
+            steps.push(
+                check(
+                    "scrollY 0 starts on Story",
+                    rowAt("top (scrollY 0)").current[0] === "#story",
+                ),
+                check(
+                    "6px above the line is Work, 6px below is Story",
+                    rowAt("#work top 6px above the line").current[0] === "#work" &&
+                        rowAt("#work top 6px below the line").current[0] === "#story",
+                ),
+            );
+
+            // AC3: rail CTA hidden (and out of keyboard order) exactly while the footer CTA intersects the viewport.
+            let hiddenSteps = 0;
+            let shownSteps = 0;
+            const badSweep = [];
+            for (const row of data.sweep) {
+                const hidden = row.ctaInline === "hidden";
+                if (hidden) hiddenSteps++;
+                else shownSteps++;
+                const good = hidden
+                    ? row.footerCtaInView &&
+                      row.ctaComputed === "hidden" &&
+                      row.ctaTabIndex === -1 &&
+                      row.footerCtaTabIndex === 0 &&
+                      row.focusable !== true
+                    : !row.footerCtaInView &&
+                      row.ctaComputed === "visible" &&
+                      row.ctaTabIndex === 0 &&
+                      row.focusable !== false;
+                if (!good) badSweep.push(row.scrollY);
+            }
+            steps.push(
+                check(
+                    `rail CTA state matches the footer CTA at all ${data.sweep.length} scroll steps`,
+                    badSweep.length === 0,
+                    badSweep.length ? `wrong at scrollY ${badSweep.join(",")}` : undefined,
+                ),
+                check(
+                    "sweep saw both states",
+                    hiddenSteps > 0 && shownSteps > 0,
+                    `${hiddenSteps} hidden, ${shownSteps} visible`,
+                ),
+            );
+
+            // Shots.
+            await go(page, "/#work");
+            await page.run(SCROLL_STABLE); // the fragment scroll is smooth
+            files.push(await shot("nav-hash-work"));
+            await go(page, "/#contact");
+            await page.run(SCROLL_STABLE); // the fragment scroll is smooth
+            files.push(await shot("nav-hash-contact"));
+
+            if (data.displayed) {
+                // AC4: aria-current follows the page across a width change 1440 -> 390 -> 1440.
+                await go(page, "/");
+                const currentNow = () =>
+                    page.run(`(() => {
+                        const line = innerHeight * 0.35;
+                        let want = "#story";
+                        for (const id of ${JSON.stringify(ANCHORS)}) {
+                            if (document.getElementById(id).getBoundingClientRect().top <= line) want = "#" + id;
+                        }
+                        return {
+                            want,
+                            got: [...document.querySelectorAll(".rail nav a[aria-current]")].map((a) => a.getAttribute("href")),
+                        };
+                    })()`);
+                const instant = (y) =>
+                    page.run(`(async () => {
+                        scrollTo({ top: ${y}, behavior: "instant" });
+                        await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+                    })()`);
+                await instant(data.pageTops.work - 100);
+                const resize = [["at 1440", await currentNow()]];
+                await page.setWidth(390);
+                await page.run(SCROLL_STABLE);
+                resize.push(["at 390", await currentNow()]);
+                await page.setWidth(width);
+                await page.run(SCROLL_STABLE);
+                resize.push(["back at 1440", await currentNow()]);
+                for (const [at, r] of resize) {
+                    steps.push(
+                        check(
+                            `aria-current after resize, ${at}: ${r.want}`,
+                            r.got.length === 1 && r.got[0] === r.want,
+                            `current ${r.got.join(",")}`,
+                        ),
+                    );
+                }
+
+                await instant(data.pageTops.work - 100);
+                files.push(await shot("nav-rail-work"));
+                await instant(data.maxScroll);
+                files.push(await shot("nav-footer-cta"));
+            }
+            return { steps, files };
+        },
+    },
     "unknown-url": {
         about: "Opens /does-not-exist and /about#work: replaced with / (known hash kept), shell still shown.",
         async run(page, { shot }) {
@@ -1517,7 +1823,7 @@ export default {
     },
 
     help: [
-        "flow --list                        list flows (shell, anchors, assets, layout, hero-story, work, how-toolbelt, unknown-url)",
+        "flow --list                        list flows (shell, anchors, assets, layout, hero-story, work, how-toolbelt, nav, unknown-url)",
         "flow <name> [--width 390,1440]     run a flow at each width; screenshots go to the evidence folder",
         "fit wide                           no horizontal overflow at 1440 and 1920, anchors present",
     ],

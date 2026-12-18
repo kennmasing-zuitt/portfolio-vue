@@ -1,0 +1,356 @@
+{
+  "ok": true,
+  "flow": "nav",
+  "results": [
+    {
+      "width": 390,
+      "ok": true,
+      "steps": [
+        {
+          "check": "direct load #top: top 64px +-2 (scroll padding 84px)",
+          "ok": true,
+          "detail": "top 64, scrollY 0/8045, hash #top"
+        },
+        {
+          "check": "direct load #story: top 84px +-2 (scroll padding 84px)",
+          "ok": true,
+          "detail": "top 84.4, scrollY 752/8045, hash #story"
+        },
+        {
+          "check": "direct load #story: below the 64px header",
+          "ok": true,
+          "detail": "top 84.4"
+        },
+        {
+          "check": "direct load #work: top 84px +-2 (scroll padding 84px)",
+          "ok": true,
+          "detail": "top 83.9, scrollY 1905/8045, hash #work"
+        },
+        {
+          "check": "direct load #work: below the 64px header",
+          "ok": true,
+          "detail": "top 83.9"
+        },
+        {
+          "check": "direct load #how-i-work: top 84px +-2 (scroll padding 84px)",
+          "ok": true,
+          "detail": "top 84.3, scrollY 5356/8045, hash #how-i-work"
+        },
+        {
+          "check": "direct load #how-i-work: below the 64px header",
+          "ok": true,
+          "detail": "top 84.3"
+        },
+        {
+          "check": "direct load #toolbelt: top 84px +-2 (scroll padding 84px)",
+          "ok": true,
+          "detail": "top 84.4, scrollY 6758/8045, hash #toolbelt"
+        },
+        {
+          "check": "direct load #toolbelt: below the 64px header",
+          "ok": true,
+          "detail": "top 84.4"
+        },
+        {
+          "check": "direct load #contact: top 168.89999999999964px +-2 (scroll padding 84px)",
+          "ok": true,
+          "detail": "top 168.9, scrollY 8045/8045, hash #contact"
+        },
+        {
+          "check": "location.hash #top: top 64px +-2 (scroll padding 84px)",
+          "ok": true,
+          "detail": "top 64, scrollY 0/8045, hash #top"
+        },
+        {
+          "check": "location.hash #story: top 84px +-2 (scroll padding 84px)",
+          "ok": true,
+          "detail": "top 84.4, scrollY 752/8045, hash #story"
+        },
+        {
+          "check": "location.hash #story: below the 64px header",
+          "ok": true,
+          "detail": "top 84.4"
+        },
+        {
+          "check": "location.hash #work: top 84px +-2 (scroll padding 84px)",
+          "ok": true,
+          "detail": "top 83.9, scrollY 1905/8045, hash #work"
+        },
+        {
+          "check": "location.hash #work: below the 64px header",
+          "ok": true,
+          "detail": "top 83.9"
+        },
+        {
+          "check": "location.hash #how-i-work: top 84px +-2 (scroll padding 84px)",
+          "ok": true,
+          "detail": "top 84.3, scrollY 5356/8045, hash #how-i-work"
+        },
+        {
+          "check": "location.hash #how-i-work: below the 64px header",
+          "ok": true,
+          "detail": "top 84.3"
+        },
+        {
+          "check": "location.hash #toolbelt: top 84px +-2 (scroll padding 84px)",
+          "ok": true,
+          "detail": "top 84.4, scrollY 6758/8045, hash #toolbelt"
+        },
+        {
+          "check": "location.hash #toolbelt: below the 64px header",
+          "ok": true,
+          "detail": "top 84.4"
+        },
+        {
+          "check": "location.hash #contact: top 168.89999999999964px +-2 (scroll padding 84px)",
+          "ok": true,
+          "detail": "top 168.9, scrollY 8045/8045, hash #contact"
+        },
+        {
+          "check": "rail hidden below 1024px, so no rail clicks",
+          "ok": true
+        },
+        {
+          "check": "current at top (scrollY 0) (scrollY 0): #story",
+          "ok": true,
+          "detail": "#story, 1 attributes"
+        },
+        {
+          "check": "current at #story top at 100px (scrollY 736): #story",
+          "ok": true,
+          "detail": "#story, 1 attributes"
+        },
+        {
+          "check": "current at #work top at 100px (scrollY 1889): #work",
+          "ok": true,
+          "detail": "#work, 1 attributes"
+        },
+        {
+          "check": "current at #how-i-work top at 100px (scrollY 5340): #how-i-work",
+          "ok": true,
+          "detail": "#how-i-work, 1 attributes"
+        },
+        {
+          "check": "current at #toolbelt top at 100px (scrollY 6742): #toolbelt",
+          "ok": true,
+          "detail": "#toolbelt, 1 attributes"
+        },
+        {
+          "check": "current at #contact top at 100px (scrollY 8045): #contact",
+          "ok": true,
+          "detail": "#contact, 1 attributes"
+        },
+        {
+          "check": "current at #work top 6px above the line (scrollY 1700): #work",
+          "ok": true,
+          "detail": "#work, 1 attributes"
+        },
+        {
+          "check": "current at #work top 6px below the line (scrollY 1688): #story",
+          "ok": true,
+          "detail": "#story, 1 attributes"
+        },
+        {
+          "check": "current at bottom of the page (scrollY 8045): #contact",
+          "ok": true,
+          "detail": "#contact, 1 attributes"
+        },
+        {
+          "check": "scrollY 0 starts on Story",
+          "ok": true
+        },
+        {
+          "check": "6px above the line is Work, 6px below is Story",
+          "ok": true
+        },
+        {
+          "check": "rail CTA state matches the footer CTA at all 82 scroll steps",
+          "ok": true
+        },
+        {
+          "check": "sweep saw both states",
+          "ok": true,
+          "detail": "5 hidden, 77 visible"
+        }
+      ],
+      "files": [
+        ".verify/evidence/pvue-11/nav-hash-work-390.png",
+        ".verify/evidence/pvue-11/nav-hash-contact-390.png"
+      ]
+    },
+    {
+      "width": 1440,
+      "ok": true,
+      "steps": [
+        {
+          "check": "direct load #top: top 0px +-2 (scroll padding 0px)",
+          "ok": true,
+          "detail": "top 0, scrollY 0/5057, hash #top"
+        },
+        {
+          "check": "direct load #story: top 0px +-2 (scroll padding 0px)",
+          "ok": true,
+          "detail": "top 0, scrollY 900/5058, hash #story"
+        },
+        {
+          "check": "direct load #work: top 0px +-2 (scroll padding 0px)",
+          "ok": true,
+          "detail": "top 0.1, scrollY 1722/5058, hash #work"
+        },
+        {
+          "check": "direct load #how-i-work: top 0px +-2 (scroll padding 0px)",
+          "ok": true,
+          "detail": "top 1.5, scrollY 3535/5058, hash #how-i-work"
+        },
+        {
+          "check": "direct load #toolbelt: top 0px +-2 (scroll padding 0px)",
+          "ok": true,
+          "detail": "top 1.5, scrollY 4435/5058, hash #toolbelt"
+        },
+        {
+          "check": "direct load #contact: top 340px +-2 (scroll padding 0px)",
+          "ok": true,
+          "detail": "top 341, scrollY 5057/5058, hash #contact"
+        },
+        {
+          "check": "location.hash #top: top 0px +-2 (scroll padding 0px)",
+          "ok": true,
+          "detail": "top 0, scrollY 0/5057, hash #top"
+        },
+        {
+          "check": "location.hash #story: top 0px +-2 (scroll padding 0px)",
+          "ok": true,
+          "detail": "top 0, scrollY 900/5058, hash #story"
+        },
+        {
+          "check": "location.hash #work: top 0px +-2 (scroll padding 0px)",
+          "ok": true,
+          "detail": "top 0.1, scrollY 1722/5058, hash #work"
+        },
+        {
+          "check": "location.hash #how-i-work: top 0px +-2 (scroll padding 0px)",
+          "ok": true,
+          "detail": "top 1.5, scrollY 3535/5058, hash #how-i-work"
+        },
+        {
+          "check": "location.hash #toolbelt: top 0px +-2 (scroll padding 0px)",
+          "ok": true,
+          "detail": "top 1.5, scrollY 4435/5058, hash #toolbelt"
+        },
+        {
+          "check": "location.hash #contact: top 340px +-2 (scroll padding 0px)",
+          "ok": true,
+          "detail": "top 341, scrollY 5057/5058, hash #contact"
+        },
+        {
+          "check": "rail link click #story: top 0px +-2 (scroll padding 0px)",
+          "ok": true,
+          "detail": "top 0, scrollY 900/5058, hash #story"
+        },
+        {
+          "check": "rail link click #work: top 0px +-2 (scroll padding 0px)",
+          "ok": true,
+          "detail": "top 0.1, scrollY 1722/5058, hash #work"
+        },
+        {
+          "check": "rail link click #how-i-work: top 0px +-2 (scroll padding 0px)",
+          "ok": true,
+          "detail": "top 1.5, scrollY 3535/5058, hash #how-i-work"
+        },
+        {
+          "check": "rail link click #toolbelt: top 0px +-2 (scroll padding 0px)",
+          "ok": true,
+          "detail": "top 1.5, scrollY 4435/5058, hash #toolbelt"
+        },
+        {
+          "check": "rail link click #contact: top 340px +-2 (scroll padding 0px)",
+          "ok": true,
+          "detail": "top 341, scrollY 5057/5058, hash #contact"
+        },
+        {
+          "check": "current at top (scrollY 0) (scrollY 0): #story",
+          "ok": true,
+          "detail": "#story, 1 attributes"
+        },
+        {
+          "check": "current at #story top at 100px (scrollY 800): #story",
+          "ok": true,
+          "detail": "#story, 1 attributes"
+        },
+        {
+          "check": "current at #work top at 100px (scrollY 1622): #work",
+          "ok": true,
+          "detail": "#work, 1 attributes"
+        },
+        {
+          "check": "current at #how-i-work top at 100px (scrollY 3435): #how-i-work",
+          "ok": true,
+          "detail": "#how-i-work, 1 attributes"
+        },
+        {
+          "check": "current at #toolbelt top at 100px (scrollY 4335): #toolbelt",
+          "ok": true,
+          "detail": "#toolbelt, 1 attributes"
+        },
+        {
+          "check": "current at #contact top at 100px (scrollY 5058): #toolbelt",
+          "ok": true,
+          "detail": "#toolbelt, 1 attributes"
+        },
+        {
+          "check": "current at #work top 6px above the line (scrollY 1413): #work",
+          "ok": true,
+          "detail": "#work, 1 attributes"
+        },
+        {
+          "check": "current at #work top 6px below the line (scrollY 1401): #story",
+          "ok": true,
+          "detail": "#story, 1 attributes"
+        },
+        {
+          "check": "current at bottom of the page (scrollY 5058): #toolbelt",
+          "ok": true,
+          "detail": "#toolbelt, 1 attributes"
+        },
+        {
+          "check": "scrollY 0 starts on Story",
+          "ok": true
+        },
+        {
+          "check": "6px above the line is Work, 6px below is Story",
+          "ok": true
+        },
+        {
+          "check": "rail CTA state matches the footer CTA at all 52 scroll steps",
+          "ok": true
+        },
+        {
+          "check": "sweep saw both states",
+          "ok": true,
+          "detail": "2 hidden, 50 visible"
+        },
+        {
+          "check": "aria-current after resize, at 1440: #work",
+          "ok": true,
+          "detail": "current #work"
+        },
+        {
+          "check": "aria-current after resize, at 390: #work",
+          "ok": true,
+          "detail": "current #work"
+        },
+        {
+          "check": "aria-current after resize, back at 1440: #work",
+          "ok": true,
+          "detail": "current #work"
+        }
+      ],
+      "files": [
+        ".verify/evidence/pvue-11/nav-hash-work-1440.png",
+        ".verify/evidence/pvue-11/nav-hash-contact-1440.png",
+        ".verify/evidence/pvue-11/nav-rail-work-1440.png",
+        ".verify/evidence/pvue-11/nav-footer-cta-1440.png"
+      ]
+    }
+  ]
+}
