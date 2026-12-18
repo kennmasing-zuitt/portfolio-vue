@@ -12,6 +12,7 @@
 // Usage: npm run verify -- up --label pvue-15
 //        npm run -s verify -- flow quality --width 390,1440 > docs/migration/screenshots/pvue-15/flow-quality.json
 //        node docs/migration/capture/quality-check.mjs [--out <dir>] [--live https://kenneth.masings.com] [--evidence <dir>]
+//        node docs/migration/capture/quality-check.mjs --manifest-only     rewrite only manifest.json (after the command logs)
 // Exit code 1 when a build head field differs from live (other than the equivalent icon paths), or an external link is classified broken.
 import fs from "node:fs";
 import path from "node:path";
@@ -34,6 +35,32 @@ const TIMEOUT = 15000;
 const date = new Date().toISOString();
 
 const write = (name, value) => fs.writeFileSync(path.join(OUT, name), JSON.stringify(value, null, 2) + "\n");
+// ---------- manifest ----------
+
+function writeManifest() {
+    const files = fs
+        .readdirSync(OUT)
+        .filter((n) => n !== "manifest.json")
+        .sort()
+        .map((file) => {
+            const buf = fs.readFileSync(path.join(OUT, file));
+            return {
+                file,
+                bytes: buf.length,
+                sha256: createHash("sha256").update(buf).digest("hex"),
+                time: fs.statSync(path.join(OUT, file)).mtime.toISOString(),
+            };
+        });
+    write("manifest.json", { date: new Date().toISOString(), files });
+    return files;
+}
+
+if (process.argv.includes("--manifest-only")) {
+    const files = writeManifest();
+    console.log(`manifest: ${files.length} files`);
+    process.exit(0);
+}
+
 const flow = JSON.parse(fs.readFileSync(path.join(OUT, "flow-quality.json"), "utf8"));
 if (!flow.results?.length) throw new Error("flow-quality.json has no results; run the quality flow first.");
 
@@ -185,18 +212,7 @@ if (fs.existsSync(EVIDENCE)) {
     }
 }
 
-// ---------- manifest ----------
-
-const files = fs
-    .readdirSync(OUT)
-    .filter((n) => n !== "manifest.json")
-    .sort()
-    .map((file) => {
-        const buf = fs.readFileSync(path.join(OUT, file));
-        return { file, bytes: buf.length, sha256: createHash("sha256").update(buf).digest("hex"), time: fs.statSync(path.join(OUT, file)).mtime.toISOString() };
-    });
-write("manifest.json", { date, files });
-
+const files = writeManifest();
 const real = meta.differences.filter((d) => !d.equivalent);
 const broken = rows.filter((r) => r.class === "broken" || r.class === "broken-same-as-live" || r.class === "needs-manual-check");
 console.log(`${meta.differences.length} head differences from live (${real.length} not equivalent); ${rows.length} external links ${JSON.stringify(links.counts)}; ${copied.length} screenshots; ${files.length} files`);
