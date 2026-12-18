@@ -323,6 +323,139 @@ const flows = {
             return { steps, files: [file] };
         },
     },
+    layout: {
+        about: "Shared layout (PVUE-6): header, dialog, top bar, rail, footer per breakpoint, links, labels, no overflow; dialog opened at <1024.",
+        async run(page, { shot, width }) {
+            await go(page, "/");
+            const steps = [];
+            const f = await page.run(`(() => {
+                const display = (sel) => {
+                    const el = document.querySelector(sel);
+                    return el ? getComputedStyle(el).display : null;
+                };
+                const rect = (sel) => {
+                    const r = document.querySelector(sel)?.getBoundingClientRect();
+                    return r ? { x: r.x, y: r.y, w: r.width, h: r.height } : null;
+                };
+                const hashes = [...new Set([...document.querySelectorAll("a[href^='#']")]
+                    .map((a) => a.getAttribute("href")))];
+                const toggle = document.querySelector("#menu-toggle");
+                return {
+                    header: display("header.mobile-header"),
+                    rail: display("aside.rail"),
+                    topBar: display(".hero-top"),
+                    footer: display("footer#contact"),
+                    railRect: rect("aside.rail"),
+                    mainRect: rect("main#main"),
+                    missing: hashes.filter((h) => !document.querySelector(h)),
+                    hashCount: hashes.length,
+                    navs: [...document.querySelectorAll("nav")].map((n) => n.getAttribute("aria-label")),
+                    toggle: toggle && {
+                        label: toggle.getAttribute("aria-label"),
+                        expanded: toggle.getAttribute("aria-expanded"),
+                        controls: toggle.getAttribute("aria-controls"),
+                    },
+                    close: document.querySelector("#menu-close")?.getAttribute("aria-label") ?? null,
+                    landmarks: ["header", "aside", "main", "footer", "dialog"].map(
+                        (t) => document.querySelectorAll(t).length),
+                    hrefs: [...document.querySelectorAll("a[href]")].map((a) => a.getAttribute("href")),
+                    badBlank: [...document.querySelectorAll("a[target=_blank]")]
+                        .filter((a) => a.getAttribute("rel") !== "noopener").length,
+                    overflow: document.documentElement.scrollWidth - window.innerWidth,
+                };
+            })()`);
+            const desktop = width >= 1024;
+            steps.push(
+                check(
+                    `header ${desktop ? "hidden" : "shown"} at ${width}`,
+                    desktop ? f.header === "none" : f.header !== "none",
+                    f.header,
+                ),
+                check(
+                    `rail and top bar ${desktop ? "shown" : "hidden"} at ${width}`,
+                    desktop
+                        ? f.rail !== "none" && f.topBar !== "none"
+                        : f.rail === "none" && f.topBar === "none",
+                    `rail ${f.rail}, top bar ${f.topBar}`,
+                ),
+                check("footer present", f.footer !== null && f.footer !== "none", f.footer),
+                check(
+                    "five landmarks: header, aside, main, footer, dialog",
+                    JSON.stringify(f.landmarks) === "[1,1,1,1,1]",
+                    f.landmarks.join(","),
+                ),
+                check(
+                    "three nav labels",
+                    JSON.stringify(f.navs) ===
+                        JSON.stringify([
+                            "Mobile navigation",
+                            "Primary navigation",
+                            "Section navigation",
+                        ]),
+                    f.navs.join(" | "),
+                ),
+                check(
+                    "toggle labelled, collapsed, controls #mobile-menu",
+                    f.toggle?.label === "Open navigation menu" &&
+                        f.toggle.expanded === "false" &&
+                        f.toggle.controls === "mobile-menu" &&
+                        f.close === "Close navigation menu",
+                    JSON.stringify([f.toggle, f.close]),
+                ),
+                check(
+                    `every #href has a target (${f.hashCount} distinct)`,
+                    f.missing.length === 0,
+                    f.missing.join(","),
+                ),
+                check("target=_blank always has rel=noopener", f.badBlank === 0),
+                check(
+                    "no horizontal overflow",
+                    f.overflow <= 0,
+                    `scrollWidth - innerWidth = ${f.overflow}`,
+                ),
+            );
+            if (desktop) {
+                steps.push(
+                    check(
+                        "rail sits left of main",
+                        f.railRect && f.mainRect && f.railRect.x + f.railRect.w <= f.mainRect.x + 1,
+                        JSON.stringify([f.railRect, f.mainRect]),
+                    ),
+                );
+            }
+            steps.push({ check: "href list (for diffing)", ok: true, detail: f.hrefs.join(" ") });
+            const files = [await shot(`layout-${width}`)];
+
+            if (!desktop) {
+                // Open the dialog the way PVUE-12 will; this flow does not wire the toggle.
+                await page.run(`document.querySelector("#mobile-menu").showModal()`);
+                const open = await page.run(`(() => {
+                    const d = document.querySelector("#mobile-menu");
+                    return {
+                        open: d.open,
+                        display: getComputedStyle(d).display,
+                        overflow: document.documentElement.scrollWidth - window.innerWidth,
+                        scroll: d.scrollWidth - d.clientWidth,
+                    };
+                })()`);
+                steps.push(
+                    check(
+                        "dialog opens",
+                        open.open && open.display !== "none",
+                        JSON.stringify(open),
+                    ),
+                    check(
+                        "no horizontal overflow with dialog open",
+                        open.overflow <= 0 && open.scroll <= 0,
+                        JSON.stringify(open),
+                    ),
+                );
+                files.push(await shot(`layout-menu-open-${width}`));
+                await page.run(`document.querySelector("#mobile-menu").close()`);
+            }
+            return { steps, files };
+        },
+    },
     "unknown-url": {
         about: "Opens /does-not-exist and /about#work: replaced with / (known hash kept), shell still shown.",
         async run(page, { shot }) {
@@ -493,7 +626,7 @@ export default {
     },
 
     help: [
-        "flow --list                        list flows (shell, anchors, assets, unknown-url)",
+        "flow --list                        list flows (shell, anchors, assets, layout, unknown-url)",
         "flow <name> [--width 390,1440]     run a flow at each width; screenshots go to the evidence folder",
         "fit wide                           no horizontal overflow at 1440 and 1920, anchors present",
     ],

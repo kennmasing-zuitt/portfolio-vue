@@ -1,0 +1,196 @@
+{
+ "differences": 7,
+ "detail": {
+  "390 .rail": "same",
+  "390 .rail nav a": {
+   "live": {
+    "w": 0,
+    "h": 0,
+    "display": "flex",
+    "position": "static",
+    "font": "12px \"Instrument Sans\", s",
+    "color": "rgb(20, 48, 79)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px"
+   },
+   "local": {
+    "w": 0,
+    "h": 0,
+    "display": "flex",
+    "position": "static",
+    "font": "12px \"Instrument Sans\", s",
+    "color": "rgb(79, 100, 120)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px"
+   }
+  },
+  "390 .rail-name": "same",
+  "390 .rail .primary": "same",
+  "390 .hero-top": "same",
+  "390 .hero-top nav": "same",
+  "390 .mobile-header": "same",
+  "390 .footer": "same",
+  "390 .footer-copy": "same",
+  "390 .footer .title-block": "same",
+  "390 .footer-actions": "same",
+  "1024 .rail": {
+   "live": {
+    "w": 280,
+    "h": 5530,
+    "display": "block",
+    "position": "static",
+    "font": "16px \"Instrument Sans\", s",
+    "color": "rgb(20, 48, 79)",
+    "bg": "rgb(246, 249, 252)",
+    "pad": "0px"
+   },
+   "local": {
+    "w": 280,
+    "h": 900,
+    "display": "block",
+    "position": "static",
+    "font": "16px \"Instrument Sans\", s",
+    "color": "rgb(20, 48, 79)",
+    "bg": "rgb(246, 249, 252)",
+    "pad": "0px"
+   }
+  },
+  "1024 .rail nav a": {
+   "live": {
+    "w": 222,
+    "h": 21,
+    "display": "flex",
+    "position": "static",
+    "font": "12px \"Instrument Sans\", s",
+    "color": "rgb(20, 48, 79)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px"
+   },
+   "local": {
+    "w": 222,
+    "h": 21,
+    "display": "flex",
+    "position": "static",
+    "font": "12px \"Instrument Sans\", s",
+    "color": "rgb(79, 100, 120)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px"
+   }
+  },
+  "1024 .rail-name": "same",
+  "1024 .rail .primary": "same",
+  "1024 .hero-top": "same",
+  "1024 .hero-top nav": "same",
+  "1024 .mobile-header": "same",
+  "1024 .footer": "same",
+  "1024 .footer-copy": "same",
+  "1024 .footer .title-block": "same",
+  "1024 .footer-actions": "same",
+  "1280 .rail": {
+   "live": {
+    "w": 280,
+    "h": 4403,
+    "display": "block",
+    "position": "static",
+    "font": "16px \"Instrument Sans\", s",
+    "color": "rgb(20, 48, 79)",
+    "bg": "rgb(246, 249, 252)",
+    "pad": "0px"
+   },
+   "local": {
+    "w": 280,
+    "h": 900,
+    "display": "block",
+    "position": "static",
+    "font": "16px \"Instrument Sans\", s",
+    "color": "rgb(20, 48, 79)",
+    "bg": "rgb(246, 249, 252)",
+    "pad": "0px"
+   }
+  },
+  "1280 .rail nav a": {
+   "live": {
+    "w": 222,
+    "h": 21,
+    "display": "flex",
+    "position": "static",
+    "font": "12px \"Instrument Sans\", s",
+    "color": "rgb(20, 48, 79)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px"
+   },
+   "local": {
+    "w": 222,
+    "h": 21,
+    "display": "flex",
+    "position": "static",
+    "font": "12px \"Instrument Sans\", s",
+    "color": "rgb(79, 100, 120)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px"
+   }
+  },
+  "1280 .rail-name": "same",
+  "1280 .rail .primary": "same",
+  "1280 .hero-top": "same",
+  "1280 .hero-top nav": "same",
+  "1280 .mobile-header": "same",
+  "1280 .footer": "same",
+  "1280 .footer-copy": "same",
+  "1280 .footer .title-block": "same",
+  "1280 .footer-actions": "same",
+  "1600 .rail": {
+   "live": {
+    "w": 320,
+    "h": 4600,
+    "display": "block",
+    "position": "static",
+    "font": "16px \"Instrument Sans\", s",
+    "color": "rgb(20, 48, 79)",
+    "bg": "rgb(246, 249, 252)",
+    "pad": "0px"
+   },
+   "local": {
+    "w": 320,
+    "h": 900,
+    "display": "block",
+    "position": "static",
+    "font": "16px \"Instrument Sans\", s",
+    "color": "rgb(20, 48, 79)",
+    "bg": "rgb(246, 249, 252)",
+    "pad": "0px"
+   }
+  },
+  "1600 .rail nav a": {
+   "live": {
+    "w": 238,
+    "h": 21,
+    "display": "flex",
+    "position": "static",
+    "font": "12px \"Instrument Sans\", s",
+    "color": "rgb(20, 48, 79)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px"
+   },
+   "local": {
+    "w": 238,
+    "h": 21,
+    "display": "flex",
+    "position": "static",
+    "font": "12px \"Instrument Sans\", s",
+    "color": "rgb(79, 100, 120)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px"
+   }
+  },
+  "1600 .rail-name": "same",
+  "1600 .rail .primary": "same",
+  "1600 .hero-top": "same",
+  "1600 .hero-top nav": "same",
+  "1600 .mobile-header": "same",
+  "1600 .footer": "same",
+  "1600 .footer-copy": "same",
+  "1600 .footer .title-block": "same",
+  "1600 .footer-actions": "same"
+ }
+}
