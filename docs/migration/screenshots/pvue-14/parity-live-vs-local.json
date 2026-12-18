@@ -1,0 +1,3010 @@
+{
+  "date": "2026-12-18T16:28:56.298Z",
+  "live": "https://kenneth.masings.com/",
+  "build": "http://127.0.0.1:44669/",
+  "revision": "42c0b9e+changes:77b97703",
+  "widths": {
+    "390": {
+      "sizes": {
+        "live": {
+          "w": 390,
+          "h": 8889
+        },
+        "build": {
+          "w": 390,
+          "h": 8889
+        }
+      },
+      "rects": {
+        "live": {
+          "topbar": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 64
+          },
+          "top": {
+            "x": 0,
+            "y": 64,
+            "w": 390,
+            "h": 772
+          },
+          "story": {
+            "x": 0,
+            "y": 836,
+            "w": 390,
+            "h": 1153
+          },
+          "work": {
+            "x": 0,
+            "y": 1989,
+            "w": 390,
+            "h": 3451
+          },
+          "how-i-work": {
+            "x": 0,
+            "y": 5440,
+            "w": 390,
+            "h": 1402
+          },
+          "toolbelt": {
+            "x": 0,
+            "y": 6842,
+            "w": 390,
+            "h": 1371
+          },
+          "contact": {
+            "x": 0,
+            "y": 8214,
+            "w": 390,
+            "h": 675
+          }
+        },
+        "build": {
+          "topbar": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 64
+          },
+          "top": {
+            "x": 0,
+            "y": 64,
+            "w": 390,
+            "h": 772
+          },
+          "story": {
+            "x": 0,
+            "y": 836,
+            "w": 390,
+            "h": 1153
+          },
+          "work": {
+            "x": 0,
+            "y": 1989,
+            "w": 390,
+            "h": 3451
+          },
+          "how-i-work": {
+            "x": 0,
+            "y": 5440,
+            "w": 390,
+            "h": 1402
+          },
+          "toolbelt": {
+            "x": 0,
+            "y": 6842,
+            "w": 390,
+            "h": 1371
+          },
+          "contact": {
+            "x": 0,
+            "y": 8214,
+            "w": 390,
+            "h": 675
+          }
+        }
+      },
+      "categories": {
+        "box": {
+          "checked": 572,
+          "same": 572,
+          "differing": 0
+        },
+        "font": {
+          "checked": 572,
+          "same": 572,
+          "differing": 0
+        },
+        "color": {
+          "checked": 572,
+          "same": 572,
+          "differing": 0
+        },
+        "spacing": {
+          "checked": 572,
+          "same": 572,
+          "differing": 0
+        },
+        "content": {
+          "checked": 8,
+          "same": 8,
+          "differing": 0
+        },
+        "fonts": {
+          "checked": 2,
+          "same": 2,
+          "differing": 0
+        },
+        "images": {
+          "checked": 50,
+          "same": 50,
+          "differing": 0
+        },
+        "posters": {
+          "checked": 5,
+          "same": 5,
+          "differing": 0
+        },
+        "navigation": {
+          "checked": 8,
+          "same": 7,
+          "differing": 1
+        },
+        "cards": {
+          "checked": 8,
+          "same": 8,
+          "differing": 0
+        },
+        "footer": {
+          "checked": 3,
+          "same": 3,
+          "differing": 0
+        },
+        "metadata": {
+          "checked": 5,
+          "same": 5,
+          "differing": 0
+        },
+        "autoplay": {
+          "checked": 5,
+          "same": 5,
+          "differing": 0,
+          "live": [
+            [
+              "video[0]",
+              true
+            ],
+            [
+              "video[1]",
+              true
+            ],
+            [
+              "video[2]",
+              true
+            ],
+            [
+              "video[3]",
+              true
+            ],
+            [
+              "video[4]",
+              true
+            ]
+          ],
+          "build": [
+            [
+              "video[0]",
+              true
+            ],
+            [
+              "video[1]",
+              true
+            ],
+            [
+              "video[2]",
+              true
+            ],
+            [
+              "video[3]",
+              true
+            ],
+            [
+              "video[4]",
+              true
+            ]
+          ]
+        }
+      },
+      "samples": {
+        "fontFaces": [
+          [
+            "Gloock",
+            "400",
+            "normal",
+            "loaded"
+          ],
+          [
+            "Gloock",
+            "400",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "Gloock",
+            "400",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "Instrument Sans",
+            "400",
+            "normal",
+            "loaded"
+          ],
+          [
+            "Instrument Sans",
+            "400",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "Instrument Sans",
+            "600",
+            "normal",
+            "loaded"
+          ],
+          [
+            "Instrument Sans",
+            "600",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "Instrument Sans",
+            "700",
+            "normal",
+            "loaded"
+          ],
+          [
+            "Instrument Sans",
+            "700",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "JetBrains Mono",
+            "400",
+            "normal",
+            "loaded"
+          ],
+          [
+            "JetBrains Mono",
+            "400",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "JetBrains Mono",
+            "400",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "JetBrains Mono",
+            "400",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "JetBrains Mono",
+            "400",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "JetBrains Mono",
+            "400",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "Silkscreen",
+            "400",
+            "normal",
+            "loaded"
+          ],
+          [
+            "Silkscreen",
+            "400",
+            "normal",
+            "unloaded"
+          ]
+        ],
+        "fontFamilies": [
+          "",
+          "\"Instrument Sans\"",
+          "\"Instrument Sans\", sans-serif",
+          "\"JetBrains Mono\"",
+          "\"JetBrains Mono\", monospace",
+          "Gloock, serif",
+          "Silkscreen",
+          "Silkscreen, sans-serif"
+        ],
+        "posters": {
+          "ORIGIN/assets/media/staging-hub-poster.jpg": {
+            "status": 200,
+            "type": "image/jpeg",
+            "bytes": 44291,
+            "decoded": [
+              560,
+              364
+            ]
+          },
+          "ORIGIN/assets/media/hollow-hall-poster.jpg": {
+            "status": 200,
+            "type": "image/jpeg",
+            "bytes": 42129,
+            "decoded": [
+              560,
+              364
+            ]
+          },
+          "ORIGIN/assets/media/kisetsu-spa-poster.jpg": {
+            "status": 200,
+            "type": "image/jpeg",
+            "bytes": 73916,
+            "decoded": [
+              560,
+              364
+            ]
+          },
+          "ORIGIN/assets/media/hiraya-poster.jpg": {
+            "status": 200,
+            "type": "image/jpeg",
+            "bytes": 38006,
+            "decoded": [
+              560,
+              307
+            ]
+          },
+          "ORIGIN/assets/media/altmobility-poster.jpg": {
+            "status": 200,
+            "type": "image/jpeg",
+            "bytes": 40630,
+            "decoded": [
+              560,
+              364
+            ]
+          }
+        },
+        "cards": [
+          "Masing's Business Platform",
+          "Agentic Loop",
+          "Hollow Hall",
+          "Kisetsu Spa",
+          "Hiraya",
+          "AltMobility"
+        ],
+        "navigation": {
+          "nav Mobile navigation": [
+            [
+              "01Story",
+              "#story",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "02Work",
+              "#work",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "03How I work",
+              "#how-i-work",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "04Toolbelt",
+              "#toolbelt",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "05Contact",
+              "#contact",
+              null,
+              null,
+              null,
+              null,
+              0
+            ]
+          ],
+          "nav Primary navigation": [
+            [
+              "Story",
+              "#story",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "Work",
+              "#work",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "How I work",
+              "#how-i-work",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "Toolbelt",
+              "#toolbelt",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "Contact",
+              "#contact",
+              null,
+              null,
+              null,
+              null,
+              0
+            ]
+          ],
+          "nav Section navigation": [
+            [
+              "01Story",
+              "#story",
+              null,
+              "true",
+              null,
+              null,
+              0
+            ],
+            [
+              "02Work",
+              "#work",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "03How I work",
+              "#how-i-work",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "04Toolbelt",
+              "#toolbelt",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "05Contact",
+              "#contact",
+              null,
+              null,
+              null,
+              null,
+              0
+            ]
+          ]
+        },
+        "footerLinks": [
+          [
+            "Email me",
+            "mailto:kennethmasing@gmail.com",
+            null,
+            null,
+            null,
+            null,
+            0
+          ],
+          [
+            "GitHub",
+            "https://github.com/kennmasing-zuitt",
+            null,
+            null,
+            "_blank",
+            "noopener",
+            0
+          ],
+          [
+            "LinkedIn",
+            "https://www.linkedin.com/in/kennmasing",
+            null,
+            null,
+            "_blank",
+            "noopener",
+            0
+          ],
+          [
+            "CV (PDF)",
+            "cv.pdf",
+            null,
+            null,
+            "_blank",
+            "noopener",
+            0
+          ],
+          [
+            "FIGMA ↗",
+            "https://www.figma.com/design/vBz92oszjc6LmBYQ8lDVmv",
+            "Figma design file (opens in a new tab)",
+            null,
+            "_blank",
+            "noopener",
+            0
+          ],
+          [
+            "GitHub ↗",
+            "https://github.com/kennmasing-zuitt/portfolio-revamp",
+            "Portfolio source on GitHub (opens in a new tab)",
+            null,
+            "_blank",
+            "noopener",
+            0
+          ]
+        ],
+        "railCta": [
+          "visible",
+          0,
+          null,
+          "primary label"
+        ]
+      },
+      "layout": {
+        "live": {
+          "positions": 7,
+          "maxOverflow": 0,
+          "clipped": [],
+          "overlaps": []
+        },
+        "build": {
+          "positions": 7,
+          "maxOverflow": 0,
+          "clipped": [],
+          "overlaps": []
+        }
+      }
+    },
+    "1024": {
+      "sizes": {
+        "live": {
+          "w": 1024,
+          "h": 6990
+        },
+        "build": {
+          "w": 1024,
+          "h": 6990
+        }
+      },
+      "rects": {
+        "live": {
+          "topbar": {
+            "x": 56,
+            "y": 0,
+            "w": 912,
+            "h": 99
+          },
+          "top": {
+            "x": 0,
+            "y": 0,
+            "w": 1024,
+            "h": 900
+          },
+          "story": {
+            "x": 280,
+            "y": 900,
+            "w": 744,
+            "h": 921
+          },
+          "work": {
+            "x": 280,
+            "y": 1821,
+            "w": 744,
+            "h": 2163
+          },
+          "how-i-work": {
+            "x": 280,
+            "y": 3984,
+            "w": 744,
+            "h": 900
+          },
+          "toolbelt": {
+            "x": 280,
+            "y": 4884,
+            "w": 744,
+            "h": 1546
+          },
+          "contact": {
+            "x": 0,
+            "y": 6430,
+            "w": 1024,
+            "h": 560
+          },
+          "rail": {
+            "x": 0,
+            "y": 900,
+            "w": 278,
+            "h": 900
+          }
+        },
+        "build": {
+          "topbar": {
+            "x": 56,
+            "y": 0,
+            "w": 912,
+            "h": 99
+          },
+          "top": {
+            "x": 0,
+            "y": 0,
+            "w": 1024,
+            "h": 900
+          },
+          "story": {
+            "x": 280,
+            "y": 900,
+            "w": 744,
+            "h": 921
+          },
+          "work": {
+            "x": 280,
+            "y": 1821,
+            "w": 744,
+            "h": 2163
+          },
+          "how-i-work": {
+            "x": 280,
+            "y": 3984,
+            "w": 744,
+            "h": 900
+          },
+          "toolbelt": {
+            "x": 280,
+            "y": 4884,
+            "w": 744,
+            "h": 1546
+          },
+          "contact": {
+            "x": 0,
+            "y": 6430,
+            "w": 1024,
+            "h": 560
+          },
+          "rail": {
+            "x": 0,
+            "y": 900,
+            "w": 278,
+            "h": 900
+          }
+        }
+      },
+      "categories": {
+        "box": {
+          "checked": 572,
+          "same": 572,
+          "differing": 0
+        },
+        "font": {
+          "checked": 572,
+          "same": 572,
+          "differing": 0
+        },
+        "color": {
+          "checked": 572,
+          "same": 572,
+          "differing": 0
+        },
+        "spacing": {
+          "checked": 572,
+          "same": 572,
+          "differing": 0
+        },
+        "content": {
+          "checked": 8,
+          "same": 8,
+          "differing": 0
+        },
+        "fonts": {
+          "checked": 2,
+          "same": 2,
+          "differing": 0
+        },
+        "images": {
+          "checked": 50,
+          "same": 50,
+          "differing": 0
+        },
+        "posters": {
+          "checked": 5,
+          "same": 5,
+          "differing": 0
+        },
+        "navigation": {
+          "checked": 8,
+          "same": 7,
+          "differing": 1
+        },
+        "cards": {
+          "checked": 8,
+          "same": 8,
+          "differing": 0
+        },
+        "footer": {
+          "checked": 3,
+          "same": 3,
+          "differing": 0
+        },
+        "metadata": {
+          "checked": 5,
+          "same": 5,
+          "differing": 0
+        },
+        "autoplay": {
+          "checked": 5,
+          "same": 5,
+          "differing": 0,
+          "live": [
+            [
+              "video[0]",
+              true
+            ],
+            [
+              "video[1]",
+              true
+            ],
+            [
+              "video[2]",
+              true
+            ],
+            [
+              "video[3]",
+              true
+            ],
+            [
+              "video[4]",
+              true
+            ]
+          ],
+          "build": [
+            [
+              "video[0]",
+              true
+            ],
+            [
+              "video[1]",
+              true
+            ],
+            [
+              "video[2]",
+              true
+            ],
+            [
+              "video[3]",
+              true
+            ],
+            [
+              "video[4]",
+              true
+            ]
+          ]
+        }
+      },
+      "samples": {
+        "fontFaces": [
+          [
+            "Gloock",
+            "400",
+            "normal",
+            "loaded"
+          ],
+          [
+            "Gloock",
+            "400",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "Gloock",
+            "400",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "Instrument Sans",
+            "400",
+            "normal",
+            "loaded"
+          ],
+          [
+            "Instrument Sans",
+            "400",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "Instrument Sans",
+            "600",
+            "normal",
+            "loaded"
+          ],
+          [
+            "Instrument Sans",
+            "600",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "Instrument Sans",
+            "700",
+            "normal",
+            "loaded"
+          ],
+          [
+            "Instrument Sans",
+            "700",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "JetBrains Mono",
+            "400",
+            "normal",
+            "loaded"
+          ],
+          [
+            "JetBrains Mono",
+            "400",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "JetBrains Mono",
+            "400",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "JetBrains Mono",
+            "400",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "JetBrains Mono",
+            "400",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "JetBrains Mono",
+            "400",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "Silkscreen",
+            "400",
+            "normal",
+            "loaded"
+          ],
+          [
+            "Silkscreen",
+            "400",
+            "normal",
+            "unloaded"
+          ]
+        ],
+        "fontFamilies": [
+          "",
+          "\"Instrument Sans\"",
+          "\"Instrument Sans\", sans-serif",
+          "\"JetBrains Mono\"",
+          "\"JetBrains Mono\", monospace",
+          "Gloock, serif",
+          "Silkscreen",
+          "Silkscreen, sans-serif"
+        ],
+        "posters": {
+          "ORIGIN/assets/media/staging-hub-poster.jpg": {
+            "status": 200,
+            "type": "image/jpeg",
+            "bytes": 44291,
+            "decoded": [
+              560,
+              364
+            ]
+          },
+          "ORIGIN/assets/media/hollow-hall-poster.jpg": {
+            "status": 200,
+            "type": "image/jpeg",
+            "bytes": 42129,
+            "decoded": [
+              560,
+              364
+            ]
+          },
+          "ORIGIN/assets/media/kisetsu-spa-poster.jpg": {
+            "status": 200,
+            "type": "image/jpeg",
+            "bytes": 73916,
+            "decoded": [
+              560,
+              364
+            ]
+          },
+          "ORIGIN/assets/media/hiraya-poster.jpg": {
+            "status": 200,
+            "type": "image/jpeg",
+            "bytes": 38006,
+            "decoded": [
+              560,
+              307
+            ]
+          },
+          "ORIGIN/assets/media/altmobility-poster.jpg": {
+            "status": 200,
+            "type": "image/jpeg",
+            "bytes": 40630,
+            "decoded": [
+              560,
+              364
+            ]
+          }
+        },
+        "cards": [
+          "Masing's Business Platform",
+          "Agentic Loop",
+          "Hollow Hall",
+          "Kisetsu Spa",
+          "Hiraya",
+          "AltMobility"
+        ],
+        "navigation": {
+          "nav Mobile navigation": [
+            [
+              "01Story",
+              "#story",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "02Work",
+              "#work",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "03How I work",
+              "#how-i-work",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "04Toolbelt",
+              "#toolbelt",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "05Contact",
+              "#contact",
+              null,
+              null,
+              null,
+              null,
+              0
+            ]
+          ],
+          "nav Primary navigation": [
+            [
+              "Story",
+              "#story",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "Work",
+              "#work",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "How I work",
+              "#how-i-work",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "Toolbelt",
+              "#toolbelt",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "Contact",
+              "#contact",
+              null,
+              null,
+              null,
+              null,
+              0
+            ]
+          ],
+          "nav Section navigation": [
+            [
+              "01Story",
+              "#story",
+              null,
+              "true",
+              null,
+              null,
+              0
+            ],
+            [
+              "02Work",
+              "#work",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "03How I work",
+              "#how-i-work",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "04Toolbelt",
+              "#toolbelt",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "05Contact",
+              "#contact",
+              null,
+              null,
+              null,
+              null,
+              0
+            ]
+          ]
+        },
+        "footerLinks": [
+          [
+            "Email me",
+            "mailto:kennethmasing@gmail.com",
+            null,
+            null,
+            null,
+            null,
+            0
+          ],
+          [
+            "GitHub",
+            "https://github.com/kennmasing-zuitt",
+            null,
+            null,
+            "_blank",
+            "noopener",
+            0
+          ],
+          [
+            "LinkedIn",
+            "https://www.linkedin.com/in/kennmasing",
+            null,
+            null,
+            "_blank",
+            "noopener",
+            0
+          ],
+          [
+            "CV (PDF)",
+            "cv.pdf",
+            null,
+            null,
+            "_blank",
+            "noopener",
+            0
+          ],
+          [
+            "FIGMA ↗",
+            "https://www.figma.com/design/vBz92oszjc6LmBYQ8lDVmv",
+            "Figma design file (opens in a new tab)",
+            null,
+            "_blank",
+            "noopener",
+            0
+          ],
+          [
+            "GitHub ↗",
+            "https://github.com/kennmasing-zuitt/portfolio-revamp",
+            "Portfolio source on GitHub (opens in a new tab)",
+            null,
+            "_blank",
+            "noopener",
+            0
+          ]
+        ],
+        "railCta": [
+          "visible",
+          0,
+          null,
+          "primary label"
+        ]
+      },
+      "layout": {
+        "live": {
+          "positions": 7,
+          "maxOverflow": 0,
+          "clipped": [],
+          "overlaps": []
+        },
+        "build": {
+          "positions": 7,
+          "maxOverflow": 0,
+          "clipped": [],
+          "overlaps": []
+        }
+      }
+    },
+    "1280": {
+      "sizes": {
+        "live": {
+          "w": 1280,
+          "h": 5863
+        },
+        "build": {
+          "w": 1280,
+          "h": 5863
+        }
+      },
+      "rects": {
+        "live": {
+          "topbar": {
+            "x": 56,
+            "y": 0,
+            "w": 1168,
+            "h": 99
+          },
+          "top": {
+            "x": 0,
+            "y": 0,
+            "w": 1280,
+            "h": 900
+          },
+          "story": {
+            "x": 280,
+            "y": 900,
+            "w": 1000,
+            "h": 785
+          },
+          "work": {
+            "x": 280,
+            "y": 1685,
+            "w": 1000,
+            "h": 1756
+          },
+          "how-i-work": {
+            "x": 280,
+            "y": 3441,
+            "w": 1000,
+            "h": 900
+          },
+          "toolbelt": {
+            "x": 280,
+            "y": 4341,
+            "w": 1000,
+            "h": 962
+          },
+          "contact": {
+            "x": 0,
+            "y": 5303,
+            "w": 1280,
+            "h": 560
+          },
+          "rail": {
+            "x": 0,
+            "y": 900,
+            "w": 278,
+            "h": 900
+          }
+        },
+        "build": {
+          "topbar": {
+            "x": 56,
+            "y": 0,
+            "w": 1168,
+            "h": 99
+          },
+          "top": {
+            "x": 0,
+            "y": 0,
+            "w": 1280,
+            "h": 900
+          },
+          "story": {
+            "x": 280,
+            "y": 900,
+            "w": 1000,
+            "h": 785
+          },
+          "work": {
+            "x": 280,
+            "y": 1685,
+            "w": 1000,
+            "h": 1756
+          },
+          "how-i-work": {
+            "x": 280,
+            "y": 3441,
+            "w": 1000,
+            "h": 900
+          },
+          "toolbelt": {
+            "x": 280,
+            "y": 4341,
+            "w": 1000,
+            "h": 962
+          },
+          "contact": {
+            "x": 0,
+            "y": 5303,
+            "w": 1280,
+            "h": 560
+          },
+          "rail": {
+            "x": 0,
+            "y": 900,
+            "w": 278,
+            "h": 900
+          }
+        }
+      },
+      "categories": {
+        "box": {
+          "checked": 572,
+          "same": 572,
+          "differing": 0
+        },
+        "font": {
+          "checked": 572,
+          "same": 572,
+          "differing": 0
+        },
+        "color": {
+          "checked": 572,
+          "same": 572,
+          "differing": 0
+        },
+        "spacing": {
+          "checked": 572,
+          "same": 572,
+          "differing": 0
+        },
+        "content": {
+          "checked": 8,
+          "same": 8,
+          "differing": 0
+        },
+        "fonts": {
+          "checked": 2,
+          "same": 2,
+          "differing": 0
+        },
+        "images": {
+          "checked": 50,
+          "same": 50,
+          "differing": 0
+        },
+        "posters": {
+          "checked": 5,
+          "same": 5,
+          "differing": 0
+        },
+        "navigation": {
+          "checked": 8,
+          "same": 7,
+          "differing": 1
+        },
+        "cards": {
+          "checked": 8,
+          "same": 8,
+          "differing": 0
+        },
+        "footer": {
+          "checked": 3,
+          "same": 3,
+          "differing": 0
+        },
+        "metadata": {
+          "checked": 5,
+          "same": 5,
+          "differing": 0
+        },
+        "autoplay": {
+          "checked": 5,
+          "same": 5,
+          "differing": 0,
+          "live": [
+            [
+              "video[0]",
+              true
+            ],
+            [
+              "video[1]",
+              true
+            ],
+            [
+              "video[2]",
+              true
+            ],
+            [
+              "video[3]",
+              true
+            ],
+            [
+              "video[4]",
+              true
+            ]
+          ],
+          "build": [
+            [
+              "video[0]",
+              true
+            ],
+            [
+              "video[1]",
+              true
+            ],
+            [
+              "video[2]",
+              true
+            ],
+            [
+              "video[3]",
+              true
+            ],
+            [
+              "video[4]",
+              true
+            ]
+          ]
+        }
+      },
+      "samples": {
+        "fontFaces": [
+          [
+            "Gloock",
+            "400",
+            "normal",
+            "loaded"
+          ],
+          [
+            "Gloock",
+            "400",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "Gloock",
+            "400",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "Instrument Sans",
+            "400",
+            "normal",
+            "loaded"
+          ],
+          [
+            "Instrument Sans",
+            "400",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "Instrument Sans",
+            "600",
+            "normal",
+            "loaded"
+          ],
+          [
+            "Instrument Sans",
+            "600",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "Instrument Sans",
+            "700",
+            "normal",
+            "loaded"
+          ],
+          [
+            "Instrument Sans",
+            "700",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "JetBrains Mono",
+            "400",
+            "normal",
+            "loaded"
+          ],
+          [
+            "JetBrains Mono",
+            "400",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "JetBrains Mono",
+            "400",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "JetBrains Mono",
+            "400",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "JetBrains Mono",
+            "400",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "JetBrains Mono",
+            "400",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "Silkscreen",
+            "400",
+            "normal",
+            "loaded"
+          ],
+          [
+            "Silkscreen",
+            "400",
+            "normal",
+            "unloaded"
+          ]
+        ],
+        "fontFamilies": [
+          "",
+          "\"Instrument Sans\"",
+          "\"Instrument Sans\", sans-serif",
+          "\"JetBrains Mono\"",
+          "\"JetBrains Mono\", monospace",
+          "Gloock, serif",
+          "Silkscreen",
+          "Silkscreen, sans-serif"
+        ],
+        "posters": {
+          "ORIGIN/assets/media/staging-hub-poster.jpg": {
+            "status": 200,
+            "type": "image/jpeg",
+            "bytes": 44291,
+            "decoded": [
+              560,
+              364
+            ]
+          },
+          "ORIGIN/assets/media/hollow-hall-poster.jpg": {
+            "status": 200,
+            "type": "image/jpeg",
+            "bytes": 42129,
+            "decoded": [
+              560,
+              364
+            ]
+          },
+          "ORIGIN/assets/media/kisetsu-spa-poster.jpg": {
+            "status": 200,
+            "type": "image/jpeg",
+            "bytes": 73916,
+            "decoded": [
+              560,
+              364
+            ]
+          },
+          "ORIGIN/assets/media/hiraya-poster.jpg": {
+            "status": 200,
+            "type": "image/jpeg",
+            "bytes": 38006,
+            "decoded": [
+              560,
+              307
+            ]
+          },
+          "ORIGIN/assets/media/altmobility-poster.jpg": {
+            "status": 200,
+            "type": "image/jpeg",
+            "bytes": 40630,
+            "decoded": [
+              560,
+              364
+            ]
+          }
+        },
+        "cards": [
+          "Masing's Business Platform",
+          "Agentic Loop",
+          "Hollow Hall",
+          "Kisetsu Spa",
+          "Hiraya",
+          "AltMobility"
+        ],
+        "navigation": {
+          "nav Mobile navigation": [
+            [
+              "01Story",
+              "#story",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "02Work",
+              "#work",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "03How I work",
+              "#how-i-work",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "04Toolbelt",
+              "#toolbelt",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "05Contact",
+              "#contact",
+              null,
+              null,
+              null,
+              null,
+              0
+            ]
+          ],
+          "nav Primary navigation": [
+            [
+              "Story",
+              "#story",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "Work",
+              "#work",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "How I work",
+              "#how-i-work",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "Toolbelt",
+              "#toolbelt",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "Contact",
+              "#contact",
+              null,
+              null,
+              null,
+              null,
+              0
+            ]
+          ],
+          "nav Section navigation": [
+            [
+              "01Story",
+              "#story",
+              null,
+              "true",
+              null,
+              null,
+              0
+            ],
+            [
+              "02Work",
+              "#work",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "03How I work",
+              "#how-i-work",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "04Toolbelt",
+              "#toolbelt",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "05Contact",
+              "#contact",
+              null,
+              null,
+              null,
+              null,
+              0
+            ]
+          ]
+        },
+        "footerLinks": [
+          [
+            "Email me",
+            "mailto:kennethmasing@gmail.com",
+            null,
+            null,
+            null,
+            null,
+            0
+          ],
+          [
+            "GitHub",
+            "https://github.com/kennmasing-zuitt",
+            null,
+            null,
+            "_blank",
+            "noopener",
+            0
+          ],
+          [
+            "LinkedIn",
+            "https://www.linkedin.com/in/kennmasing",
+            null,
+            null,
+            "_blank",
+            "noopener",
+            0
+          ],
+          [
+            "CV (PDF)",
+            "cv.pdf",
+            null,
+            null,
+            "_blank",
+            "noopener",
+            0
+          ],
+          [
+            "FIGMA ↗",
+            "https://www.figma.com/design/vBz92oszjc6LmBYQ8lDVmv",
+            "Figma design file (opens in a new tab)",
+            null,
+            "_blank",
+            "noopener",
+            0
+          ],
+          [
+            "GitHub ↗",
+            "https://github.com/kennmasing-zuitt/portfolio-revamp",
+            "Portfolio source on GitHub (opens in a new tab)",
+            null,
+            "_blank",
+            "noopener",
+            0
+          ]
+        ],
+        "railCta": [
+          "visible",
+          0,
+          null,
+          "primary label"
+        ]
+      },
+      "layout": {
+        "live": {
+          "positions": 7,
+          "maxOverflow": 0,
+          "clipped": [],
+          "overlaps": []
+        },
+        "build": {
+          "positions": 7,
+          "maxOverflow": 0,
+          "clipped": [],
+          "overlaps": []
+        }
+      }
+    },
+    "1600": {
+      "sizes": {
+        "live": {
+          "w": 1600,
+          "h": 6060
+        },
+        "build": {
+          "w": 1600,
+          "h": 6060
+        }
+      },
+      "rects": {
+        "live": {
+          "topbar": {
+            "x": 56,
+            "y": 0,
+            "w": 1488,
+            "h": 99
+          },
+          "top": {
+            "x": 0,
+            "y": 0,
+            "w": 1600,
+            "h": 900
+          },
+          "story": {
+            "x": 320,
+            "y": 900,
+            "w": 1280,
+            "h": 779
+          },
+          "work": {
+            "x": 320,
+            "y": 1679,
+            "w": 1280,
+            "h": 1960
+          },
+          "how-i-work": {
+            "x": 320,
+            "y": 3639,
+            "w": 1280,
+            "h": 900
+          },
+          "toolbelt": {
+            "x": 320,
+            "y": 4539,
+            "w": 1280,
+            "h": 962
+          },
+          "contact": {
+            "x": 0,
+            "y": 5500,
+            "w": 1600,
+            "h": 560
+          },
+          "rail": {
+            "x": 0,
+            "y": 900,
+            "w": 318,
+            "h": 900
+          }
+        },
+        "build": {
+          "topbar": {
+            "x": 56,
+            "y": 0,
+            "w": 1488,
+            "h": 99
+          },
+          "top": {
+            "x": 0,
+            "y": 0,
+            "w": 1600,
+            "h": 900
+          },
+          "story": {
+            "x": 320,
+            "y": 900,
+            "w": 1280,
+            "h": 779
+          },
+          "work": {
+            "x": 320,
+            "y": 1679,
+            "w": 1280,
+            "h": 1960
+          },
+          "how-i-work": {
+            "x": 320,
+            "y": 3639,
+            "w": 1280,
+            "h": 900
+          },
+          "toolbelt": {
+            "x": 320,
+            "y": 4539,
+            "w": 1280,
+            "h": 962
+          },
+          "contact": {
+            "x": 0,
+            "y": 5500,
+            "w": 1600,
+            "h": 560
+          },
+          "rail": {
+            "x": 0,
+            "y": 900,
+            "w": 318,
+            "h": 900
+          }
+        }
+      },
+      "categories": {
+        "box": {
+          "checked": 572,
+          "same": 572,
+          "differing": 0
+        },
+        "font": {
+          "checked": 572,
+          "same": 572,
+          "differing": 0
+        },
+        "color": {
+          "checked": 572,
+          "same": 572,
+          "differing": 0
+        },
+        "spacing": {
+          "checked": 572,
+          "same": 572,
+          "differing": 0
+        },
+        "content": {
+          "checked": 8,
+          "same": 8,
+          "differing": 0
+        },
+        "fonts": {
+          "checked": 2,
+          "same": 2,
+          "differing": 0
+        },
+        "images": {
+          "checked": 50,
+          "same": 50,
+          "differing": 0
+        },
+        "posters": {
+          "checked": 5,
+          "same": 5,
+          "differing": 0
+        },
+        "navigation": {
+          "checked": 8,
+          "same": 7,
+          "differing": 1
+        },
+        "cards": {
+          "checked": 8,
+          "same": 8,
+          "differing": 0
+        },
+        "footer": {
+          "checked": 3,
+          "same": 3,
+          "differing": 0
+        },
+        "metadata": {
+          "checked": 5,
+          "same": 5,
+          "differing": 0
+        },
+        "autoplay": {
+          "checked": 5,
+          "same": 5,
+          "differing": 0,
+          "live": [
+            [
+              "video[0]",
+              true
+            ],
+            [
+              "video[1]",
+              true
+            ],
+            [
+              "video[2]",
+              true
+            ],
+            [
+              "video[3]",
+              true
+            ],
+            [
+              "video[4]",
+              true
+            ]
+          ],
+          "build": [
+            [
+              "video[0]",
+              true
+            ],
+            [
+              "video[1]",
+              true
+            ],
+            [
+              "video[2]",
+              true
+            ],
+            [
+              "video[3]",
+              true
+            ],
+            [
+              "video[4]",
+              true
+            ]
+          ]
+        }
+      },
+      "samples": {
+        "fontFaces": [
+          [
+            "Gloock",
+            "400",
+            "normal",
+            "loaded"
+          ],
+          [
+            "Gloock",
+            "400",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "Gloock",
+            "400",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "Instrument Sans",
+            "400",
+            "normal",
+            "loaded"
+          ],
+          [
+            "Instrument Sans",
+            "400",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "Instrument Sans",
+            "600",
+            "normal",
+            "loaded"
+          ],
+          [
+            "Instrument Sans",
+            "600",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "Instrument Sans",
+            "700",
+            "normal",
+            "loaded"
+          ],
+          [
+            "Instrument Sans",
+            "700",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "JetBrains Mono",
+            "400",
+            "normal",
+            "loaded"
+          ],
+          [
+            "JetBrains Mono",
+            "400",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "JetBrains Mono",
+            "400",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "JetBrains Mono",
+            "400",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "JetBrains Mono",
+            "400",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "JetBrains Mono",
+            "400",
+            "normal",
+            "unloaded"
+          ],
+          [
+            "Silkscreen",
+            "400",
+            "normal",
+            "loaded"
+          ],
+          [
+            "Silkscreen",
+            "400",
+            "normal",
+            "unloaded"
+          ]
+        ],
+        "fontFamilies": [
+          "",
+          "\"Instrument Sans\"",
+          "\"Instrument Sans\", sans-serif",
+          "\"JetBrains Mono\"",
+          "\"JetBrains Mono\", monospace",
+          "Gloock, serif",
+          "Silkscreen",
+          "Silkscreen, sans-serif"
+        ],
+        "posters": {
+          "ORIGIN/assets/media/staging-hub-poster.jpg": {
+            "status": 200,
+            "type": "image/jpeg",
+            "bytes": 44291,
+            "decoded": [
+              560,
+              364
+            ]
+          },
+          "ORIGIN/assets/media/hollow-hall-poster.jpg": {
+            "status": 200,
+            "type": "image/jpeg",
+            "bytes": 42129,
+            "decoded": [
+              560,
+              364
+            ]
+          },
+          "ORIGIN/assets/media/kisetsu-spa-poster.jpg": {
+            "status": 200,
+            "type": "image/jpeg",
+            "bytes": 73916,
+            "decoded": [
+              560,
+              364
+            ]
+          },
+          "ORIGIN/assets/media/hiraya-poster.jpg": {
+            "status": 200,
+            "type": "image/jpeg",
+            "bytes": 38006,
+            "decoded": [
+              560,
+              307
+            ]
+          },
+          "ORIGIN/assets/media/altmobility-poster.jpg": {
+            "status": 200,
+            "type": "image/jpeg",
+            "bytes": 40630,
+            "decoded": [
+              560,
+              364
+            ]
+          }
+        },
+        "cards": [
+          "Masing's Business Platform",
+          "Agentic Loop",
+          "Hollow Hall",
+          "Kisetsu Spa",
+          "Hiraya",
+          "AltMobility"
+        ],
+        "navigation": {
+          "nav Mobile navigation": [
+            [
+              "01Story",
+              "#story",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "02Work",
+              "#work",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "03How I work",
+              "#how-i-work",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "04Toolbelt",
+              "#toolbelt",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "05Contact",
+              "#contact",
+              null,
+              null,
+              null,
+              null,
+              0
+            ]
+          ],
+          "nav Primary navigation": [
+            [
+              "Story",
+              "#story",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "Work",
+              "#work",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "How I work",
+              "#how-i-work",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "Toolbelt",
+              "#toolbelt",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "Contact",
+              "#contact",
+              null,
+              null,
+              null,
+              null,
+              0
+            ]
+          ],
+          "nav Section navigation": [
+            [
+              "01Story",
+              "#story",
+              null,
+              "true",
+              null,
+              null,
+              0
+            ],
+            [
+              "02Work",
+              "#work",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "03How I work",
+              "#how-i-work",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "04Toolbelt",
+              "#toolbelt",
+              null,
+              null,
+              null,
+              null,
+              0
+            ],
+            [
+              "05Contact",
+              "#contact",
+              null,
+              null,
+              null,
+              null,
+              0
+            ]
+          ]
+        },
+        "footerLinks": [
+          [
+            "Email me",
+            "mailto:kennethmasing@gmail.com",
+            null,
+            null,
+            null,
+            null,
+            0
+          ],
+          [
+            "GitHub",
+            "https://github.com/kennmasing-zuitt",
+            null,
+            null,
+            "_blank",
+            "noopener",
+            0
+          ],
+          [
+            "LinkedIn",
+            "https://www.linkedin.com/in/kennmasing",
+            null,
+            null,
+            "_blank",
+            "noopener",
+            0
+          ],
+          [
+            "CV (PDF)",
+            "cv.pdf",
+            null,
+            null,
+            "_blank",
+            "noopener",
+            0
+          ],
+          [
+            "FIGMA ↗",
+            "https://www.figma.com/design/vBz92oszjc6LmBYQ8lDVmv",
+            "Figma design file (opens in a new tab)",
+            null,
+            "_blank",
+            "noopener",
+            0
+          ],
+          [
+            "GitHub ↗",
+            "https://github.com/kennmasing-zuitt/portfolio-revamp",
+            "Portfolio source on GitHub (opens in a new tab)",
+            null,
+            "_blank",
+            "noopener",
+            0
+          ]
+        ],
+        "railCta": [
+          "visible",
+          0,
+          null,
+          "primary label"
+        ]
+      },
+      "layout": {
+        "live": {
+          "positions": 7,
+          "maxOverflow": 0,
+          "clipped": [],
+          "overlaps": []
+        },
+        "build": {
+          "positions": 7,
+          "maxOverflow": 0,
+          "clipped": [],
+          "overlaps": []
+        }
+      }
+    }
+  },
+  "differences": [
+    {
+      "width": 390,
+      "category": "navigation",
+      "key": "anchor order",
+      "live": "[\"menu-toggle\",\"mobile-menu\",\"menu-close\",\"top\",\"hero-heading\",\"main\",\"story\",\"story-heading\",\"experience-theoria\",\"work\",\"work-heading\",\"how-i-work\",\"how-heading\",\"workflow-title\",\"workflow-desc\",\"toolbelt\",\"toolbelt-heading\",\"contact\",\"contact-heading\"]",
+      "build": "[\"app\",\"menu-toggle\",\"mobile-menu\",\"menu-close\",\"top\",\"hero-heading\",\"main\",\"story\",\"story-heading\",\"experience-theoria\",\"work\",\"work-heading\",\"how-i-work\",\"how-heading\",\"workflow-title\",\"workflow-desc\",\"toolbelt\",\"toolbelt-heading\",\"contact\",\"contact-heading\"]",
+      "cause": "The build has a `#app` mount element (Vue root, from index.html) that the live page does not have; it wraps the whole page and has no visual or behavior effect.",
+      "status": "pending approval",
+      "explained": true
+    },
+    {
+      "width": 1024,
+      "category": "navigation",
+      "key": "anchor order",
+      "live": "[\"menu-toggle\",\"mobile-menu\",\"menu-close\",\"top\",\"hero-heading\",\"main\",\"story\",\"story-heading\",\"experience-theoria\",\"work\",\"work-heading\",\"how-i-work\",\"how-heading\",\"workflow-title\",\"workflow-desc\",\"toolbelt\",\"toolbelt-heading\",\"contact\",\"contact-heading\"]",
+      "build": "[\"app\",\"menu-toggle\",\"mobile-menu\",\"menu-close\",\"top\",\"hero-heading\",\"main\",\"story\",\"story-heading\",\"experience-theoria\",\"work\",\"work-heading\",\"how-i-work\",\"how-heading\",\"workflow-title\",\"workflow-desc\",\"toolbelt\",\"toolbelt-heading\",\"contact\",\"contact-heading\"]",
+      "cause": "The build has a `#app` mount element (Vue root, from index.html) that the live page does not have; it wraps the whole page and has no visual or behavior effect.",
+      "status": "pending approval",
+      "explained": true
+    },
+    {
+      "width": 1280,
+      "category": "navigation",
+      "key": "anchor order",
+      "live": "[\"menu-toggle\",\"mobile-menu\",\"menu-close\",\"top\",\"hero-heading\",\"main\",\"story\",\"story-heading\",\"experience-theoria\",\"work\",\"work-heading\",\"how-i-work\",\"how-heading\",\"workflow-title\",\"workflow-desc\",\"toolbelt\",\"toolbelt-heading\",\"contact\",\"contact-heading\"]",
+      "build": "[\"app\",\"menu-toggle\",\"mobile-menu\",\"menu-close\",\"top\",\"hero-heading\",\"main\",\"story\",\"story-heading\",\"experience-theoria\",\"work\",\"work-heading\",\"how-i-work\",\"how-heading\",\"workflow-title\",\"workflow-desc\",\"toolbelt\",\"toolbelt-heading\",\"contact\",\"contact-heading\"]",
+      "cause": "The build has a `#app` mount element (Vue root, from index.html) that the live page does not have; it wraps the whole page and has no visual or behavior effect.",
+      "status": "pending approval",
+      "explained": true
+    },
+    {
+      "width": 1600,
+      "category": "navigation",
+      "key": "anchor order",
+      "live": "[\"menu-toggle\",\"mobile-menu\",\"menu-close\",\"top\",\"hero-heading\",\"main\",\"story\",\"story-heading\",\"experience-theoria\",\"work\",\"work-heading\",\"how-i-work\",\"how-heading\",\"workflow-title\",\"workflow-desc\",\"toolbelt\",\"toolbelt-heading\",\"contact\",\"contact-heading\"]",
+      "build": "[\"app\",\"menu-toggle\",\"mobile-menu\",\"menu-close\",\"top\",\"hero-heading\",\"main\",\"story\",\"story-heading\",\"experience-theoria\",\"work\",\"work-heading\",\"how-i-work\",\"how-heading\",\"workflow-title\",\"workflow-desc\",\"toolbelt\",\"toolbelt-heading\",\"contact\",\"contact-heading\"]",
+      "cause": "The build has a `#app` mount element (Vue root, from index.html) that the live page does not have; it wraps the whole page and has no visual or behavior effect.",
+      "status": "pending approval",
+      "explained": true
+    }
+  ],
+  "viewports": {
+    "short-1024x600": {
+      "checks": {
+        "live": {
+          "positions": 7,
+          "maxOverflow": 0,
+          "clipped": [],
+          "overlaps": [],
+          "rail": 703
+        },
+        "build": {
+          "positions": 7,
+          "maxOverflow": 0,
+          "clipped": [],
+          "overlaps": [],
+          "rail": 703
+        }
+      },
+      "pixels": {
+        "top": {
+          "changedPixels": 0,
+          "ratio": 0,
+          "bbox": null,
+          "overThreshold": false,
+          "diffImage": null
+        },
+        "story": {
+          "changedPixels": 0,
+          "ratio": 0,
+          "bbox": null,
+          "overThreshold": false,
+          "diffImage": null
+        },
+        "bottom": {
+          "changedPixels": 0,
+          "ratio": 0,
+          "bbox": null,
+          "overThreshold": false,
+          "diffImage": null
+        }
+      }
+    },
+    "short-1280x700": {
+      "checks": {
+        "live": {
+          "positions": 7,
+          "maxOverflow": 0,
+          "clipped": [],
+          "overlaps": [],
+          "rail": 703
+        },
+        "build": {
+          "positions": 7,
+          "maxOverflow": 0,
+          "clipped": [],
+          "overlaps": [],
+          "rail": 703
+        }
+      },
+      "pixels": {
+        "top": {
+          "changedPixels": 0,
+          "ratio": 0,
+          "bbox": null,
+          "overThreshold": false,
+          "diffImage": null
+        },
+        "story": {
+          "changedPixels": 0,
+          "ratio": 0,
+          "bbox": null,
+          "overThreshold": false,
+          "diffImage": null
+        },
+        "bottom": {
+          "changedPixels": 0,
+          "ratio": 0,
+          "bbox": null,
+          "overThreshold": false,
+          "diffImage": null
+        }
+      }
+    },
+    "short-1600x720": {
+      "checks": {
+        "live": {
+          "positions": 7,
+          "maxOverflow": 0,
+          "clipped": [],
+          "overlaps": [],
+          "rail": 703
+        },
+        "build": {
+          "positions": 7,
+          "maxOverflow": 0,
+          "clipped": [],
+          "overlaps": [],
+          "rail": 703
+        }
+      },
+      "pixels": {
+        "top": {
+          "changedPixels": 0,
+          "ratio": 0,
+          "bbox": null,
+          "overThreshold": false,
+          "diffImage": null
+        },
+        "story": {
+          "changedPixels": 0,
+          "ratio": 0,
+          "bbox": null,
+          "overThreshold": false,
+          "diffImage": null
+        },
+        "bottom": {
+          "changedPixels": 0,
+          "ratio": 0,
+          "bbox": null,
+          "overThreshold": false,
+          "diffImage": null
+        }
+      }
+    },
+    "menu-390x844": {
+      "checks": {
+        "live": {
+          "overflow": 0,
+          "dialog": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 844
+          },
+          "scrollHeight": 844,
+          "clientHeight": 844,
+          "links": [
+            {
+              "href": "#story",
+              "inside": true
+            },
+            {
+              "href": "#work",
+              "inside": true
+            },
+            {
+              "href": "#how-i-work",
+              "inside": true
+            },
+            {
+              "href": "#toolbelt",
+              "inside": true
+            },
+            {
+              "href": "#contact",
+              "inside": true
+            },
+            {
+              "href": "#contact",
+              "inside": true
+            },
+            {
+              "href": "cv.pdf",
+              "inside": true
+            },
+            {
+              "href": "https://github.com/kennmasing-zuitt",
+              "inside": true
+            },
+            {
+              "href": "https://www.linkedin.com/in/kennmasing",
+              "inside": true
+            },
+            {
+              "href": "mailto:kennethmasing@gmail.com",
+              "inside": true
+            }
+          ],
+          "bodyOverflow": "hidden",
+          "closeInView": true,
+          "clipped": [],
+          "overlaps": []
+        },
+        "build": {
+          "overflow": 0,
+          "dialog": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 844
+          },
+          "scrollHeight": 844,
+          "clientHeight": 844,
+          "links": [
+            {
+              "href": "#story",
+              "inside": true
+            },
+            {
+              "href": "#work",
+              "inside": true
+            },
+            {
+              "href": "#how-i-work",
+              "inside": true
+            },
+            {
+              "href": "#toolbelt",
+              "inside": true
+            },
+            {
+              "href": "#contact",
+              "inside": true
+            },
+            {
+              "href": "#contact",
+              "inside": true
+            },
+            {
+              "href": "cv.pdf",
+              "inside": true
+            },
+            {
+              "href": "https://github.com/kennmasing-zuitt",
+              "inside": true
+            },
+            {
+              "href": "https://www.linkedin.com/in/kennmasing",
+              "inside": true
+            },
+            {
+              "href": "mailto:kennethmasing@gmail.com",
+              "inside": true
+            }
+          ],
+          "bodyOverflow": "hidden",
+          "closeInView": true,
+          "clipped": [],
+          "overlaps": []
+        }
+      },
+      "pixels": {
+        "open": {
+          "changedPixels": 0,
+          "ratio": 0,
+          "bbox": null,
+          "overThreshold": false,
+          "diffImage": null
+        }
+      }
+    },
+    "menu-390x500": {
+      "checks": {
+        "live": {
+          "overflow": 0,
+          "dialog": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 500
+          },
+          "scrollHeight": 757,
+          "clientHeight": 500,
+          "links": [
+            {
+              "href": "#story",
+              "inside": true
+            },
+            {
+              "href": "#work",
+              "inside": true
+            },
+            {
+              "href": "#how-i-work",
+              "inside": true
+            },
+            {
+              "href": "#toolbelt",
+              "inside": true
+            },
+            {
+              "href": "#contact",
+              "inside": true
+            },
+            {
+              "href": "#contact",
+              "inside": true
+            },
+            {
+              "href": "cv.pdf",
+              "inside": true
+            },
+            {
+              "href": "https://github.com/kennmasing-zuitt",
+              "inside": true
+            },
+            {
+              "href": "https://www.linkedin.com/in/kennmasing",
+              "inside": true
+            },
+            {
+              "href": "mailto:kennethmasing@gmail.com",
+              "inside": true
+            }
+          ],
+          "bodyOverflow": "hidden",
+          "closeInView": true,
+          "clipped": [],
+          "overlaps": []
+        },
+        "build": {
+          "overflow": 0,
+          "dialog": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 500
+          },
+          "scrollHeight": 757,
+          "clientHeight": 500,
+          "links": [
+            {
+              "href": "#story",
+              "inside": true
+            },
+            {
+              "href": "#work",
+              "inside": true
+            },
+            {
+              "href": "#how-i-work",
+              "inside": true
+            },
+            {
+              "href": "#toolbelt",
+              "inside": true
+            },
+            {
+              "href": "#contact",
+              "inside": true
+            },
+            {
+              "href": "#contact",
+              "inside": true
+            },
+            {
+              "href": "cv.pdf",
+              "inside": true
+            },
+            {
+              "href": "https://github.com/kennmasing-zuitt",
+              "inside": true
+            },
+            {
+              "href": "https://www.linkedin.com/in/kennmasing",
+              "inside": true
+            },
+            {
+              "href": "mailto:kennethmasing@gmail.com",
+              "inside": true
+            }
+          ],
+          "bodyOverflow": "hidden",
+          "closeInView": true,
+          "clipped": [],
+          "overlaps": []
+        }
+      },
+      "pixels": {
+        "open": {
+          "changedPixels": 0,
+          "ratio": 0,
+          "bbox": null,
+          "overThreshold": false,
+          "diffImage": null
+        }
+      }
+    },
+    "menu-844x390": {
+      "checks": {
+        "live": {
+          "overflow": 0,
+          "dialog": {
+            "x": 0,
+            "y": 0,
+            "w": 844,
+            "h": 390
+          },
+          "scrollHeight": 757,
+          "clientHeight": 390,
+          "links": [
+            {
+              "href": "#story",
+              "inside": true
+            },
+            {
+              "href": "#work",
+              "inside": true
+            },
+            {
+              "href": "#how-i-work",
+              "inside": true
+            },
+            {
+              "href": "#toolbelt",
+              "inside": true
+            },
+            {
+              "href": "#contact",
+              "inside": true
+            },
+            {
+              "href": "#contact",
+              "inside": true
+            },
+            {
+              "href": "cv.pdf",
+              "inside": true
+            },
+            {
+              "href": "https://github.com/kennmasing-zuitt",
+              "inside": true
+            },
+            {
+              "href": "https://www.linkedin.com/in/kennmasing",
+              "inside": true
+            },
+            {
+              "href": "mailto:kennethmasing@gmail.com",
+              "inside": true
+            }
+          ],
+          "bodyOverflow": "hidden",
+          "closeInView": true,
+          "clipped": [],
+          "overlaps": []
+        },
+        "build": {
+          "overflow": 0,
+          "dialog": {
+            "x": 0,
+            "y": 0,
+            "w": 844,
+            "h": 390
+          },
+          "scrollHeight": 757,
+          "clientHeight": 390,
+          "links": [
+            {
+              "href": "#story",
+              "inside": true
+            },
+            {
+              "href": "#work",
+              "inside": true
+            },
+            {
+              "href": "#how-i-work",
+              "inside": true
+            },
+            {
+              "href": "#toolbelt",
+              "inside": true
+            },
+            {
+              "href": "#contact",
+              "inside": true
+            },
+            {
+              "href": "#contact",
+              "inside": true
+            },
+            {
+              "href": "cv.pdf",
+              "inside": true
+            },
+            {
+              "href": "https://github.com/kennmasing-zuitt",
+              "inside": true
+            },
+            {
+              "href": "https://www.linkedin.com/in/kennmasing",
+              "inside": true
+            },
+            {
+              "href": "mailto:kennethmasing@gmail.com",
+              "inside": true
+            }
+          ],
+          "bodyOverflow": "hidden",
+          "closeInView": true,
+          "clipped": [],
+          "overlaps": []
+        }
+      },
+      "pixels": {
+        "open": {
+          "changedPixels": 0,
+          "ratio": 0,
+          "bbox": null,
+          "overThreshold": false,
+          "diffImage": null
+        }
+      }
+    }
+  },
+  "counts": {
+    "pixelRows": 47,
+    "differences": 4,
+    "unexplained": 0,
+    "checkedValues": 9528
+  }
+}

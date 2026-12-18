@@ -1,0 +1,1258 @@
+{
+  "date": "2026-12-18T16:28:56.298Z",
+  "live": "https://kenneth.masings.com/",
+  "build": "http://127.0.0.1:44669/",
+  "revision": "42c0b9e+changes:77b97703",
+  "fetchedWith": "GET only; one Chrome, one profile, deviceScaleFactor 1; prefers-reduced-motion: reduce for pixels and geometry, none for autoplay",
+  "tolerance": "8/255 per channel",
+  "threshold": 0.005,
+  "rows": [
+    {
+      "width": 390,
+      "section": "topbar",
+      "live": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 64
+      },
+      "build": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 64
+      },
+      "compared": {
+        "w": 390,
+        "h": 64
+      },
+      "heightDelta": 0,
+      "widthDelta": 0,
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 390,
+      "section": "top",
+      "live": {
+        "x": 0,
+        "y": 64,
+        "w": 390,
+        "h": 772
+      },
+      "build": {
+        "x": 0,
+        "y": 64,
+        "w": 390,
+        "h": 772
+      },
+      "compared": {
+        "w": 390,
+        "h": 772
+      },
+      "heightDelta": 0,
+      "widthDelta": 0,
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 390,
+      "section": "story",
+      "live": {
+        "x": 0,
+        "y": 836,
+        "w": 390,
+        "h": 1153
+      },
+      "build": {
+        "x": 0,
+        "y": 836,
+        "w": 390,
+        "h": 1153
+      },
+      "compared": {
+        "w": 390,
+        "h": 1153
+      },
+      "heightDelta": 0,
+      "widthDelta": 0,
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 390,
+      "section": "work",
+      "live": {
+        "x": 0,
+        "y": 1989,
+        "w": 390,
+        "h": 3451
+      },
+      "build": {
+        "x": 0,
+        "y": 1989,
+        "w": 390,
+        "h": 3451
+      },
+      "compared": {
+        "w": 390,
+        "h": 3451
+      },
+      "heightDelta": 0,
+      "widthDelta": 0,
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 390,
+      "section": "how-i-work",
+      "live": {
+        "x": 0,
+        "y": 5440,
+        "w": 390,
+        "h": 1402
+      },
+      "build": {
+        "x": 0,
+        "y": 5440,
+        "w": 390,
+        "h": 1402
+      },
+      "compared": {
+        "w": 390,
+        "h": 1402
+      },
+      "heightDelta": 0,
+      "widthDelta": 0,
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 390,
+      "section": "toolbelt",
+      "live": {
+        "x": 0,
+        "y": 6842,
+        "w": 390,
+        "h": 1371
+      },
+      "build": {
+        "x": 0,
+        "y": 6842,
+        "w": 390,
+        "h": 1371
+      },
+      "compared": {
+        "w": 390,
+        "h": 1371
+      },
+      "heightDelta": 0,
+      "widthDelta": 0,
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 390,
+      "section": "contact",
+      "live": {
+        "x": 0,
+        "y": 8214,
+        "w": 390,
+        "h": 675
+      },
+      "build": {
+        "x": 0,
+        "y": 8214,
+        "w": 390,
+        "h": 675
+      },
+      "compared": {
+        "w": 390,
+        "h": 675
+      },
+      "heightDelta": 0,
+      "widthDelta": 0,
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 390,
+      "section": "full",
+      "live": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 8889
+      },
+      "build": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 8889
+      },
+      "compared": {
+        "w": 390,
+        "h": 8889
+      },
+      "heightDelta": 0,
+      "widthDelta": 0,
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 1024,
+      "section": "topbar",
+      "live": {
+        "x": 56,
+        "y": 0,
+        "w": 912,
+        "h": 99
+      },
+      "build": {
+        "x": 56,
+        "y": 0,
+        "w": 912,
+        "h": 99
+      },
+      "compared": {
+        "w": 912,
+        "h": 99
+      },
+      "heightDelta": 0,
+      "widthDelta": 0,
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 1024,
+      "section": "top",
+      "live": {
+        "x": 0,
+        "y": 0,
+        "w": 1024,
+        "h": 900
+      },
+      "build": {
+        "x": 0,
+        "y": 0,
+        "w": 1024,
+        "h": 900
+      },
+      "compared": {
+        "w": 1024,
+        "h": 900
+      },
+      "heightDelta": 0,
+      "widthDelta": 0,
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 1024,
+      "section": "story",
+      "live": {
+        "x": 280,
+        "y": 900,
+        "w": 744,
+        "h": 921
+      },
+      "build": {
+        "x": 280,
+        "y": 900,
+        "w": 744,
+        "h": 921
+      },
+      "compared": {
+        "w": 744,
+        "h": 921
+      },
+      "heightDelta": 0,
+      "widthDelta": 0,
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 1024,
+      "section": "work",
+      "live": {
+        "x": 280,
+        "y": 1821,
+        "w": 744,
+        "h": 2163
+      },
+      "build": {
+        "x": 280,
+        "y": 1821,
+        "w": 744,
+        "h": 2163
+      },
+      "compared": {
+        "w": 744,
+        "h": 2163
+      },
+      "heightDelta": 0,
+      "widthDelta": 0,
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 1024,
+      "section": "how-i-work",
+      "live": {
+        "x": 280,
+        "y": 3984,
+        "w": 744,
+        "h": 900
+      },
+      "build": {
+        "x": 280,
+        "y": 3984,
+        "w": 744,
+        "h": 900
+      },
+      "compared": {
+        "w": 744,
+        "h": 900
+      },
+      "heightDelta": 0,
+      "widthDelta": 0,
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 1024,
+      "section": "toolbelt",
+      "live": {
+        "x": 280,
+        "y": 4884,
+        "w": 744,
+        "h": 1546
+      },
+      "build": {
+        "x": 280,
+        "y": 4884,
+        "w": 744,
+        "h": 1546
+      },
+      "compared": {
+        "w": 744,
+        "h": 1546
+      },
+      "heightDelta": 0,
+      "widthDelta": 0,
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 1024,
+      "section": "contact",
+      "live": {
+        "x": 0,
+        "y": 6430,
+        "w": 1024,
+        "h": 560
+      },
+      "build": {
+        "x": 0,
+        "y": 6430,
+        "w": 1024,
+        "h": 560
+      },
+      "compared": {
+        "w": 1024,
+        "h": 560
+      },
+      "heightDelta": 0,
+      "widthDelta": 0,
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 1024,
+      "section": "rail",
+      "live": {
+        "x": 0,
+        "y": 900,
+        "w": 278,
+        "h": 900
+      },
+      "build": {
+        "x": 0,
+        "y": 900,
+        "w": 278,
+        "h": 900
+      },
+      "compared": {
+        "w": 278,
+        "h": 900
+      },
+      "heightDelta": 0,
+      "widthDelta": 0,
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 1024,
+      "section": "full",
+      "live": {
+        "x": 0,
+        "y": 0,
+        "w": 1024,
+        "h": 6990
+      },
+      "build": {
+        "x": 0,
+        "y": 0,
+        "w": 1024,
+        "h": 6990
+      },
+      "compared": {
+        "w": 1024,
+        "h": 6990
+      },
+      "heightDelta": 0,
+      "widthDelta": 0,
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 1280,
+      "section": "topbar",
+      "live": {
+        "x": 56,
+        "y": 0,
+        "w": 1168,
+        "h": 99
+      },
+      "build": {
+        "x": 56,
+        "y": 0,
+        "w": 1168,
+        "h": 99
+      },
+      "compared": {
+        "w": 1168,
+        "h": 99
+      },
+      "heightDelta": 0,
+      "widthDelta": 0,
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 1280,
+      "section": "top",
+      "live": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 900
+      },
+      "build": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 900
+      },
+      "compared": {
+        "w": 1280,
+        "h": 900
+      },
+      "heightDelta": 0,
+      "widthDelta": 0,
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 1280,
+      "section": "story",
+      "live": {
+        "x": 280,
+        "y": 900,
+        "w": 1000,
+        "h": 785
+      },
+      "build": {
+        "x": 280,
+        "y": 900,
+        "w": 1000,
+        "h": 785
+      },
+      "compared": {
+        "w": 1000,
+        "h": 785
+      },
+      "heightDelta": 0,
+      "widthDelta": 0,
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 1280,
+      "section": "work",
+      "live": {
+        "x": 280,
+        "y": 1685,
+        "w": 1000,
+        "h": 1756
+      },
+      "build": {
+        "x": 280,
+        "y": 1685,
+        "w": 1000,
+        "h": 1756
+      },
+      "compared": {
+        "w": 1000,
+        "h": 1756
+      },
+      "heightDelta": 0,
+      "widthDelta": 0,
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 1280,
+      "section": "how-i-work",
+      "live": {
+        "x": 280,
+        "y": 3441,
+        "w": 1000,
+        "h": 900
+      },
+      "build": {
+        "x": 280,
+        "y": 3441,
+        "w": 1000,
+        "h": 900
+      },
+      "compared": {
+        "w": 1000,
+        "h": 900
+      },
+      "heightDelta": 0,
+      "widthDelta": 0,
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 1280,
+      "section": "toolbelt",
+      "live": {
+        "x": 280,
+        "y": 4341,
+        "w": 1000,
+        "h": 962
+      },
+      "build": {
+        "x": 280,
+        "y": 4341,
+        "w": 1000,
+        "h": 962
+      },
+      "compared": {
+        "w": 1000,
+        "h": 962
+      },
+      "heightDelta": 0,
+      "widthDelta": 0,
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 1280,
+      "section": "contact",
+      "live": {
+        "x": 0,
+        "y": 5303,
+        "w": 1280,
+        "h": 560
+      },
+      "build": {
+        "x": 0,
+        "y": 5303,
+        "w": 1280,
+        "h": 560
+      },
+      "compared": {
+        "w": 1280,
+        "h": 560
+      },
+      "heightDelta": 0,
+      "widthDelta": 0,
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 1280,
+      "section": "rail",
+      "live": {
+        "x": 0,
+        "y": 900,
+        "w": 278,
+        "h": 900
+      },
+      "build": {
+        "x": 0,
+        "y": 900,
+        "w": 278,
+        "h": 900
+      },
+      "compared": {
+        "w": 278,
+        "h": 900
+      },
+      "heightDelta": 0,
+      "widthDelta": 0,
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 1280,
+      "section": "full",
+      "live": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 5863
+      },
+      "build": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 5863
+      },
+      "compared": {
+        "w": 1280,
+        "h": 5863
+      },
+      "heightDelta": 0,
+      "widthDelta": 0,
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 1600,
+      "section": "topbar",
+      "live": {
+        "x": 56,
+        "y": 0,
+        "w": 1488,
+        "h": 99
+      },
+      "build": {
+        "x": 56,
+        "y": 0,
+        "w": 1488,
+        "h": 99
+      },
+      "compared": {
+        "w": 1488,
+        "h": 99
+      },
+      "heightDelta": 0,
+      "widthDelta": 0,
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 1600,
+      "section": "top",
+      "live": {
+        "x": 0,
+        "y": 0,
+        "w": 1600,
+        "h": 900
+      },
+      "build": {
+        "x": 0,
+        "y": 0,
+        "w": 1600,
+        "h": 900
+      },
+      "compared": {
+        "w": 1600,
+        "h": 900
+      },
+      "heightDelta": 0,
+      "widthDelta": 0,
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 1600,
+      "section": "story",
+      "live": {
+        "x": 320,
+        "y": 900,
+        "w": 1280,
+        "h": 779
+      },
+      "build": {
+        "x": 320,
+        "y": 900,
+        "w": 1280,
+        "h": 779
+      },
+      "compared": {
+        "w": 1280,
+        "h": 779
+      },
+      "heightDelta": 0,
+      "widthDelta": 0,
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 1600,
+      "section": "work",
+      "live": {
+        "x": 320,
+        "y": 1679,
+        "w": 1280,
+        "h": 1960
+      },
+      "build": {
+        "x": 320,
+        "y": 1679,
+        "w": 1280,
+        "h": 1960
+      },
+      "compared": {
+        "w": 1280,
+        "h": 1960
+      },
+      "heightDelta": 0,
+      "widthDelta": 0,
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 1600,
+      "section": "how-i-work",
+      "live": {
+        "x": 320,
+        "y": 3639,
+        "w": 1280,
+        "h": 900
+      },
+      "build": {
+        "x": 320,
+        "y": 3639,
+        "w": 1280,
+        "h": 900
+      },
+      "compared": {
+        "w": 1280,
+        "h": 900
+      },
+      "heightDelta": 0,
+      "widthDelta": 0,
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 1600,
+      "section": "toolbelt",
+      "live": {
+        "x": 320,
+        "y": 4539,
+        "w": 1280,
+        "h": 962
+      },
+      "build": {
+        "x": 320,
+        "y": 4539,
+        "w": 1280,
+        "h": 962
+      },
+      "compared": {
+        "w": 1280,
+        "h": 962
+      },
+      "heightDelta": 0,
+      "widthDelta": 0,
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 1600,
+      "section": "contact",
+      "live": {
+        "x": 0,
+        "y": 5500,
+        "w": 1600,
+        "h": 560
+      },
+      "build": {
+        "x": 0,
+        "y": 5500,
+        "w": 1600,
+        "h": 560
+      },
+      "compared": {
+        "w": 1600,
+        "h": 560
+      },
+      "heightDelta": 0,
+      "widthDelta": 0,
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 1600,
+      "section": "rail",
+      "live": {
+        "x": 0,
+        "y": 900,
+        "w": 318,
+        "h": 900
+      },
+      "build": {
+        "x": 0,
+        "y": 900,
+        "w": 318,
+        "h": 900
+      },
+      "compared": {
+        "w": 318,
+        "h": 900
+      },
+      "heightDelta": 0,
+      "widthDelta": 0,
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 1600,
+      "section": "full",
+      "live": {
+        "x": 0,
+        "y": 0,
+        "w": 1600,
+        "h": 6060
+      },
+      "build": {
+        "x": 0,
+        "y": 0,
+        "w": 1600,
+        "h": 6060
+      },
+      "compared": {
+        "w": 1600,
+        "h": 6060
+      },
+      "heightDelta": 0,
+      "widthDelta": 0,
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 1024,
+      "section": "short-1024x600-top",
+      "viewport": [
+        1024,
+        600
+      ],
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 1024,
+      "section": "short-1024x600-story",
+      "viewport": [
+        1024,
+        600
+      ],
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 1024,
+      "section": "short-1024x600-bottom",
+      "viewport": [
+        1024,
+        600
+      ],
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 1280,
+      "section": "short-1280x700-top",
+      "viewport": [
+        1280,
+        700
+      ],
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 1280,
+      "section": "short-1280x700-story",
+      "viewport": [
+        1280,
+        700
+      ],
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 1280,
+      "section": "short-1280x700-bottom",
+      "viewport": [
+        1280,
+        700
+      ],
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 1600,
+      "section": "short-1600x720-top",
+      "viewport": [
+        1600,
+        720
+      ],
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 1600,
+      "section": "short-1600x720-story",
+      "viewport": [
+        1600,
+        720
+      ],
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 1600,
+      "section": "short-1600x720-bottom",
+      "viewport": [
+        1600,
+        720
+      ],
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 390,
+      "section": "menu-390x844-open",
+      "viewport": [
+        390,
+        844
+      ],
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 390,
+      "section": "menu-390x500-open",
+      "viewport": [
+        390,
+        500
+      ],
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    },
+    {
+      "width": 844,
+      "section": "menu-844x390-open",
+      "viewport": [
+        844,
+        390
+      ],
+      "changedPixels": 0,
+      "ratio": 0,
+      "bbox": null,
+      "overThreshold": false,
+      "diffImage": null
+    }
+  ],
+  "controls": [
+    {
+      "width": 390,
+      "compared": "live #top vs build #story",
+      "changedPixels": 299951,
+      "ratio": 0.99625,
+      "detects": true
+    },
+    {
+      "width": 390,
+      "compared": "live #work vs build #work shifted 1px down",
+      "changedPixels": 145767,
+      "ratio": 0.108368,
+      "detects": true
+    },
+    {
+      "width": 1024,
+      "compared": "live #top vs build #story",
+      "changedPixels": 659538,
+      "ratio": 0.984973,
+      "detects": true
+    },
+    {
+      "width": 1024,
+      "compared": "live #work vs build #work shifted 1px down",
+      "changedPixels": 145545,
+      "ratio": 0.090525,
+      "detects": true
+    },
+    {
+      "width": 1280,
+      "compared": "live #top vs build #story",
+      "changedPixels": 774772,
+      "ratio": 0.986971,
+      "detects": true
+    },
+    {
+      "width": 1280,
+      "compared": "live #work vs build #work shifted 1px down",
+      "changedPixels": 157660,
+      "ratio": 0.089886,
+      "detects": true
+    },
+    {
+      "width": 1600,
+      "compared": "live #top vs build #story",
+      "changedPixels": 985116,
+      "ratio": 0.987961,
+      "detects": true
+    },
+    {
+      "width": 1600,
+      "compared": "live #work vs build #work shifted 1px down",
+      "changedPixels": 204781,
+      "ratio": 0.081708,
+      "detects": true
+    }
+  ],
+  "counts": {
+    "pixelRows": 47,
+    "differences": 4,
+    "unexplained": 0,
+    "checkedValues": 9528
+  },
+  "identicalImages": [
+    {
+      "image": "full-390-build.png",
+      "liveSha256": "af8f805a3a9fc8a4518b7fa7879621362127f010e1b5a8f77940289e06e871bc",
+      "buildSha256": "af8f805a3a9fc8a4518b7fa7879621362127f010e1b5a8f77940289e06e871bc"
+    },
+    {
+      "image": "full-1024-build.png",
+      "liveSha256": "1e41b89c99ef8b52ec05ac621c5a17a296bfffea1de51eed61c8f2b169e34ef6",
+      "buildSha256": "1e41b89c99ef8b52ec05ac621c5a17a296bfffea1de51eed61c8f2b169e34ef6"
+    },
+    {
+      "image": "full-1280-build.png",
+      "liveSha256": "a2dce8eac49a9516a21de84e4b52621404e9a62e5968c3ac9f176cfb617420d0",
+      "buildSha256": "a2dce8eac49a9516a21de84e4b52621404e9a62e5968c3ac9f176cfb617420d0"
+    },
+    {
+      "image": "full-1600-build.png",
+      "liveSha256": "4cb96e1ae7679709ada350fcd8c3ebd850dd73662552aa56050d5d2c92508eb3",
+      "buildSha256": "4cb96e1ae7679709ada350fcd8c3ebd850dd73662552aa56050d5d2c92508eb3"
+    },
+    {
+      "image": "short-1024x600-top-build.png",
+      "liveSha256": "436515f02be863d61ebe1cac3e9c7583ba1348bde6e50589d6291dc23618a1ee",
+      "buildSha256": "436515f02be863d61ebe1cac3e9c7583ba1348bde6e50589d6291dc23618a1ee"
+    },
+    {
+      "image": "short-1024x600-story-build.png",
+      "liveSha256": "5b8363d5de3e178ce99fdf698d69272b878afc348101b2454d77e502391b7434",
+      "buildSha256": "5b8363d5de3e178ce99fdf698d69272b878afc348101b2454d77e502391b7434"
+    },
+    {
+      "image": "short-1024x600-bottom-build.png",
+      "liveSha256": "61c162506b77ec42ba019a39cf75df7d300c50d5edea70c53dbdfc5fd6907771",
+      "buildSha256": "61c162506b77ec42ba019a39cf75df7d300c50d5edea70c53dbdfc5fd6907771"
+    },
+    {
+      "image": "short-1280x700-top-build.png",
+      "liveSha256": "451fe5d527e7c8a10372763b6d123bb0db27c4836e9fd3fe18f887be8fb8f66f",
+      "buildSha256": "451fe5d527e7c8a10372763b6d123bb0db27c4836e9fd3fe18f887be8fb8f66f"
+    },
+    {
+      "image": "short-1280x700-story-build.png",
+      "liveSha256": "25beccab454c54349ef04e5e3f702ef14b5a978d377c62e3528b6b3fb889dd46",
+      "buildSha256": "25beccab454c54349ef04e5e3f702ef14b5a978d377c62e3528b6b3fb889dd46"
+    },
+    {
+      "image": "short-1280x700-bottom-build.png",
+      "liveSha256": "e01ee7c1ce973bea82d124eb55ad48c44494a311a93f92aa7e5ca2ac5c4311d2",
+      "buildSha256": "e01ee7c1ce973bea82d124eb55ad48c44494a311a93f92aa7e5ca2ac5c4311d2"
+    },
+    {
+      "image": "short-1600x720-top-build.png",
+      "liveSha256": "ad48e40ab0e5f8f45ea59bf835ab0d2ddf13c3320b473fc960bc1301f2a23cbf",
+      "buildSha256": "ad48e40ab0e5f8f45ea59bf835ab0d2ddf13c3320b473fc960bc1301f2a23cbf"
+    },
+    {
+      "image": "short-1600x720-story-build.png",
+      "liveSha256": "30bf174407daca7f130e5264bac32b8b96aedc3aefc510830601bbc3f7089ce7",
+      "buildSha256": "30bf174407daca7f130e5264bac32b8b96aedc3aefc510830601bbc3f7089ce7"
+    },
+    {
+      "image": "short-1600x720-bottom-build.png",
+      "liveSha256": "15bca88ffbaedcf09688231f653d4eba921df5a6904583e6608d119fa2b9cf7a",
+      "buildSha256": "15bca88ffbaedcf09688231f653d4eba921df5a6904583e6608d119fa2b9cf7a"
+    },
+    {
+      "image": "menu-390x844-build.png",
+      "liveSha256": "5ff9a4d30d065bb32dd67154ad38bb9df42d4834cf12d488b167f7d2e254b313",
+      "buildSha256": "5ff9a4d30d065bb32dd67154ad38bb9df42d4834cf12d488b167f7d2e254b313"
+    },
+    {
+      "image": "menu-390x500-build.png",
+      "liveSha256": "1a3385570dd7c694aa48326f0344d637fd00371d9d00985dc5ac3f9cb592eb29",
+      "buildSha256": "1a3385570dd7c694aa48326f0344d637fd00371d9d00985dc5ac3f9cb592eb29"
+    },
+    {
+      "image": "menu-844x390-build.png",
+      "liveSha256": "317e5a3a3f30ed9037602235b350a2c875ad08a5357d7bf8d6f534c4bc081dc4",
+      "buildSha256": "317e5a3a3f30ed9037602235b350a2c875ad08a5357d7bf8d6f534c4bc081dc4"
+    }
+  ]
+}

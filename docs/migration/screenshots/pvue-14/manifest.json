@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-18T16:31:36.512Z",
+  "files": [
+    {
+      "file": "flow-parity.json",
+      "bytes": 8262,
+      "sha256": "943f994bff7bbf2d49881c2160e56c7a4150fea0f464429a569ee0c1aae03932",
+      "time": "2026-12-18T16:31:36.418Z"
+    },
+    {
+      "file": "full-1024-build.png",
+      "bytes": 1470241,
+      "sha256": "1e41b89c99ef8b52ec05ac621c5a17a296bfffea1de51eed61c8f2b169e34ef6",
+      "time": "2026-12-18T16:29:40.317Z"
+    },
+    {
+      "file": "full-1280-build.png",
+      "bytes": 1558819,
+      "sha256": "a2dce8eac49a9516a21de84e4b52621404e9a62e5968c3ac9f176cfb617420d0",
+      "time": "2026-12-18T16:30:03.436Z"
+    },
+    {
+      "file": "full-1600-build.png",
+      "bytes": 1963159,
+      "sha256": "4cb96e1ae7679709ada350fcd8c3ebd850dd73662552aa56050d5d2c92508eb3",
+      "time": "2026-12-18T16:30:28.458Z"
+    },
+    {
+      "file": "full-390-build.png",
+      "bytes": 1225076,
+      "sha256": "af8f805a3a9fc8a4518b7fa7879621362127f010e1b5a8f77940289e06e871bc",
+      "time": "2026-12-18T16:29:18.422Z"
+    },
+    {
+      "file": "menu-390x500-build.png",
+      "bytes": 33892,
+      "sha256": "1a3385570dd7c694aa48326f0344d637fd00371d9d00985dc5ac3f9cb592eb29",
+      "time": "2026-12-18T16:31:11.154Z"
+    },
+    {
+      "file": "menu-390x844-build.png",
+      "bytes": 47026,
+      "sha256": "5ff9a4d30d065bb32dd67154ad38bb9df42d4834cf12d488b167f7d2e254b313",
+      "time": "2026-12-18T16:31:08.101Z"
+    },
+    {
+      "file": "menu-844x390-build.png",
+      "bytes": 32139,
+      "sha256": "317e5a3a3f30ed9037602235b350a2c875ad08a5357d7bf8d6f534c4bc081dc4",
+      "time": "2026-12-18T16:31:14.214Z"
+    },
+    {
+      "file": "parity-live-vs-local.json",
+      "bytes": 66213,
+      "sha256": "860d6b5c1c06247883f7e6a999928f953eafadbd62f9e5c4de4deb7dfbb3df83",
+      "time": "2026-12-18T16:31:14.219Z"
+    },
+    {
+      "file": "pixel-diff.json",
+      "bytes": 25443,
+      "sha256": "5f0cdb8f92edc62ff675afe3a7bd71d1a10302d579438418bf300fcd622e9a3c",
+      "time": "2026-12-18T16:31:14.217Z"
+    },
+    {
+      "file": "reproducibility.json",
+      "bytes": 7145,
+      "sha256": "717896bd3fae5c4b94c2a170ed802c7fbc178e5fc43bc4d299682c561c162922",
+      "time": "2026-12-18T16:31:14.221Z"
+    },
+    {
+      "file": "short-1024x600-bottom-build.png",
+      "bytes": 120724,
+      "sha256": "61c162506b77ec42ba019a39cf75df7d300c50d5edea70c53dbdfc5fd6907771",
+      "time": "2026-12-18T16:30:41.469Z"
+    },
+    {
+      "file": "short-1024x600-story-build.png",
+      "bytes": 97830,
+      "sha256": "5b8363d5de3e178ce99fdf698d69272b878afc348101b2454d77e502391b7434",
+      "time": "2026-12-18T16:30:41.355Z"
+    },
+    {
+      "file": "short-1024x600-top-build.png",
+      "bytes": 154329,
+      "sha256": "436515f02be863d61ebe1cac3e9c7583ba1348bde6e50589d6291dc23618a1ee",
+      "time": "2026-12-18T16:30:41.252Z"
+    },
+    {
+      "file": "short-1280x700-bottom-build.png",
+      "bytes": 147841,
+      "sha256": "e01ee7c1ce973bea82d124eb55ad48c44494a311a93f92aa7e5ca2ac5c4311d2",
+      "time": "2026-12-18T16:30:53.158Z"
+    },
+    {
+      "file": "short-1280x700-story-build.png",
+      "bytes": 127293,
+      "sha256": "25beccab454c54349ef04e5e3f702ef14b5a978d377c62e3528b6b3fb889dd46",
+      "time": "2026-12-18T16:30:52.976Z"
+    },
+    {
+      "file": "short-1280x700-top-build.png",
+      "bytes": 190570,
+      "sha256": "451fe5d527e7c8a10372763b6d123bb0db27c4836e9fd3fe18f887be8fb8f66f",
+      "time": "2026-12-18T16:30:52.814Z"
+    },
+    {
+      "file": "short-1600x720-bottom-build.png",
+      "bytes": 172147,
+      "sha256": "15bca88ffbaedcf09688231f653d4eba921df5a6904583e6608d119fa2b9cf7a",
+      "time": "2026-12-18T16:31:05.000Z"
+    },
+    {
+      "file": "short-1600x720-story-build.png",
+      "bytes": 135919,
+      "sha256": "30bf174407daca7f130e5264bac32b8b96aedc3aefc510830601bbc3f7089ce7",
+      "time": "2026-12-18T16:31:04.827Z"
+    },
+    {
+      "file": "short-1600x720-top-build.png",
+      "bytes": 213498,
+      "sha256": "ad48e40ab0e5f8f45ea59bf835ab0d2ddf13c3320b473fc960bc1301f2a23cbf",
+      "time": "2026-12-18T16:31:04.675Z"
+    }
+  ]
+}

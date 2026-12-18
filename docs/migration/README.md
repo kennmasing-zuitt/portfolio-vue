@@ -11,6 +11,7 @@ The live site is the authority; the `portfolio-revamp` source at `632236d` was b
 | `assets-carryover.md` | Where tokens, CSS, fonts and the 49 static files live now (PVUE-4), hash checks, what was not copied, Hollow Hall inventory |
 | `behavior-checklist.md` | Mobile dialog, scroll highlighting, footer CTA, reduced motion, hash navigation, external links |
 | `screenshots/` | Real renders of the live site (1440 and 390 full page, menu open, rail, footer CTA, reduced motion) and `manifest.json` |
+| `visual-parity.md` | Live vs build at 390, 1024, 1280 and 1600 (PVUE-14): pixels, fonts, spacing, colors, media, navigation, cards, footer, short and menu-open views, differences for Kenneth, re-run commands. Evidence in `screenshots/pvue-14/` |
 | `capture/` | `capture.mjs`, `compare.mjs` and their raw output: `probe-results.json`, `live-vs-source.json` |
 
 ## Re-capturing

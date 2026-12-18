@@ -1,0 +1,384 @@
+{
+  "date": "2026-12-18T16:28:56.298Z",
+  "baseline": "2026-12-18T16:26:37.066Z",
+  "tolerance": 0.001,
+  "rows": [
+    {
+      "width": 390,
+      "section": "topbar",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 390,
+      "section": "top",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 390,
+      "section": "story",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 390,
+      "section": "work",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 390,
+      "section": "how-i-work",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 390,
+      "section": "toolbelt",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 390,
+      "section": "contact",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 390,
+      "section": "full",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 1024,
+      "section": "topbar",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 1024,
+      "section": "top",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 1024,
+      "section": "story",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 1024,
+      "section": "work",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 1024,
+      "section": "how-i-work",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 1024,
+      "section": "toolbelt",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 1024,
+      "section": "contact",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 1024,
+      "section": "rail",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 1024,
+      "section": "full",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 1280,
+      "section": "topbar",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 1280,
+      "section": "top",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 1280,
+      "section": "story",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 1280,
+      "section": "work",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 1280,
+      "section": "how-i-work",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 1280,
+      "section": "toolbelt",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 1280,
+      "section": "contact",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 1280,
+      "section": "rail",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 1280,
+      "section": "full",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 1600,
+      "section": "topbar",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 1600,
+      "section": "top",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 1600,
+      "section": "story",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 1600,
+      "section": "work",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 1600,
+      "section": "how-i-work",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 1600,
+      "section": "toolbelt",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 1600,
+      "section": "contact",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 1600,
+      "section": "rail",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 1600,
+      "section": "full",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 1024,
+      "section": "short-1024x600-top",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 1024,
+      "section": "short-1024x600-story",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 1024,
+      "section": "short-1024x600-bottom",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 1280,
+      "section": "short-1280x700-top",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 1280,
+      "section": "short-1280x700-story",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 1280,
+      "section": "short-1280x700-bottom",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 1600,
+      "section": "short-1600x720-top",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 1600,
+      "section": "short-1600x720-story",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 1600,
+      "section": "short-1600x720-bottom",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 390,
+      "section": "menu-390x844-open",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 390,
+      "section": "menu-390x500-open",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    },
+    {
+      "width": 844,
+      "section": "menu-844x390-open",
+      "ratio": 0,
+      "baselineRatio": 0,
+      "delta": 0,
+      "sizeSame": true
+    }
+  ],
+  "withinTolerance": true
+}

@@ -1,0 +1,8 @@
+[
+    {
+        "category": "navigation",
+        "key": "anchor order",
+        "cause": "The build has a `#app` mount element (Vue root, from index.html) that the live page does not have; it wraps the whole page and has no visual or behavior effect.",
+        "status": "pending approval"
+    }
+]
